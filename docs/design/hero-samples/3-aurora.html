@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 3 — Aurora mesh</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  /* Pure CSS (no canvas): cheapest option, no JS needed for the motion itself. */
+  .bg { --px: 0; --py: 0; overflow: hidden; background: var(--canvas); }
+  .blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .95; mix-blend-mode: screen; will-change: transform;
+          translate: calc(var(--px) * var(--k) * 1px) calc(var(--py) * var(--k) * 1px); }
+  .b1 { --k: 40; width: 52vmax; height: 52vmax; left: -8%; top: -18%; background: radial-gradient(circle, #5b7fa8 0%, transparent 65%); animation: f1 22s ease-in-out infinite alternate; }
+  .b2 { --k: -55; width: 46vmax; height: 46vmax; right: -10%; top: 4%; background: radial-gradient(circle, #6f8fb0 0%, transparent 65%); animation: f2 26s ease-in-out infinite alternate; }
+  .b3 { --k: 70; width: 44vmax; height: 44vmax; left: 22%; bottom: -34%; background: radial-gradient(circle, #8aa4c0 0%, transparent 65%); animation: f3 30s ease-in-out infinite alternate; }
+  .b4 { --k: -30; width: 26vmax; height: 26vmax; left: 52%; top: 28%; background: radial-gradient(circle, #c9d6e3 0%, transparent 60%); opacity: .4; animation: f4 18s ease-in-out infinite alternate; }
+  :root[data-theme="light"] .blob { mix-blend-mode: multiply; opacity: .42; }
+  :root[data-theme="light"] .b4 { opacity: .2; }
+  @keyframes f1 { to { transform: translate(18vmax, 10vmax) scale(1.2) rotate(40deg); } }
+  @keyframes f2 { to { transform: translate(-16vmax, 16vmax) scale(.85) rotate(-30deg); } }
+  @keyframes f3 { to { transform: translate(14vmax, -14vmax) scale(1.25); } }
+  @keyframes f4 { to { transform: translate(-20vmax, 8vmax) scale(1.4); } }
+  /* Slow concentric rings give the soft colour a structure. */
+  .rings { position: absolute; left: 50%; top: 50%; width: min(1100px, 130vmin); translate: -50% -50%; opacity: .5; animation: spin 140s linear infinite;
+           mask-image: radial-gradient(circle, #000 35%, transparent 72%); }
+  .rings circle { fill: none; stroke: rgba(var(--rgb), .22); stroke-width: 1; }
+  .rings circle:nth-child(2n) { stroke-dasharray: 2 9; stroke: rgba(var(--rgb), .35); }
+  @keyframes spin { to { rotate: 360deg; } }
+  .grain { position: absolute; inset: 0; opacity: .16; mix-blend-mode: overlay;
+           background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+  .veil { position: absolute; inset: 0; background: radial-gradient(ellipse 50% 44% at 50% 48%, color-mix(in srgb, var(--canvas) 70%, transparent), transparent); }
+  @media (prefers-reduced-motion: reduce) { .blob, .rings { animation: none; } }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero" id="hero">
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+    <svg class="rings" viewBox="0 0 800 800"><circle cx="400" cy="400" r="120"/><circle cx="400" cy="400" r="190"/><circle cx="400" cy="400" r="260"/><circle cx="400" cy="400" r="330"/><circle cx="400" cy="400" r="395"/></svg>
+    <div class="veil"></div><div class="grain"></div>
+  </div>
+  <div class="content"></div>
+  <p class="caption"><b>Aurora mesh.</b> Four slow colour fields in the brand's slate-blue, concentric rings and film grain. CSS only, the lightest option and the calmest. Pointer adds a slight parallax.</p>
+</section>
+<script src="base.js"></script>
+<script>
+const bg = document.querySelector(".bg"); let tx = 0, ty = 0, x = 0, y = 0;
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  addEventListener("pointermove", (e) => { tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1; }, { passive: true });
+  (function loop() { x += (tx - x) * .05; y += (ty - y) * .05; bg.style.setProperty("--px", x.toFixed(3)); bg.style.setProperty("--py", y.toFixed(3)); requestAnimationFrame(loop); })();
+}
+</script>
+</body>
+</html>

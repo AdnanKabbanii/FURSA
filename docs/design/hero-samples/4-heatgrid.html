@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 4 — Heat grid</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Heat grid.</b> A dot-matrix "data surface": waves of intensity roll across it and a scan line sweeps through, like auditing sources one by one. The pointer pushes a ripple through the grid. Direction follows the page (flips in Arabic).</p>
+</section>
+<script src="base.js"></script>
+<script>
+const GAP = 24;
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  ctx.clearRect(0, 0, s.w, s.h);
+  const cols = Math.ceil(s.w / GAP) + 1, rows = Math.ceil(s.h / GAP) + 1, t = s.t;
+  const rtl = document.documentElement.dir === "rtl";
+  const scanU = ((t * 0.09) % 1.4) - 0.2; // 0..1 across the width, with lead-in/out
+  const mx = s.mx * s.w, my = s.my * s.h;
+  for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+    const x = i * GAP + (s.w - (cols - 1) * GAP) / 2, y = j * GAP + (s.h - (rows - 1) * GAP) / 2;
+    const u = x / s.w, v = y / s.h;
+    // two interfering travelling waves
+    let e = 0.5 + 0.25 * Math.sin(u * 7 + t * 0.7) * Math.cos(v * 5 - t * 0.5) + 0.25 * Math.sin((u + v) * 9 - t * 0.9);
+    // scan band
+    const su = rtl ? 1 - u : u, band = Math.exp(-Math.pow((su - scanU) * 14, 2));
+    // pointer ripple
+    let ripple = 0;
+    if (s.pointerIn) { const d = Math.hypot(x - mx, y - my); ripple = Math.max(0, Math.sin(d * 0.045 - t * 4)) * Math.exp(-d / 150); }
+    // keep the centre quieter so the headline reads
+    const cx = (u - 0.5) / 0.34, cy = (v - 0.48) / 0.3, calm = 1 - 0.8 * Math.exp(-(cx * cx + cy * cy));
+    const vig = Math.max(0, 1 - Math.pow(Math.hypot((u - 0.5) * 1.15, (v - 0.5) * 1.3), 2.2));
+    const k = Math.min(1, (e * e * 0.9 + band * 0.9 + ripple * 0.8)) * calm * vig;
+    const r = 0.9 + k * 3.4;
+    ctx.fillStyle = `rgba(${s.rgb},${0.22 + k * 0.78})`;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
+  }
+}, { maxDpr: 1.5, stillTime: 6 });
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-10-25",
+  "currency": "USD",
+  "rates_source": "https://developers.openai.com/api/docs/pricing",
+  "model_rates_per_million": {
+    "gpt-6-luna": {"input": 0.10, "output": 0.50},
+    "gpt-6.1-sol": {"input": 2.00, "output": 10.00}
+  },
+  "assessment_stages": [
+    {"name": "extract_classify", "model": "gpt-6-luna", "input_tokens": 12000, "billed_output_tokens": 2000},
+    {"name": "synthesize", "model": "gpt-6.1-sol", "input_tokens": 20000, "billed_output_tokens": 6000},
+    {"name": "check_support", "model": "gpt-6-luna", "input_tokens": 10000, "billed_output_tokens": 1500},
+    {"name": "translate", "model": "gpt-6-luna", "input_tokens": 6000, "billed_output_tokens": 6000}
+  ],
+  "cache_write_input_uplift": 0.25,
+  "retry_contingency_fraction": 0.25,
+  "regional_uplift": 0.10,
+  "embedding_tokens": 10000,
+  "embedding_rate_per_million": 0.02,
+  "assessment_compute_retrieval_allowance": 0.04,
+  "budgeted_assessment_cost": 0.30,
+  "payment_percentage": 0.05,
+  "payment_fixed": 0.50,
+  "refund_reserve_percentage": 0.02,
+  "active_free_cost_reserve": 0.05,
+  "free_to_paid_ratio": 10,
+  "labor_hourly_value": 12,
+  "editorial_hours_monthly": 14,
+  "fixed_cash_monthly": {
+    "database_auth_storage_base": 25,
+    "web_host_base": 20,
+    "worker_budget": 10,
+    "transactional_email_budget": 10,
+    "monitoring_backup_budget": 10,
+    "shared_data_budget": 25
+  },
+  "plans": [
+    {"name": "Free", "price": 0, "assessments_full": 0, "assessments_typical": 0, "seats": 1, "support_minutes": 0, "account_service_reserve": 0.05, "status": "launch"},
+    {"name": "Explorer", "price": 12, "assessments_full": 1, "assessments_typical": 1, "seats": 1, "support_minutes": 6, "account_service_reserve": 0.30, "status": "deferred"},
+    {"name": "Founder", "price": 29, "assessments_full": 4, "assessments_typical": 2, "seats": 1, "support_minutes": 6, "account_service_reserve": 0.30, "status": "launch_candidate"},
+    {"name": "Studio", "price": 79, "assessments_full": 12, "assessments_typical": 6, "seats": 3, "support_minutes": 18, "account_service_reserve": 0.90, "status": "deferred"}
+  ],
+  "original_brief_plans": [
+    {"name": "Explorer", "price": 12, "assessments_full": 3, "market_scans": 1, "seats": 1, "support_minutes": 6, "account_service_reserve": 0.30},
+    {"name": "Founder", "price": 29, "assessments_full": 12, "market_scans": 4, "seats": 1, "support_minutes": 6, "account_service_reserve": 0.30},
+    {"name": "Studio", "price": 79, "assessments_full": 40, "market_scans": 8, "seats": 3, "support_minutes": 18, "account_service_reserve": 0.90}
+  ]
+}

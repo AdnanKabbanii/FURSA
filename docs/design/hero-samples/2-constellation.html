@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 2 — Evidence constellation</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 44% 38% at 50% 48%, var(--canvas) 0%, transparent 100%); opacity: .75; }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Evidence constellation.</b> Loose data points that link up when they are close enough to support each other; occasionally a "source" node verifies and sends a pulse through its links. The pointer pulls nearby points in.</p>
+</section>
+<script src="base.js"></script>
+<script>
+let nodes = [], pulses = [];
+const LINK = 150, PULL = 190;
+const rnd = (a, b) => a + Math.random() * (b - a);
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  ctx.clearRect(0, 0, s.w, s.h);
+  const mx = s.mx * s.w, my = s.my * s.h, dt = s.dt * 60;
+  for (const n of nodes) {
+    n.x += n.vx * dt; n.y += n.vy * dt;
+    if (n.x < -20) n.x = s.w + 20; if (n.x > s.w + 20) n.x = -20;
+    if (n.y < -20) n.y = s.h + 20; if (n.y > s.h + 20) n.y = -20;
+    if (s.pointerIn) { const dx = mx - n.x, dy = my - n.y, d = Math.hypot(dx, dy); if (d < PULL && d > 1) { const f = (1 - d / PULL) * 0.035 * dt; n.x += dx * f; n.y += dy * f; } }
+  }
+  if (!pulses.length || Math.random() < 0.004 * dt) { const src = nodes.filter((n) => n.src); if (src.length && pulses.length < 3) pulses.push({ n: src[(Math.random() * src.length) | 0], r: 0 }); }
+  for (const p of pulses) p.r += 2.4 * dt;
+  pulses = pulses.filter((p) => p.r < 340);
+  const lit = (n) => { let a = 0; for (const p of pulses) { const d = Math.abs(Math.hypot(n.x - p.n.x, n.y - p.n.y) - p.r); if (d < 46) a = Math.max(a, 1 - d / 46); } return a; };
+  ctx.lineWidth = 1;
+  for (let i = 0; i < nodes.length; i++) {
+    const a = nodes[i];
+    for (let j = i + 1; j < nodes.length; j++) {
+      const b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d > LINK) continue;
+      let alpha = (1 - d / LINK) * 0.28;
+      const g = Math.max(lit(a), lit(b)); alpha += g * 0.5 * (1 - d / LINK);
+      if (s.pointerIn) { const m = Math.hypot((a.x + b.x) / 2 - mx, (a.y + b.y) / 2 - my); if (m < 160) alpha += (1 - m / 160) * 0.3; }
+      ctx.strokeStyle = `rgba(${s.rgb},${alpha})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+  }
+  for (const n of nodes) {
+    const g = lit(n);
+    ctx.fillStyle = `rgba(${s.rgb},${(n.src ? 0.85 : 0.5) + g * 0.5})`;
+    ctx.beginPath(); ctx.arc(n.x, n.y, n.r + g * 2, 0, 6.283); ctx.fill();
+    if (n.src) { ctx.strokeStyle = `rgba(${s.rgb},${0.25 + g * 0.5})`; ctx.beginPath(); ctx.arc(n.x, n.y, n.r + 5 + g * 4, 0, 6.283); ctx.stroke(); }
+  }
+  for (const p of pulses) { ctx.strokeStyle = `rgba(${s.rgb},${0.22 * (1 - p.r / 340)})`; ctx.beginPath(); ctx.arc(p.n.x, p.n.y, p.r, 0, 6.283); ctx.stroke(); }
+}, { onResize: (s) => {
+  const count = Math.min(120, Math.round(s.w * s.h / 13000)); nodes = [];
+  for (let i = 0; i < count; i++) { const src = i % 11 === 0; nodes.push({ x: rnd(0, s.w), y: rnd(0, s.h), vx: rnd(-.16, .16), vy: rnd(-.12, .12), r: src ? 3 : rnd(1.1, 2), src }); }
+  pulses = [];
+} });
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* Synthesis core (matches the landing hero): rings turn in opposite
+   directions and the glow breathes; while generating everything speeds up. */
+.idea-spark { overflow: visible; flex-shrink: 0; color: var(--ink); }
+.idea-thin { fill: none; stroke: var(--brand); stroke-opacity: .14; stroke-width: 1; }
+.idea-ticks { fill: none; stroke: var(--brand); stroke-opacity: .2; stroke-width: 1; }
+.idea-ring { fill: var(--brand); transform-origin: 100px 100px; }
+.idea-ring-0 { animation: idea-spin 25s linear infinite; }
+.idea-ring-1 { animation: idea-spin 19s linear infinite reverse; }
+.idea-ring-2 { animation: idea-spin 15s linear infinite; }
+.idea-glow { transform-origin: 100px 100px; animation: idea-breathe 3.9s ease-in-out infinite; }
+.idea-core {
+  fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--brand) 70%, transparent));
+}
+.idea-core-dot { fill: currentColor; stroke: none; }
+/* The glyph reads inputs-to-insight left to right; mirror it in Arabic. */
+[dir="rtl"] .idea-core { transform: translate(128px, 72px) scale(-1.4, 1.4); }
+
+.idea-spark.is-active .idea-ring-0 { animation-duration: 5s; }
+.idea-spark.is-active .idea-ring-1 { animation-duration: 4s; }
+.idea-spark.is-active .idea-ring-2 { animation-duration: 3s; }
+.idea-spark.is-active .idea-glow { animation-duration: 1.4s; }
+
+@keyframes idea-spin { to { rotate: 360deg; } }
+@keyframes idea-breathe { 0%, 100% { scale: .9; opacity: .75; } 50% { scale: 1.12; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .idea-spark * { animation: none !important; } }

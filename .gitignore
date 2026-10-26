@@ -1,0 +1,59 @@
+# --- Secrets / env (keep .env.example committed) ---
+.env
+.env.*
+!.env.example
+api_keys.txt
+*.pem
+*.key
+*.p12
+
+# --- Node / Next.js (apps/web) ---
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.next/
+.next-*/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Go (services/api) ---
+services/api/bin/
+services/api/.data/
+*.exe
+*.test
+*.out
+*.prof
+go.work
+go.work.sum
+
+# --- Editors / OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# --- Claude Code local state ---
+.claude/settings.local.json
+.claude/worktrees/
+
+# --- Logs / temp ---
+*.log
+tmp/
+.tmp/

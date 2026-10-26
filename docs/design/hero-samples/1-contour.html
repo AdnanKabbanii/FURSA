@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 1 — Contour terrain</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  /* Fade the terrain out behind the copy so text stays readable. */
+  .bg { mask-image: radial-gradient(ellipse 80% 75% at 50% 50%, #000 30%, transparent 100%); }
+  .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 46% 40% at 50% 48%, var(--canvas) 0%, transparent 100%); opacity: .8; }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Contour terrain.</b> A living topographic map: "reading the market's terrain". Move the pointer to raise a hill. Canvas, ~one draw pass per frame.</p>
+</section>
+<script src="base.js"></script>
+<script>
+// Marching squares over a smooth moving field (sum of drifting sines + pointer hill).
+const CELL = 14, LEVELS = 15;
+let cols, rows, field;
+const SEG = {1:[[3,2]],2:[[2,1]],3:[[3,1]],4:[[0,1]],5:[[0,3],[2,1]],6:[[0,2]],7:[[0,3]],8:[[0,3]],9:[[0,2]],10:[[0,1],[3,2]],11:[[0,1]],12:[[3,1]],13:[[2,1]],14:[[3,2]]};
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  const t = s.t * 0.12;
+  for (let j = 0; j <= rows; j++) for (let i = 0; i <= cols; i++) {
+    const x = i / cols * 3.2, y = j / rows * 2.2;
+    let v = Math.sin(x * 1.7 + t * 1.1) * 0.5 + Math.sin(y * 2.3 - t * 0.9 + x * 0.6) * 0.45
+          + Math.sin((x + y) * 2.9 + t * 1.6) * 0.28 + Math.sin(x * 4.1 - y * 1.3 - t * 1.9) * 0.14;
+    const dx = i / cols - s.mx, dy = (j / rows - s.my) * (s.h / s.w);
+    v += 1.15 * Math.exp(-(dx * dx + dy * dy) * 38) * (s.pointerIn ? 1 : 0.35);
+    field[j * (cols + 1) + i] = v;
+  }
+  ctx.clearRect(0, 0, s.w, s.h);
+  ctx.lineCap = "round";
+  for (let k = 0; k < LEVELS; k++) {
+    const L = -1.1 + k * (2.6 / LEVELS), major = k % 4 === 0;
+    ctx.strokeStyle = `rgba(${s.rgb},${major ? 0.7 : 0.32})`; ctx.lineWidth = major ? 1.4 : 0.9;
+    ctx.beginPath();
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+      const a = field[j * (cols + 1) + i], b = field[j * (cols + 1) + i + 1], c = field[(j + 1) * (cols + 1) + i + 1], d = field[(j + 1) * (cols + 1) + i];
+      const idx = (a > L ? 8 : 0) | (b > L ? 4 : 0) | (c > L ? 2 : 0) | (d > L ? 1 : 0);
+      const segs = SEG[idx]; if (!segs) continue;
+      const x0 = i * s.cw, y0 = j * s.ch;
+      const pt = (e) => e === 0 ? [x0 + s.cw * (L - a) / (b - a), y0] : e === 1 ? [x0 + s.cw, y0 + s.ch * (L - b) / (c - b)] : e === 2 ? [x0 + s.cw * (L - d) / (c - d), y0 + s.ch] : [x0, y0 + s.ch * (L - a) / (d - a)];
+      for (const [e1, e2] of segs) { const p = pt(e1), q = pt(e2); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); }
+    }
+    ctx.stroke();
+  }
+}, { onResize: (s) => { cols = Math.ceil(s.w / CELL); rows = Math.ceil(s.h / CELL); s.cw = s.w / cols; s.ch = s.h / rows; field = new Float32Array((cols + 1) * (rows + 1)); }, maxDpr: 1.5 });
+</script>
+</body>
+</html>

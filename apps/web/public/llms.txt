@@ -1,0 +1,18 @@
+# FURSA | فرصة
+
+> Arabic-first research workspace for founders in Lebanon (pilot), Saudi Arabia and the UAE: find a real customer problem, check the evidence, run a cheap test, record a decision. Working name; pilot stage.
+
+Facts on this site are market context from official statistics (World Bank, ILO) and OpenStreetMap. They describe economies; they are not evidence of demand or willingness to pay. Unknown values are shown as unknown. No reviewed opportunity reports are published yet.
+
+## Pages
+
+- [Lebanon market context](/en/markets/LB): economy, digital access, labour, mapped businesses, with sources and licences
+- [Saudi Arabia market context](/en/markets/SA)
+- [UAE market context](/en/markets/AE)
+- [Data sources and licence status](/en/sources)
+- [Methodology](/en/methodology): how claims, evidence and uncertainty are handled
+- Arabic versions: replace /en/ with /ar/
+
+## Citing
+
+Cite the original producer shown on each page (e.g. "The World Bank: World Development Indicators", "ILOSTAT", "© OpenStreetMap contributors") together with the retrieval date.

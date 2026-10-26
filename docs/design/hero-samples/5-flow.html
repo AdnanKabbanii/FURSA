@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 5 — Flow field</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 46% 40% at 50% 48%, var(--canvas) 0%, transparent 100%); opacity: .7; }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Flow field.</b> Fine strands drifting along an invisible current, leaving soft trails: signal resolving out of noise. The pointer bends the current around it.</p>
+</section>
+<script src="base.js"></script>
+<script>
+let P = [];
+const ang = (x, y, t) => (Math.sin(x * 0.0042 + t * 0.15) + Math.cos(y * 0.0051 - t * 0.12) + Math.sin((x + y) * 0.0023 + t * 0.07)) * 1.25;
+const spawn = (p, s) => { p.x = Math.random() * s.w; p.y = Math.random() * s.h; p.a = 0; p.life = 80 + Math.random() * 220; return p; };
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  // Fade the previous frame so strands leave trails (the canvas itself stays transparent).
+  ctx.globalCompositeOperation = "destination-out"; ctx.fillStyle = "rgba(0,0,0,0.07)"; ctx.fillRect(0, 0, s.w, s.h);
+  ctx.globalCompositeOperation = "source-over"; ctx.lineWidth = 1; ctx.lineCap = "round";
+  const mx = s.mx * s.w, my = s.my * s.h, dt = Math.min(2, s.dt * 60 || 1);
+  for (const p of P) {
+    let a = ang(p.x, p.y, s.t);
+    if (s.pointerIn) { const dx = p.x - mx, dy = p.y - my, d = Math.hypot(dx, dy); if (d < 220) a += (1 - d / 220) * 2.6 * Math.sin(Math.atan2(dy, dx) - a + 1.57); }
+    const nx = p.x + Math.cos(a) * 1.8 * dt, ny = p.y + Math.sin(a) * 1.8 * dt;
+    const cx = (p.x / s.w - 0.5) / 0.36, cy = (p.y / s.h - 0.48) / 0.3, calm = 1 - 0.85 * Math.exp(-(cx * cx + cy * cy));
+    p.a = Math.min(1, p.a + 0.04 * dt);
+    ctx.strokeStyle = `rgba(${s.rgb},${1 * calm * Math.min(p.a, p.life / 40)})`;
+    ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(nx, ny); ctx.stroke();
+    p.x = nx; p.y = ny; p.life -= dt;
+    if (p.life <= 0 || p.x < -10 || p.x > s.w + 10 || p.y < -10 || p.y > s.h + 10) spawn(p, s);
+  }
+}, { maxDpr: 1.5, onResize: (s, ctx) => { ctx.clearRect(0, 0, s.w, s.h); P = Array.from({ length: Math.min(1100, Math.round(s.w * s.h / 1300)) }, () => spawn({}, s)); } });
+</script>
+</body>
+</html>

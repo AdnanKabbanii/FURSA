@@ -1,0 +1,53 @@
+/* Shared shell for the hero background samples. DEMO ONLY — not wired into the app.
+   Tokens mirror apps/web globals.css + landing.css (slate-blue brand, Glow Dark). */
+:root {
+  --canvas: #f5f7f9; --ink: #141a21; --muted: #556170; --brand: #3d5672; --neon: #4f6d8f;
+  --glass: #ffffffb8; --glass-border: #141a211f; --line: #141a2133; --btn-bg: #141a21; --btn-ink: #fff;
+  --rgb: 61, 86, 114; /* foreground colour for canvas drawing */
+  --font: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+:root[data-theme="dark"] {
+  --canvas: #000; --ink: #ededed; --muted: #a3a3a3; --brand: #c9d6e3; --neon: #eaf2ff;
+  --glass: #ffffff08; --glass-border: #ffffff1a; --line: #ffffff2b; --btn-bg: #f2f2f2; --btn-ink: #000;
+  --rgb: 201, 214, 227;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--canvas); color: var(--ink); font-family: var(--font); -webkit-font-smoothing: antialiased; }
+ul { list-style: none; padding: 0; }
+a { color: inherit; text-decoration: none; }
+
+.hero { position: relative; isolation: isolate; min-height: 100svh; display: grid; place-items: center; padding: 150px 20px 140px; text-align: center; overflow: clip; }
+.bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.bg canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.content { width: min(980px, 100%); }
+
+.eyebrow { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; font-size: 13px; color: var(--muted); }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--glass-border); background: var(--glass); color: var(--brand); font-weight: 500; backdrop-filter: blur(10px); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--neon); animation: pulse 2.2s ease-out infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(var(--rgb), .5); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
+
+h1 { margin-top: 26px; font-size: clamp(44px, 7.2vw, 106px); line-height: 1.02; font-weight: 500; letter-spacing: -.05em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--neon); }
+:lang(ar) h1 { font-size: clamp(40px, 6.3vw, 92px); line-height: 1.38; font-weight: 700; letter-spacing: 0; }
+.lead { max-width: 58ch; margin: 28px auto 0; font-size: 18px; line-height: 1.75; color: var(--muted); }
+:lang(ar) .lead { line-height: 1.95; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 36px; }
+.btn { display: inline-flex; align-items: center; gap: 14px; min-height: 52px; padding: 6px 26px; border-radius: 999px; font-size: 15px; font-weight: 500; border: 1px solid var(--glass-border); background: var(--glass); backdrop-filter: blur(12px); transition: transform .3s; }
+.btn:active { transform: scale(.97); }
+.btn.primary { background: var(--btn-bg); color: var(--btn-ink); padding-inline: 24px 6px; border: 0; }
+.btn .arr { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: var(--canvas); }
+[dir="rtl"] .arr svg { transform: scaleX(-1); }
+.trust { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; margin-top: 30px; font-size: 13px; color: var(--muted); }
+.trust li::before { content: "✓"; color: var(--brand); margin-inline-end: 7px; }
+
+/* sample switcher + toggles (demo chrome only) */
+.demo-bar { position: fixed; z-index: 10; inset: 14px 14px auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; pointer-events: none; }
+.demo-bar > * { pointer-events: auto; }
+.demo-nav, .demo-tools { display: flex; gap: 4px; padding: 4px; border-radius: 999px; border: 1px solid var(--glass-border); background: color-mix(in srgb, var(--canvas) 70%, transparent); backdrop-filter: blur(14px); }
+.demo-bar a, .demo-bar button { font: 500 12px var(--font); color: var(--muted); padding: 7px 13px; border-radius: 999px; border: 0; background: none; cursor: pointer; }
+.demo-bar a[aria-current], .demo-bar button[aria-pressed="true"] { background: var(--ink); color: var(--canvas); }
+.caption { position: absolute; inset-inline-start: 24px; bottom: 22px; max-width: 34ch; font-size: 12px; line-height: 1.6; color: var(--muted); text-align: start; }
+.caption b { color: var(--ink); font-weight: 600; }
+
+@media (max-width: 640px) { .caption { display: none; } .hero { padding-block: 130px 90px; } }
+@media (prefers-reduced-motion: reduce) { .dot { animation: none; } }

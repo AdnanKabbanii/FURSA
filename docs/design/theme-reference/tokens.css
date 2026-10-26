@@ -1,0 +1,101 @@
+/* Glow Dark: proposed additive tokens. NOT imported anywhere.
+   Built on the existing dark palette in apps/web/src/app/globals.css
+   (canvas #000, surface #0d0d0d, brand #5fc499). Nothing here replaces
+   an existing variable. Colour values were sampled from the reference
+   frames, then pulled toward FURSA's calmer brand green.
+
+   Reference samples (source site, for comparison only):
+     neon green     ~ #36fc78
+     mid green      ~ #2aa26c
+     near-black bg  ~ #101414 (sections), #000 (letterbox and hero edges)
+     text           ~ #f8f8f8 headlines, ~#c8c8c8 body, low-contrast grey for captions
+*/
+
+:root[data-theme="dark"],
+:root:not([data-theme="light"]) {
+  /* Accent ramp. --brand stays the one interactive accent. */
+  --glow-accent: #5fc499;            /* same as --brand */
+  --glow-accent-strong: #7fd4ae;     /* same as --brand-hover */
+  --glow-accent-neon: #4cf0a0;       /* display text and hero highlights only, not body or buttons */
+  --glow-accent-deep: #1f6b4c;       /* glow cores, gradient start */
+
+  /* Atmospheric light. Radial gradients behind sections. */
+  --glow-spot: radial-gradient(60% 55% at 50% 0%, #5fc49955 0%, #5fc49914 45%, transparent 75%);
+  --glow-pool: radial-gradient(50% 50% at 50% 100%, #5fc49940 0%, transparent 70%);
+  --glow-haze: radial-gradient(40% 40% at 20% 30%, #2f5a4666 0%, transparent 70%);
+
+  /* Glass surfaces. Dark translucent card with a hairline border. */
+  --glass-bg: #ffffff08;
+  --glass-bg-raised: #ffffff0f;
+  --glass-border: #ffffff1a;
+  --glass-border-accent: #5fc49966;
+  --glass-blur: 14px;
+  --glass-shadow-glow: 0 0 0 1px #5fc49933, 0 0 32px #5fc49929;
+
+  /* Type: display scale for marquee and hero text. Body keeps the existing font. */
+  --display-xl: clamp(72px, 14vw, 220px);   /* marquee text */
+  --display-l: clamp(40px, 5.2vw, 72px);    /* hero and section headlines */
+  --display-tracking: -0.045em;             /* Latin only. Use 0 for Arabic. */
+  --display-tracking-ar: 0;
+
+  /* Gradient for large display text: bright to faded. */
+  --display-gradient: linear-gradient(90deg, #4cf0a0 0%, #b8f5d6 60%, #ffffff55 100%);
+
+  /* Motion */
+  --ease-glow: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-reveal: 700ms;
+  --dur-swap: 450ms;
+  --dur-hover: 180ms;
+}
+
+/* Reduced motion: collapse every duration, keep layout. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-reveal: 1ms;
+    --dur-swap: 1ms;
+    --dur-hover: 1ms;
+  }
+}
+
+/* Example pieces, kept small on purpose. Copy into globals.css when adopted. */
+
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  transition: border-color var(--dur-hover) var(--ease-glow), box-shadow var(--dur-hover) var(--ease-glow);
+}
+.glass-card:hover,
+.glass-card[data-active="true"] {
+  border-color: var(--glass-border-accent);
+  box-shadow: var(--glass-shadow-glow);
+}
+
+.glow-section {
+  position: relative;
+  isolation: isolate;
+}
+.glow-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--glow-spot);
+  pointer-events: none;
+}
+
+.display-marquee {
+  font-size: var(--display-xl);
+  line-height: 1;
+  letter-spacing: var(--display-tracking);
+  white-space: nowrap;
+  background: var(--display-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:lang(ar) .display-marquee {
+  letter-spacing: var(--display-tracking-ar);
+}

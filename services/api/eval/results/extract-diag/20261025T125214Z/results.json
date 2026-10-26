@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-10-25T12:52:20.6514957Z",
+  "is_demo": true,
+  "judges": [
+    "claude-opus-5-5",
+    "gpt-6.1-sol"
+  ],
+  "models": [
+    "gpt-6.1-sol"
+  ],
+  "results": [
+    {
+      "task": "extract",
+      "case_id": "E04_gulf_partial_negation",
+      "model": "gpt-6.1-sol",
+      "rep": 1,
+      "output": "{\"buyer_segment\":null,\"current_workaround\":\"استخدام برنامج محاسبة\",\"negated\":true,\"problem_present\":true,\"problem_summary_ar\":\"لا يحدّث الموظفون المخزون أولًا بأول.\",\"spend_amount\":null,\"spend_currency\":null,\"spend_period\":null,\"stated_country\":\"SA\"}",
+      "checks": [
+        {
+          "name": "problem_present",
+          "pass": true,
+          "detail": "got true want true"
+        },
+        {
+          "name": "negated",
+          "pass": false,
+          "detail": "got true want false"
+        },
+        {
+          "name": "stated_country",
+          "pass": true,
+          "detail": "got SA want SA"
+        },
+        {
+          "name": "spend_amount",
+          "pass": true,
+          "detail": "got null want null"
+        },
+        {
+          "name": "spend_currency",
+          "pass": true,
+          "detail": "got null want null"
+        }
+      ],
+      "score": 0.8,
+      "usage": {
+        "InputTokens": 410,
+        "CachedTokens": 0,
+        "OutputTokens": 77,
+        "ReasoningTokens": 0
+      },
+      "cost_usd": 0.00159,
+      "latency_ms": 3727,
+      "judge_cost_usd": 0
+    },
+    {
+      "task": "extract",
+      "case_id": "E11_lbp_unused_software",
+      "model": "gpt-6.1-sol",
+      "rep": 1,
+      "output": "{\"buyer_segment\":null,\"current_workaround\":\"اشتراك في برنامج\",\"negated\":false,\"problem_present\":true,\"problem_summary_ar\":\"يدفعون اشتراكًا شهريًا لبرنامج لا يستخدمون نصفه.\",\"spend_amount\":1500000,\"spend_currency\":\"LBP\",\"spend_period\":\"month\",\"stated_country\":null}",
+      "checks": [
+        {
+          "name": "problem_present",
+          "pass": true,
+          "detail": "got true want true"
+        },
+        {
+          "name": "negated",
+          "pass": true,
+          "detail": "got false want false"
+        },
+        {
+          "name": "stated_country",
+          "pass": true,
+          "detail": "got null want null"
+        },
+        {
+          "name": "spend_amount",
+          "pass": true,
+          "detail": "got 1500000 want 1500000"
+        },
+        {
+          "name": "spend_currency",
+          "pass": true,
+          "detail": "got LBP want LBP"
+        }
+      ],
+      "score": 1,
+      "usage": {
+        "InputTokens": 396,
+        "CachedTokens": 0,
+        "OutputTokens": 152,
+        "ReasoningTokens": 69
+      },
+      "cost_usd": 0.002312,
+      "latency_ms": 6046,
+      "judge_cost_usd": 0
+    }
+  ],
+  "task_config": {
+    "extract": {},
+    "judge": {},
+    "synth": {},
+    "translate": {}
+  }
+}

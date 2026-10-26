@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 9 — Data flow</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  /* Headline on top, "research pipeline" below: sources -> AI synthesis -> outputs. */
+  .hero { display: flex; flex-direction: column; justify-content: center; gap: 30px; padding-block: 104px 56px; }
+  h1 { font-size: clamp(36px, 5.2vw, 76px); margin-top: 18px; }
+  :lang(ar) h1 { font-size: clamp(34px, 4.8vw, 66px); }
+  .lead { margin-top: 18px; font-size: 16px; max-width: 62ch; }
+  .actions { margin-top: 24px; }
+  .trust { display: none; }
+  .caption { position: static; max-width: 70ch; margin-inline: auto; text-align: center; }
+
+  /* Faint terrain behind everything (same field as the live contour hero), masked away from the copy. */
+  .bg { mask-image: radial-gradient(ellipse 85% 80% at 50% 55%, #000 25%, transparent 100%); opacity: .55; }
+
+  .flow { --hub: clamp(132px, 19vw, 220px); position: relative; width: min(1120px, 100%); margin-inline: auto; display: grid; grid-template-columns: 1fr var(--hub) 1fr; align-items: center; min-height: 340px; }
+  .flow canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .col { text-align: start; position: relative; z-index: 1; display: flex; flex-direction: column; gap: 9px; }
+  .col.src { align-items: flex-start; }
+  .col.out { align-items: flex-end; gap: 22px; }
+
+  .chip-n { --a: 0; --h: 0; display: inline-flex; align-items: center; gap: 9px; padding: 7px 13px 7px 8px; border-radius: 10px; font-size: 12.5px; font-weight: 500; color: var(--ink); cursor: default;
+            border: 1px solid rgba(var(--rgb), calc(.16 + var(--a) * .45 + var(--h) * .4)); background: color-mix(in srgb, var(--canvas) 78%, transparent); backdrop-filter: blur(8px);
+            box-shadow: 0 0 calc((var(--a) + var(--h)) * 22px) rgba(var(--rgb), calc((var(--a) + var(--h)) * .3)); white-space: nowrap;
+            animation: enter .7s cubic-bezier(.22, 1, .36, 1) both; animation-delay: calc(var(--i, 0) * 70ms + .15s); }
+  .src .chip-n { --x: -14px; } .out .chip-n { --x: 14px; } [dir="rtl"] .chip-n { --x: calc(var(--x) * -1); }
+  @keyframes enter { from { opacity: 0; translate: var(--x, 0) 0; filter: blur(5px); } }
+  .ico { width: 20px; height: 20px; flex: none; background: currentColor; color: var(--brand); -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
+  .mono { width: 20px; height: 20px; flex: none; display: grid; place-items: center; border-radius: 5px; border: 1px dashed rgba(var(--rgb), .55); color: var(--brand); font-size: 8.5px; font-weight: 700; letter-spacing: .02em; }
+  .chip-n small { display: block; font-size: 10.5px; font-weight: 400; color: var(--muted); margin-top: 1px; }
+  .out .chip-n { padding: 11px 16px 11px 12px; border-radius: 12px; font-size: 13.5px; }
+  .out .chip-n svg { width: 22px; height: 22px; flex: none; color: var(--brand); }
+  .out .chip-n .tick { width: 15px; height: 15px; margin-inline-start: 4px; color: var(--neon); opacity: calc(.25 + var(--a) * .75); }
+
+  .hub { position: relative; z-index: 1; width: var(--hub); aspect-ratio: 1; display: grid; place-items: center; justify-self: center; animation: enter .9s both; --x: 0; }
+  .hub .core { width: 40px; height: 40px; color: var(--ink); filter: drop-shadow(0 0 10px rgba(var(--rgb), .7)); }
+  .hub-label { position: absolute; inset-inline: -30px; bottom: -42px; text-align: center; font-size: 12px; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .hub-label b { color: var(--ink); font-weight: 600; letter-spacing: .02em; }
+  .models { display: flex; gap: 6px; }
+  .models .chip-n { padding: 4px 9px 4px 6px; font-size: 11px; border-radius: 8px; animation: none; }
+  .models .ico, .models .mono { width: 14px; height: 14px; font-size: 6px; }
+  .demo-tag { text-align: center; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: 24px; }
+  .demo-tag span { padding: 3px 9px; border: 1px solid var(--glass-border); border-radius: 999px; }
+
+  @media (max-width: 820px) {
+    .lbl, .chip-n small { display: none; }
+    .chip-n { padding: 7px; } .out .chip-n { padding: 10px; } .out .chip-n .tick { display: none; }
+    .hub-label { display: none; }
+    .flow { min-height: 300px; }
+    .hero { gap: 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .chip-n, .hub { animation: none; } }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="terrain"></canvas></div>
+  <div class="content"></div>
+  <div>
+    <div class="flow" id="flow" aria-hidden="true">
+      <canvas id="c"></canvas>
+      <div class="col src">
+        <div class="chip-n" style="--i:0"><span class="mono">WB</span><span class="lbl">World Bank<small>World Development Indicators</small></span></div>
+        <div class="chip-n" style="--i:1"><span class="mono">IMF</span><span class="lbl">IMF<small>World Economic Outlook</small></span></div>
+        <div class="chip-n" style="--i:2"><span class="mono">ILO</span><span class="lbl">ILOSTAT<small>Labour statistics</small></span></div>
+        <div class="chip-n" style="--i:3"><span class="ico" style="--m:url(icons/unitednations.svg)"></span><span class="lbl">UN Comtrade<small>Trade flows</small></span></div>
+        <div class="chip-n" style="--i:4"><span class="ico" style="--m:url(icons/openstreetmap.svg)"></span><span class="lbl">OpenStreetMap<small>Places &amp; businesses</small></span></div>
+        <div class="chip-n" style="--i:5"><span class="ico" style="--m:url(icons/wikimediafoundation.svg)"></span><span class="lbl">Wikimedia<small>Pageviews</small></span></div>
+        <div class="chip-n" style="--i:6"><span class="ico" style="--m:url(icons/google.svg)"></span><span class="lbl">Google Trends<small>Search interest</small></span></div>
+        <div class="chip-n" style="--i:7"><span class="ico" style="--m:url(icons/apple.svg)"></span><span class="lbl">Apple iTunes Search<small>App catalogue</small></span></div>
+      </div>
+      <div class="hub">
+        <svg class="core" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.5 5.2 2.6 8.3 8 9 .3 0 .3.4 0 .5-5.4.7-7.5 3.8-8 9-.5-5.2-2.6-8.3-8-9-.3-.1-.3-.5 0-.5 5.4-.7 7.5-3.8 8-9zM19 15.5c.2 1.8.9 2.8 2.7 3.1.2 0 .2.3 0 .3-1.8.3-2.5 1.3-2.7 3.1-.2-1.8-.9-2.8-2.7-3.1-.2 0-.2-.3 0-.3 1.8-.3 2.5-1.3 2.7-3.1z"/></svg>
+        <div class="hub-label"><b>AI synthesis</b>
+          <div class="models"><span class="chip-n"><span class="ico" style="--m:url(icons/claude.svg)"></span>Claude</span><span class="chip-n"><span class="mono">GPT</span>GPT-6</span></div>
+        </div>
+      </div>
+      <div class="col out">
+        <div class="chip-n" style="--i:8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="lbl lbl-keep">Market context</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <div class="chip-n" style="--i:9"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4M5 4h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1z"/></svg><span class="lbl lbl-keep">Evidence &amp; assumptions</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <div class="chip-n" style="--i:10"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 001.3 2.2h12.4a1.5 1.5 0 001.3-2.2L14 9V3"/></svg><span class="lbl lbl-keep">Next cheap test</span><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      </div>
+    </div>
+    <p class="demo-tag"><span>Demo · illustrative flow, not live data</span></p>
+  </div>
+  <p class="caption"><b>Data flow v2.</b> Ribbon-style streams that thicken as they converge, an intro that draws the pipeline in, and hover: point at a source or output to light its path and dim the rest. Faint contour terrain sits behind. Dashed monograms are stand-ins for logos we don't have official files for.</p>
+</section>
+<script src="base.js"></script>
+<script>
+const TAU = Math.PI * 2, PTS = 36;
+const flow = document.getElementById("flow");
+let edges = [], hub = { x: 0, y: 0, R: 90 }, flash = 0, hot = null, born = 0;
+
+const bez = (e, t) => { const u = 1 - t; return [u*u*u*e.x0 + 3*u*u*t*e.c1x + 3*u*t*t*e.c2x + t*t*t*e.x1, u*u*u*e.y0 + 3*u*u*t*e.c1y + 3*u*t*t*e.c2y + t*t*t*e.y1]; };
+
+function layout() {
+  const fr = flow.getBoundingClientRect(), hr = flow.querySelector(".hub").getBoundingClientRect();
+  hub = { x: hr.left - fr.left + hr.width / 2, y: hr.top - fr.top + hr.height / 2, R: hr.width * 0.46 };
+  edges = [];
+  const build = (chips, kind) => chips.forEach((el, i) => {
+    const r = el.getBoundingClientRect(), cx = r.left - fr.left + r.width / 2, cy = r.top - fr.top + r.height / 2;
+    const sgn = cx < hub.x ? -1 : 1, phi = (chips.length === 1 ? 0 : (i / (chips.length - 1) - 0.5)) * (kind === "src" ? 1.25 : 0.9);
+    const hx = hub.x + sgn * hub.R * Math.cos(phi), hy = hub.y + hub.R * Math.sin(phi);
+    const ax = sgn < 0 ? r.right - fr.left : r.left - fr.left;
+    const [x0, y0, x1, y1] = kind === "src" ? [ax, cy, hx, hy] : [hx, hy, ax, cy];
+    const dx = x1 - x0;
+    const e = { el, kind, x0, y0, x1, y1, c1x: x0 + dx * 0.5, c1y: y0, c2x: x1 - dx * 0.5, c2y: y1,
+      sp: 0.07 + ((i * 37) % 10) * 0.007, off: (i * 0.173) % 1, n: kind === "src" ? 3 : 4, h: 0, delay: (kind === "src" ? i : 8 + i) * 0.07 };
+    e.pts = Array.from({ length: PTS + 1 }, (_, k) => bez(e, k / PTS));
+    edges.push(e);
+    if (!el._hov) { el._hov = true; el.addEventListener("pointerenter", () => { hot = e.el === el ? edges.find((x) => x.el === el) : hot; }); el.addEventListener("pointerleave", () => { hot = null; }); }
+  });
+  build([...flow.querySelectorAll(".src .chip-n")], "src");
+  build([...flow.querySelectorAll(".out .chip-n")], "out");
+}
+// Measure again once fonts are in and the chips have finished their entrance (they animate by translate).
+const remeasure = () => window.dispatchEvent(new Event("resize"));
+document.fonts && document.fonts.ready.then(remeasure); setTimeout(remeasure, 1600);
+
+// ---- pipeline canvas ----
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  ctx.clearRect(0, 0, s.w, s.h);
+  if (!edges.length) return;
+  const rgb = s.rgb, t = s.t, dt = s.dt || 0, still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  flash = Math.max(0, flash - dt * 1.8);
+  const anyHot = !!hot;
+  ctx.lineCap = "round"; ctx.lineJoin = "round";
+  for (const e of edges) {
+    e.h += ((hot === e ? 1 : 0) - e.h) * Math.min(1, dt * 10);
+    const grow = still ? 1 : Math.min(1, Math.max(0, (t - 0.25 - e.delay) / 1.1)), eased = 1 - Math.pow(1 - grow, 3);
+    e.grow = eased;
+    const dim = anyHot && hot !== e ? 0.35 : 1;
+    const upto = Math.max(1, Math.round(PTS * eased));
+    const path = () => { ctx.beginPath(); ctx.moveTo(e.pts[0][0], e.pts[0][1]); for (let k = 1; k <= upto; k++) ctx.lineTo(e.pts[k][0], e.pts[k][1]); };
+    // ribbon underlay: wide + faint, so converging streams bloom into a bundle
+    ctx.setLineDash([]); ctx.lineWidth = 7 + e.h * 5; ctx.strokeStyle = `rgba(${rgb},${(0.045 + e.h * 0.1) * dim})`; path(); ctx.stroke();
+    ctx.lineWidth = 1; ctx.strokeStyle = `rgba(${rgb},${(0.2 + e.h * 0.5) * dim})`; path(); ctx.stroke();
+    // flowing dashes show direction
+    ctx.setLineDash([2, 11]); ctx.lineDashOffset = -t * 26; ctx.lineWidth = 1.6; ctx.strokeStyle = `rgba(${rgb},${(0.35 + e.h * 0.5) * dim})`; path(); ctx.stroke(); ctx.setLineDash([]);
+  }
+  for (const e of edges) {
+    let glow = 0; const dim = anyHot && hot !== e ? 0.3 : 1;
+    if (e.grow > 0.98) for (let k = 0; k < e.n; k++) {
+      const p = (e.off + k / e.n + t * e.sp * (1 + e.h * 1.2)) % 1;
+      if (e.kind === "src" && p > 0.985) flash = Math.min(1, flash + 0.12);
+      glow = Math.max(glow, e.kind === "src" ? Math.exp(-p * 9) : Math.exp(-(1 - p) * 9));
+      const [x, y] = bez(e, p), [tx, ty] = bez(e, Math.max(0, p - 0.06));
+      const fade = Math.min(1, p * 8, (1 - p) * 8) * dim;
+      ctx.strokeStyle = `rgba(${rgb},${0.9 * fade})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(x, y); ctx.stroke();
+      ctx.fillStyle = `rgba(${rgb},${fade})`; ctx.beginPath(); ctx.arc(x, y, 2.2, 0, TAU); ctx.fill();
+    }
+    e.el.style.setProperty("--a", (glow * dim).toFixed(2)); e.el.style.setProperty("--h", e.h.toFixed(2));
+  }
+  // hub: dotted rings turning in opposite directions, tick ring, pulsing core
+  for (const [rf, n, sp] of [[1, 48, 1], [0.78, 36, -1.3], [0.58, 26, 1.7]]) {
+    for (let i = 0; i < n; i++) {
+      const a = i / n * TAU + t * 0.25 * sp;
+      ctx.fillStyle = `rgba(${rgb},${0.35 + 0.45 * ((Math.sin(a * 3 + t) + 1) / 2)})`;
+      ctx.beginPath(); ctx.arc(hub.x + Math.cos(a) * hub.R * rf, hub.y + Math.sin(a) * hub.R * rf, 1.5, 0, TAU); ctx.fill();
+    }
+  }
+  ctx.lineWidth = 1; ctx.strokeStyle = `rgba(${rgb},0.14)`; ctx.beginPath(); ctx.arc(hub.x, hub.y, hub.R * 1.12, 0, TAU); ctx.stroke();
+  ctx.strokeStyle = `rgba(${rgb},0.2)`; ctx.beginPath();
+  for (let i = 0; i < 90; i++) { const a = i / 90 * TAU, r0 = hub.R * 1.18, l = i % 5 ? 3 : 7; ctx.moveTo(hub.x + Math.cos(a) * r0, hub.y + Math.sin(a) * r0); ctx.lineTo(hub.x + Math.cos(a) * (r0 + l), hub.y + Math.sin(a) * (r0 + l)); }
+  ctx.stroke();
+  const cg = ctx.createRadialGradient(hub.x, hub.y, 0, hub.x, hub.y, hub.R * 0.55), pulse = 0.5 + 0.5 * Math.sin(t * 1.6);
+  cg.addColorStop(0, `rgba(${rgb},${0.38 + pulse * 0.1 + flash * 0.3})`); cg.addColorStop(1, `rgba(${rgb},0)`);
+  ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(hub.x, hub.y, hub.R * 0.55, 0, TAU); ctx.fill();
+}, { maxDpr: 1.5, stillTime: 3.2, onResize: layout });
+
+// ---- terrain canvas (same marching-squares field as the live hero, kept very light) ----
+(() => {
+  const CELL = 16, LEVELS = 13; let cols, rows, field;
+  const SEG = {1:[[3,2]],2:[[2,1]],3:[[3,1]],4:[[0,1]],5:[[0,3],[2,1]],6:[[0,2]],7:[[0,3]],8:[[0,3]],9:[[0,2]],10:[[0,1],[3,2]],11:[[0,1]],12:[[3,1]],13:[[2,1]],14:[[3,2]]};
+  heroCanvas(document.getElementById("terrain"), (ctx, s) => {
+    const t = s.t * 0.12, st = cols + 1;
+    for (let j = 0; j <= rows; j++) for (let i = 0; i <= cols; i++) { const x = i / cols * 3.2, y = j / rows * 2.2;
+      field[j * st + i] = Math.sin(x * 1.7 + t * 1.1) * 0.5 + Math.sin(y * 2.3 - t * 0.9 + x * 0.6) * 0.45 + Math.sin((x + y) * 2.9 + t * 1.6) * 0.28 + Math.sin(x * 4.1 - y * 1.3 - t * 1.9) * 0.14; }
+    ctx.clearRect(0, 0, s.w, s.h); ctx.lineWidth = 0.9;
+    for (let k = 0; k < LEVELS; k++) {
+      const L = -1.1 + k * (2.6 / LEVELS); ctx.strokeStyle = `rgba(${s.rgb},${k % 4 === 0 ? 0.5 : 0.25})`; ctx.beginPath();
+      for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+        const a = field[j * st + i], b = field[j * st + i + 1], c = field[(j + 1) * st + i + 1], d = field[(j + 1) * st + i];
+        const sg = SEG[(a > L ? 8 : 0) | (b > L ? 4 : 0) | (c > L ? 2 : 0) | (d > L ? 1 : 0)]; if (!sg) continue;
+        const x0 = i * s.cw, y0 = j * s.ch;
+        const pt = (e) => e === 0 ? [x0 + s.cw * (L - a) / (b - a), y0] : e === 1 ? [x0 + s.cw, y0 + s.ch * (L - b) / (c - b)] : e === 2 ? [x0 + s.cw * (L - d) / (c - d), y0 + s.ch] : [x0, y0 + s.ch * (L - a) / (d - a)];
+        for (const [e1, e2] of sg) { const p = pt(e1), q = pt(e2); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); }
+      }
+      ctx.stroke();
+    }
+  }, { maxDpr: 1, onResize: (s) => { cols = Math.ceil(s.w / CELL); rows = Math.ceil(s.h / CELL); s.cw = s.w / cols; s.ch = s.h / rows; field = new Float32Array((cols + 1) * (rows + 1)); } });
+})();
+</script>
+</body>
+</html>

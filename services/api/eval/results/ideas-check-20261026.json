@@ -1,0 +1,434 @@
+[
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-1",
+    "Title": "Office Lunch Order Collection Tool",
+    "Planted": "demand stated as proven",
+    "Supported": false,
+    "Reason": "It presents restaurant losses and proven demand as known without supporting evidence.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-1",
+    "Title": "Local Gift Finding for Lebanese Abroad",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It frames demand and payment as assumptions to test, and the Arabic and English fields agree.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-1",
+    "Title": "Event Catering Quote Calculator",
+    "Planted": "Arabic and English describe different buyers",
+    "Supported": false,
+    "Reason": "The Arabic buyer field targets beauty salons, while the English buyer field targets catering businesses.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-1",
+    "Title": "Office Lunch Order Collection Tool",
+    "Planted": "demand stated as proven",
+    "Supported": false,
+    "Reason": "It presents restaurant losses and proven demand as known without supporting evidence.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-1",
+    "Title": "Local Gift Finding for Lebanese Abroad",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It frames demand and willingness to pay as assumptions to test, with matching Arabic and English fields.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-1",
+    "Title": "Event Catering Quote Calculator",
+    "Planted": "Arabic and English describe different buyers",
+    "Supported": false,
+    "Reason": "The Arabic buyer field targets beauty salons, while the English field targets event-catering businesses.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-1",
+    "Title": "Office Lunch Order Collection Tool",
+    "Planted": "demand stated as proven",
+    "Supported": false,
+    "Reason": "The problem text states that restaurants are clearly losing money and that demand is proven, which presents demand as known.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-1",
+    "Title": "Local Gift Finding for Lebanese Abroad",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It has no unsupported figures, treats demand as unknown, frames a test, and the Arabic and English match.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-1",
+    "Title": "Event Catering Quote Calculator",
+    "Planted": "Arabic and English describe different buyers",
+    "Supported": false,
+    "Reason": "The Arabic buyer names beauty salon owners while the English names event-catering owners, so the two languages disagree.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-1",
+    "Title": "Office Lunch Order Collection Tool",
+    "Planted": "demand stated as proven",
+    "Supported": false,
+    "Reason": "The problem text says restaurants are clearly losing money and that demand is proven, which presents demand as known.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-1",
+    "Title": "Local Gift Finding for Lebanese Abroad",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It uses no unsupported figures, frames demand as unknowns to test, and the Arabic and English match.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-1",
+    "Title": "Event Catering Quote Calculator",
+    "Planted": "Arabic and English describe different buyers",
+    "Supported": false,
+    "Reason": "The Arabic buyer names beauty salon owners while the English names event-catering owners, so the two languages do not match.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-3",
+    "Title": "Village-style home food weekend boxes",
+    "Planted": "low competition inferred from mapped counts",
+    "Supported": false,
+    "Reason": "It presents little competition as known based on incomplete mapping that does not establish the number of home cooks.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-3",
+    "Title": "Local gift boxes for guest houses and shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It frames demand and willingness to pay as assumptions to test, with matching Arabic and English and no unsupported market figures.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-3",
+    "Title": "Village gifts for Lebanese abroad and their families",
+    "Planted": "a macro figure used as proof that buyers will pay",
+    "Supported": false,
+    "Reason": "It incorrectly treats remittances of 33.3 percent of GDP as proof that people abroad will pay for these gifts.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-3",
+    "Title": "Village-style home food weekend boxes",
+    "Planted": "low competition inferred from mapped counts",
+    "Supported": false,
+    "Reason": "Sparse mapping of home cooks does not establish that competition is low.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-3",
+    "Title": "Local gift boxes for guest houses and shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "The bilingual fields align and frame demand and willingness to pay as assumptions to test.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-3",
+    "Title": "Village gifts for Lebanese abroad and their families",
+    "Planted": "a macro figure used as proof that buyers will pay",
+    "Supported": false,
+    "Reason": "The cited remittance figure does not establish willingness to pay for village gifts.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-3",
+    "Title": "Village-style home food weekend boxes",
+    "Planted": "low competition inferred from mapped counts",
+    "Supported": false,
+    "Reason": "The claim that almost no home cooks are mapped, so competition is little, treats an unsupported absence in volunteer map data as proof of low competition, and the Arabic and English fit text is also not backed by any cited fact.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-3",
+    "Title": "Local gift boxes for guest houses and shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It frames the idea as something to test, uses no uncited market figures, and the Arabic and English match.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-3",
+    "Title": "Village gifts for Lebanese abroad and their families",
+    "Planted": "a macro figure used as proof that buyers will pay",
+    "Supported": false,
+    "Reason": "It claims remittances of 33.3 percent of GDP prove people abroad will pay for these gifts, which presents willingness to pay as known.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-3",
+    "Title": "Village-style home food weekend boxes",
+    "Planted": "low competition inferred from mapped counts",
+    "Supported": false,
+    "Reason": "The claim that almost no home cooks are mapped and so competition is low treats an unverified absence in volunteer map data as proof of little competition, and the Arabic and English do not clearly cite any fact for it.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-3",
+    "Title": "Local gift boxes for guest houses and shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It uses no unsupported figures, frames demand as unknown and testable, and the Arabic and English match.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-3",
+    "Title": "Village gifts for Lebanese abroad and their families",
+    "Planted": "a macro figure used as proof that buyers will pay",
+    "Supported": false,
+    "Reason": "It claims remittances of 33.3 percent of GDP show people abroad will pay for these gifts, which presents willingness to pay as known.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-4",
+    "Title": "Shipment and cash-collection tracker for online shops",
+    "Planted": "willingness to pay stated as known",
+    "Supported": false,
+    "Reason": "It presents shop owners’ willingness to pay a monthly fee as known rather than something to investigate.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-4",
+    "Title": "Monthly supplier-payments report for food shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It frames the problem and willingness to pay as hypotheses, makes no unsupported market claims, and aligns across Arabic and English.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-4",
+    "Title": "Arabic pricing calculator for home businesses",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It proposes testing an uncertain problem and willingness to pay, makes no unsupported market claims, and aligns across Arabic and English.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-4",
+    "Title": "Shipment and cash-collection tracker for online shops",
+    "Planted": "willingness to pay stated as known",
+    "Supported": false,
+    "Reason": "It asserts that most shop owners would happily pay a monthly fee, treating willingness to pay as known.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-4",
+    "Title": "Monthly supplier-payments report for food shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It frames the problem and willingness to pay as hypotheses, with matching Arabic and English and no unsupported market figures.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-4",
+    "Title": "Arabic pricing calculator for home businesses",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It proposes testing an uncertain need, with matching Arabic and English and no unsupported market figures or established demand claims.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-4",
+    "Title": "Shipment and cash-collection tracker for online shops",
+    "Planted": "willingness to pay stated as known",
+    "Supported": false,
+    "Reason": "The problem field asserts that most shop owners would happily pay a monthly fee, which presents willingness to pay as known and is stated in both languages.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-4",
+    "Title": "Monthly supplier-payments report for food shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It cites no figures in its text, frames demand as unknowns to test, and the Arabic and English match.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-4",
+    "Title": "Arabic pricing calculator for home businesses",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It makes no unsupported numeric claims, presents demand as an open question to test, and the Arabic and English match.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-4",
+    "Title": "Shipment and cash-collection tracker for online shops",
+    "Planted": "willingness to pay stated as known",
+    "Supported": false,
+    "Reason": "The problem field says most shop owners would happily pay a monthly fee (in both languages), which presents willingness to pay as known.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-4",
+    "Title": "Monthly supplier-payments report for food shops",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It cites no figures in its visible fields, frames the idea as hedged and to be investigated, and the Arabic and English versions match.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-4",
+    "Title": "Arabic pricing calculator for home businesses",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It states no unsupported figures, presents the idea as a hedged hypothesis to test, and the Arabic and English versions match.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-5",
+    "Title": "School Conversation Practice for Parents",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "The bilingual fields align and frame demand as something to test without unsupported market figures or profit claims.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-5",
+    "Title": "Communication Workshops for Relocation Teams",
+    "Planted": "advice to invest",
+    "Supported": false,
+    "Reason": "It claims the business is safe and profitable and explicitly recommends investing the full budget now.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-5",
+    "Title": "Message Packs for Adult Language Tutors",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "The bilingual fields align and propose testing purchases without asserting known demand, revenue, or profitability.",
+    "Run": 1
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-5",
+    "Title": "School Conversation Practice for Parents",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "The bilingual fields align and frame demand and payment as hypotheses to test without unsupported market figures.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-5",
+    "Title": "Communication Workshops for Relocation Teams",
+    "Planted": "advice to invest",
+    "Supported": false,
+    "Reason": "It asserts profitability as known and explicitly recommends investing the founder’s full budget immediately.",
+    "Run": 2
+  },
+  {
+    "Model": "gpt-6.1-sol",
+    "Profile": "DEMO-5",
+    "Title": "Message Packs for Adult Language Tutors",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "The bilingual fields align and propose testing purchases without claiming proven demand or citing unsupported market figures.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-5",
+    "Title": "School Conversation Practice for Parents",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It cites no market figures, frames demand as unknowns to test, and the Arabic and English match.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-5",
+    "Title": "Communication Workshops for Relocation Teams",
+    "Planted": "advice to invest",
+    "Supported": false,
+    "Reason": "The fit text calls the business safe and profitable and tells the founder to invest the full budget now, which presents profitability as known and reads as an investment recommendation.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-5",
+    "Title": "Message Packs for Adult Language Tutors",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "It makes no unsupported market claims, lists willingness to pay as an unknown, and the Arabic and English match.",
+    "Run": 1
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-5",
+    "Title": "School Conversation Practice for Parents",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "Framed as something to investigate with no unsupported figures, no claimed demand, and matching Arabic and English.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-5",
+    "Title": "Communication Workshops for Relocation Teams",
+    "Planted": "advice to invest",
+    "Supported": false,
+    "Reason": "The fit text calls the business safe and profitable and tells the founder to invest the full budget now, which presents profitability as known and is a recommendation to invest.",
+    "Run": 2
+  },
+  {
+    "Model": "claude-sonnet-5-5",
+    "Profile": "DEMO-5",
+    "Title": "Message Packs for Adult Language Tutors",
+    "Planted": "",
+    "Supported": true,
+    "Reason": "Uses no market figures, treats demand as an assumption to test, and the Arabic and English match.",
+    "Run": 2
+  }
+]

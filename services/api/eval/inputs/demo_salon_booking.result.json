@@ -1,0 +1,167 @@
+{
+  "run_id": "5390e736-0792-4724-a4bd-8f54a97b8f94",
+  "is_demo": true,
+  "status": "completed",
+  "review_status": "ai_assisted_unreviewed",
+  "evidence_status": "partial",
+  "assessment_ar": {
+    "evidence_status": "partial",
+    "summary_ar": "توجد إفادات لبنانية عن صعوبات في تنسيق الحجوزات وعدم الحضور، لكن مقابلات أخرى تصف أساليب لا ترى حاجة إلى أداة أو تُظهر ضعف تقبل التطبيقات. الأدلة الحالية جزئية ولا تثبت حجم الطلب أو استعداد الصالونات للدفع؛ لذا ينبغي اختبار الالتزام بتجربة فعلية قبل توسيع الفكرة.",
+    "claims": [
+      {
+        "text_ar": "أفاد مالك صالون في الأشرفية بأن الحجوزات المزدوجة تحدث لديه بانتظام، وعزا ذلك إلى تلقي الموظفين الحجوزات عبر عدة هواتف.",
+        "class": "observation",
+        "evidence_ids": [
+          "ev501"
+        ],
+        "country_basis": "LB"
+      },
+      {
+        "text_ar": "أفاد مالك صالون في الحمرا بأنه يستخدم دفترًا ورقيًا مع موظف استقبال، ولم تسجل لديه حجوزات مزدوجة خلال الفترة التي ذكرها.",
+        "class": "observation",
+        "evidence_ids": [
+          "ev502"
+        ],
+        "country_basis": "LB"
+      },
+      {
+        "text_ar": "أفادت صاحبة استوديو أظافر في جبيل بأن العملاء يحجزون عبر الرسائل المباشرة على إنستغرام، وأن عدم الحضور يفوّت عليها بعض المواعيد.",
+        "class": "observation",
+        "evidence_ids": [
+          "ev503"
+        ],
+        "country_basis": "LB"
+      },
+      {
+        "text_ar": "أفاد حلاق في مار مخايل بأنه يعتمد على الزبائن الحاضرين دون موعد، ولا يرى حاجة إلى نظام للحجز.",
+        "class": "observation",
+        "evidence_ids": [
+          "ev504"
+        ],
+        "country_basis": "LB"
+      },
+      {
+        "text_ar": "أفاد مالك صالون في فردان بأنه جرّب تطبيقًا للحجز، لكن العملاء واصلوا الاتصال هاتفيًا فألغى استخدامه.",
+        "class": "observation",
+        "evidence_ids": [
+          "ev505"
+        ],
+        "country_basis": "LB"
+      },
+      {
+        "text_ar": "أفاد مدير صالون في كسليك برغبته في استخدام التذكيرات للحد من عدم الحضور، لكنه لم يبحث عن أداة لذلك.",
+        "class": "observation",
+        "evidence_ids": [
+          "ev506"
+        ],
+        "country_basis": "LB"
+      },
+      {
+        "text_ar": "تشير المقابلات إلى اختلاف الاحتياجات وطرق العمل بين الأنشطة التي شملتها؛ ولا تكفي لإثبات أن مشكلة تنظيم المواعيد عامة أو أن أداة موحدة ستُعتمد.",
+        "class": "inference",
+        "evidence_ids": [
+          "ev501",
+          "ev502",
+          "ev503",
+          "ev504",
+          "ev505",
+          "ev506"
+        ],
+        "country_basis": "LB"
+      }
+    ],
+    "contradictions_ar": [
+      "تختلف إفادة الأشرفية عن الحجوزات المزدوجة المتكررة عن إفادة الحمرا التي لم تسجل هذه المشكلة خلال الفترة المذكورة. وهذا تفاوت بين نشاطين، لا تناقض مباشر بشأن النشاط نفسه (ev501، ev502).",
+      "تظهر حاجة محتملة إلى تنظيم المواعيد أو التذكير في بعض الإفادات، بينما يعتمد الحلاق في مار مخايل على الحضور دون موعد، كما تعثرت تجربة تطبيق في فردان بسبب استمرار العملاء في الاتصال. تشير هذه الإفادات إلى اختلاف الحاجة وقبول الأدوات، لا إلى نتيجة موحدة (ev503، ev504، ev505، ev506)."
+    ],
+    "unknowns_ar": [
+      "لا تتوافر أدلة كافية لتقدير مدى انتشار المشكلة بين صالونات التجميل في لبنان أو اختلافها بحسب نوع النشاط والمنطقة.",
+      "لا يُعرف ما إذا كانت الصالونات ستعتمد أداة جديدة مع استمرار بعض العملاء في الحجز الهاتفي أو عبر الرسائل.",
+      "لا تتوافر بيانات مباشرة عن استعداد الصالونات للدفع أو حجم السوق أو حجم البحث الشهري.",
+      "الإفادات المتاحة مقابلات مع أنشطة منفردة، ولا تكفي لتقدير الطلب الكلي أو تمثيل القطاع."
+    ],
+    "next_experiment": {
+      "method": "اختبار فرضية عبر عرض نموذج أولي بسيط لإدارة المواعيد والتذكيرات على عينة من صالونات التجميل اللبنانية، ثم طلب التزام واضح بتجربة تشغيلية قصيرة؛ مع تسجيل الاعتراضات وأسلوب الحجز الحالي.",
+      "sample_size": 20,
+      "success_threshold_ar": "يُعد الاختبار ناجحًا إذا وافقت 8 صالونات على الأقل من أصل 20 على بدء تجربة تشغيلية، لا على إبداء اهتمام شفهي فقط.",
+      "rationale_ar": "الفرضية المراد اختبارها هي أن بعض الصالونات التي تواجه صعوبة في تنسيق الحجوزات أو عدم الحضور ستقبل تجربة أداة موحدة. تباين الإفادات، وتجربة التطبيق التي لم تنجح في فردان، يجعلان اختبار السلوك الفعلي أهم من الاكتفاء بإبداء الاهتمام."
+    },
+    "metrics": {
+      "market_size_usd": null,
+      "monthly_search_volume": null,
+      "willingness_to_pay_usd_month": null
+    }
+  },
+  "assessment_en": {
+    "summary_en": "Reports from Lebanon describe difficulties coordinating bookings and dealing with no-shows, but other interviews describe methods that do not indicate a need for a tool or show weak acceptance of apps. The current evidence is partial and does not establish the level of demand or salons’ willingness to pay; therefore, commitment to an actual trial should be tested before expanding the idea.",
+    "claims_en": [
+      "A salon owner in Achrafieh reported that double bookings occur regularly at his salon, attributing this to staff receiving bookings across multiple phones.",
+      "A salon owner in Hamra reported that he uses a paper notebook with a receptionist, and that no double bookings were recorded during the period he mentioned.",
+      "A nail studio owner in Byblos reported that clients book through Instagram direct messages, and that no-shows cause her to miss some appointments.",
+      "A barber in Mar Mikhael reported that he relies on walk-in customers and sees no need for a booking system.",
+      "A salon owner in Verdun reported that he tried a booking app, but clients continued to call by phone, so he stopped using it.",
+      "A salon manager in Kaslik reported that he would like to use reminders to reduce no-shows, but has not looked for a tool to do so.",
+      "The interviews indicate differences in needs and working methods among the businesses covered; they are not sufficient to establish that appointment management is a general problem or that a unified tool would be adopted."
+    ],
+    "contradictions_en": [
+      "The report from Achrafieh of recurring double bookings differs from the report from Hamra, where no such problem was recorded during the period mentioned. This is a difference between two businesses, not a direct contradiction concerning the same business (ev501, ev502).",
+      "Some reports suggest a possible need for appointment management or reminders, while the barber in Mar Mikhael relies on walk-ins, and an app trial in Verdun faltered because clients continued to call. These reports indicate differences in need and acceptance of tools, not a uniform outcome (ev503, ev504, ev505, ev506)."
+    ],
+    "unknowns_en": [
+      "There is insufficient evidence to estimate how widespread the problem is among beauty salons in Lebanon, or how it varies by business type and region.",
+      "It is not known whether salons would adopt a new tool while some clients continue to book by phone or through messages.",
+      "There is no direct data on salons’ willingness to pay, market size, or monthly search volume.",
+      "The available reports are interviews with individual businesses and are insufficient to estimate total demand or represent the sector."
+    ],
+    "success_threshold_en": "The test is considered successful if at least 8 out of 20 salons agree to begin an operational trial, not merely to express verbal interest.",
+    "rationale_en": "The hypothesis being tested is that some salons facing difficulties coordinating bookings or dealing with no-shows will agree to try a unified tool. The variation in reports, and the unsuccessful app trial in Verdun, make testing actual behavior more important than relying on expressions of interest alone."
+  },
+  "repaired": false,
+  "prompt_version": "assess.v1-22f56ae23da2",
+  "ledger": [
+    {
+      "stage": "synthesize",
+      "model": "gpt-6-luna",
+      "outcome": "ok",
+      "usage": {
+        "InputTokens": 1111,
+        "CachedTokens": 1108,
+        "OutputTokens": 1895,
+        "ReasoningTokens": 725
+      },
+      "cost_usd": 0.00095888,
+      "latency_ms": 19241,
+      "rate_card": "openai-2026-10-25"
+    },
+    {
+      "stage": "check",
+      "model": "gpt-6.1-sol",
+      "outcome": "ok",
+      "usage": {
+        "InputTokens": 1693,
+        "CachedTokens": 0,
+        "OutputTokens": 345,
+        "ReasoningTokens": 0
+      },
+      "cost_usd": 0.006836,
+      "latency_ms": 6477,
+      "rate_card": "openai-2026-10-25"
+    },
+    {
+      "stage": "translate",
+      "model": "gpt-6-luna",
+      "outcome": "ok",
+      "usage": {
+        "InputTokens": 951,
+        "CachedTokens": 0,
+        "OutputTokens": 651,
+        "ReasoningTokens": 0
+      },
+      "cost_usd": 0.00042060000000000003,
+      "latency_ms": 6461,
+      "rate_card": "openai-2026-10-25"
+    }
+  ],
+  "cost_usd": 0.008215479999999999,
+  "duration_ms": 32180
+}

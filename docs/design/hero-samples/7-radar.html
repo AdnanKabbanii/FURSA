@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 7 — Radar sweep</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 44% 38% at 50% 48%, var(--canvas) 0%, transparent 100%); opacity: .6; }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Radar sweep.</b> A slow scan over range rings; points light as the beam passes and fade after. "Scanning for signal". LB / SA / AE are the three coverage markets, decorative only. The sweep reverses in Arabic.</p>
+</section>
+<script src="base.js"></script>
+<script>
+const TAU = Math.PI * 2;
+const BLIPS = [["LB", 0.62, 0.62], ["SA", 2.5, 0.8], ["AE", 4.1, 0.7], [null, 1.3, 0.9], [null, 3.2, 0.85], [null, 5.2, 0.78], [null, 5.8, 0.6], [null, 0.2, 0.95], [null, 3.9, 0.95], [null, 2.0, 0.55]];
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  ctx.clearRect(0, 0, s.w, s.h);
+  const cx = s.w / 2, cy = s.h * 0.5, R = Math.max(s.w * 0.5, s.h * 0.75), rtl = document.documentElement.dir === "rtl", dir = rtl ? -1 : 1;
+  const beam = ((s.t * 0.55 * dir) % TAU + TAU) % TAU;
+  ctx.lineWidth = 1;
+  for (let i = 1; i <= 6; i++) { ctx.strokeStyle = `rgba(${s.rgb},${i % 2 ? 0.12 : 0.08})`; ctx.setLineDash(i % 2 ? [] : [3, 7]); ctx.beginPath(); ctx.arc(cx, cy, R * i / 6, 0, TAU); ctx.stroke(); }
+  ctx.setLineDash([]);
+  const rt = R * 0.5; ctx.strokeStyle = `rgba(${s.rgb},.25)`;
+  for (let a = 0; a < 120; a++) { const th = a / 120 * TAU, l = a % 10 === 0 ? 10 : 4; ctx.beginPath(); ctx.moveTo(cx + Math.cos(th) * rt, cy + Math.sin(th) * rt); ctx.lineTo(cx + Math.cos(th) * (rt + l), cy + Math.sin(th) * (rt + l)); ctx.stroke(); }
+  ctx.strokeStyle = `rgba(${s.rgb},.1)`; ctx.beginPath(); ctx.moveTo(cx - R, cy); ctx.lineTo(cx + R, cy); ctx.moveTo(cx, cy - R); ctx.lineTo(cx, cy + R); ctx.stroke();
+  // Sweep wedge trails behind the beam (0.17 of a turn ≈ 61°).
+  if (ctx.createConicGradient) {
+    const a = s.dark ? 0.14 : 0.12, tail = 0.12;
+    const cg = ctx.createConicGradient(rtl ? beam : beam - tail * TAU, cx, cy);
+    if (rtl) { cg.addColorStop(0, `rgba(${s.rgb},${a})`); cg.addColorStop(tail, `rgba(${s.rgb},0)`); cg.addColorStop(1, `rgba(${s.rgb},0)`); }
+    else { cg.addColorStop(0, `rgba(${s.rgb},0)`); cg.addColorStop(tail, `rgba(${s.rgb},${a})`); cg.addColorStop(Math.min(1, tail + 0.001), `rgba(${s.rgb},0)`); cg.addColorStop(1, `rgba(${s.rgb},0)`); }
+    ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.fill();
+  }
+  ctx.strokeStyle = `rgba(${s.rgb},.7)`; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(beam) * R, cy + Math.sin(beam) * R); ctx.stroke();
+  ctx.font = "500 11px " + getComputedStyle(document.body).fontFamily; ctx.textAlign = "center";
+  for (const [label, th, rr] of BLIPS) {
+    const th2 = rtl ? TAU - th : th;
+    let since = (beam - th2) * dir; since = ((since % TAU) + TAU) % TAU;
+    const glow = Math.exp(-since * 1.1), x = cx + Math.cos(th2) * R * rr * 0.5, y = cy + Math.sin(th2) * R * rr * 0.5;
+    ctx.fillStyle = `rgba(${s.rgb},${0.18 + glow * 0.8})`; ctx.beginPath(); ctx.arc(x, y, 2.5 + glow * 2.5, 0, TAU); ctx.fill();
+    ctx.strokeStyle = `rgba(${s.rgb},${glow * 0.5})`; ctx.beginPath(); ctx.arc(x, y, 6 + (1 - glow) * 16, 0, TAU); ctx.stroke();
+    if (label) { ctx.fillStyle = `rgba(${s.rgb},${0.35 + glow * 0.6})`; ctx.fillText(label, x, y - 14); }
+  }
+}, { maxDpr: 1.5, stillTime: 1.2 });
+</script>
+</body>
+</html>

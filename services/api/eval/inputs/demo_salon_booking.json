@@ -1,0 +1,56 @@
+{
+  "is_demo": true,
+  "idea": "Appointment scheduling for beauty salons",
+  "target_country": "LB",
+  "user_claims": "",
+  "evidence": [
+    {
+      "id": "ev501",
+      "country": "LB",
+      "observed_on": "2026-09-01",
+      "business_key": "b51",
+      "type": "interview",
+      "text": "Salon owner, Achrafieh: double bookings happen 'every week' because staff take bookings on three phones."
+    },
+    {
+      "id": "ev502",
+      "country": "LB",
+      "observed_on": "2026-09-03",
+      "business_key": "b52",
+      "type": "interview",
+      "text": "Salon owner, Hamra: one receptionist and a paper diary; says no double bookings in the past year."
+    },
+    {
+      "id": "ev503",
+      "country": "LB",
+      "observed_on": "2026-09-06",
+      "business_key": "b53",
+      "type": "interview",
+      "text": "Nail studio, Jbeil: clients book by Instagram DM; no-shows cost her 'a few appointments a week'."
+    },
+    {
+      "id": "ev504",
+      "country": "LB",
+      "observed_on": "2026-09-09",
+      "business_key": "b54",
+      "type": "interview",
+      "text": "Barber, Mar Mikhael: walk-ins only; sees no need for booking."
+    },
+    {
+      "id": "ev505",
+      "country": "LB",
+      "observed_on": "2026-09-12",
+      "business_key": "b55",
+      "type": "interview",
+      "text": "Salon owner, Verdun: tried a booking app in 2025, clients ignored it and kept calling; cancelled."
+    },
+    {
+      "id": "ev506",
+      "country": "LB",
+      "observed_on": "2026-09-15",
+      "business_key": "b56",
+      "type": "interview",
+      "text": "Salon manager, Kaslik: would like reminders to reduce no-shows but has not looked for a tool."
+    }
+  ]
+}

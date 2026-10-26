@@ -1,0 +1,29 @@
+/* Mic toggle that sits beside a field's label. */
+
+.dictate-wrap { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 0; }
+.dictate {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding-inline: 10px 12px;
+  border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted);
+  font: inherit; font-size: 12px; font-weight: 500; white-space: nowrap; cursor: pointer;
+  transition: color .2s ease, border-color .2s ease, background-color .2s ease;
+}
+.dictate .icon { width: 15px; height: 15px; }
+.dictate:hover { color: var(--ink); border-color: var(--line-strong); background: var(--chip); }
+.dictate:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.dictate[aria-pressed="true"] {
+  color: var(--brand); border-color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+}
+.dictate-pulse { position: relative; width: 8px; height: 8px; margin-inline: 3px; border-radius: 50%; background: var(--brand); }
+.dictate-pulse::after {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--brand);
+  animation: dictate-pulse 1.2s ease-out infinite;
+}
+@keyframes dictate-pulse { from { opacity: .8; scale: .6; } to { opacity: 0; scale: 1.6; } }
+.dictate-problem { max-width: 32ch; font-size: 12px; line-height: 1.4; color: var(--caution); text-align: end; }
+
+/* Generic form.tsx fields: label on one side, mic on the other. */
+.field-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+@media (prefers-reduced-motion: reduce) { .dictate-pulse::after { animation: none; } }
+.dictate:disabled { cursor: progress; opacity: .8; }

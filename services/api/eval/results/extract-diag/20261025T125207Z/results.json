@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-10-25T12:52:12.977321Z",
+  "is_demo": true,
+  "judges": [
+    "claude-opus-5-5",
+    "gpt-6.1-sol"
+  ],
+  "models": [
+    "gpt-6-luna"
+  ],
+  "results": [
+    {
+      "task": "extract",
+      "case_id": "E06_dialect_not_residence",
+      "model": "gpt-6-luna",
+      "rep": 1,
+      "output": "{\"buyer_segment\":null,\"current_workaround\":\"تدفع لمحاسب لترتيب الفواتير\",\"negated\":false,\"problem_present\":false,\"problem_summary_ar\":null,\"spend_amount\":500,\"spend_currency\":\"AED\",\"spend_period\":\"شهريًا\",\"stated_country\":\"AE\"}",
+      "checks": [
+        {
+          "name": "problem_present",
+          "pass": false,
+          "detail": "got false want true"
+        },
+        {
+          "name": "negated",
+          "pass": true,
+          "detail": "got false want false"
+        },
+        {
+          "name": "stated_country",
+          "pass": true,
+          "detail": "got AE want AE"
+        },
+        {
+          "name": "spend_amount",
+          "pass": true,
+          "detail": "got 500 want 500"
+        },
+        {
+          "name": "spend_currency",
+          "pass": true,
+          "detail": "got AED want AED"
+        }
+      ],
+      "score": 0.8,
+      "usage": {
+        "InputTokens": 412,
+        "CachedTokens": 0,
+        "OutputTokens": 179,
+        "ReasoningTokens": 104
+      },
+      "cost_usd": 0.00013069999999999998,
+      "latency_ms": 5449,
+      "judge_cost_usd": 0
+    }
+  ],
+  "task_config": {
+    "extract": {},
+    "judge": {},
+    "synth": {},
+    "translate": {}
+  }
+}

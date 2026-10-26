@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 6 — Horizon grid</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 46% 36% at 50% 42%, var(--canvas) 0%, transparent 100%); opacity: .55; }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Horizon grid.</b> A perspective plane rolling toward a soft horizon glow: "the market ahead". The pointer slides the vanishing point.</p>
+</section>
+<script src="base.js"></script>
+<script>
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  ctx.clearRect(0, 0, s.w, s.h);
+  const hy = s.h * 0.64, vx = s.w * (0.5 + (s.mx - 0.5) * 0.18), t = s.t;
+  const g = ctx.createRadialGradient(vx, hy, 0, vx, hy, s.w * 0.55);
+  g.addColorStop(0, `rgba(${s.rgb},${s.dark ? 0.32 : 0.22})`); g.addColorStop(0.35, `rgba(${s.rgb},0.08)`); g.addColorStop(1, `rgba(${s.rgb},0)`);
+  ctx.fillStyle = g; ctx.fillRect(0, hy - s.h * 0.5, s.w, s.h * 0.7);
+  const hl = ctx.createLinearGradient(0, 0, s.w, 0); hl.addColorStop(0, `rgba(${s.rgb},0)`); hl.addColorStop(0.5, `rgba(${s.rgb},.7)`); hl.addColorStop(1, `rgba(${s.rgb},0)`);
+  ctx.strokeStyle = hl; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, hy); ctx.lineTo(s.w, hy); ctx.stroke();
+  // Horizontal lines scroll toward the viewer; spacing grows with depth.
+  const depth = s.h - hy, N = 18, off = (t * 0.7) % 1;
+  for (let i = 0; i < N; i++) {
+    const z = (i + off) / N, y = hy + depth * z * z, a = Math.min(1, z * 2.4) * 0.5;
+    ctx.strokeStyle = `rgba(${s.rgb},${a})`; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(s.w, y); ctx.stroke();
+  }
+  // Verticals converge on the vanishing point.
+  for (let k = -16; k <= 16; k++) {
+    const bx = vx + k * s.w * 0.165, a = 0.42 * (1 - Math.abs(k) / 18);
+    const lg = ctx.createLinearGradient(0, hy, 0, s.h); lg.addColorStop(0, `rgba(${s.rgb},0)`); lg.addColorStop(1, `rgba(${s.rgb},${a})`);
+    ctx.strokeStyle = lg; ctx.beginPath(); ctx.moveTo(vx + k * 8, hy); ctx.lineTo(bx, s.h); ctx.stroke();
+  }
+  for (let i = 0; i < 60; i++) {
+    const x = (Math.sin(i * 91.7) * 0.5 + 0.5) * s.w, y = (Math.sin(i * 47.3 + 2) * 0.5 + 0.5) * hy * 0.85;
+    const tw = 0.35 + 0.65 * Math.abs(Math.sin(t * 0.8 + i)); ctx.fillStyle = `rgba(${s.rgb},${0.5 * tw * (s.dark ? 1 : 0.5)})`; ctx.fillRect(x, y, 1.4, 1.4);
+  }
+}, { maxDpr: 1.5 });
+</script>
+</body>
+</html>

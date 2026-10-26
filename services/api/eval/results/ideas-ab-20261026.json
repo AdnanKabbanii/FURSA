@@ -1,0 +1,1310 @@
+[
+  {
+    "profile": "DEMO-1 Beirut seller with software skills",
+    "drafter": "gpt-6-luna",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"LB\",\n  \"budget_band\": \"1k_5k\",\n  \"skills\": [\n    \"sales\",\n    \"software\"\n  ],\n  \"weekly_hours\": 15,\n  \"goal\": \"side_income\",\n  \"interests\": \"restaurants and small shops\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] LB, Employment-to-population ratio, age 15+ (%): 43.3 percent (2019). Source: ILOSTAT\n[f2] LB, Informal employment rate (% of total employment): 55.4 percent (2019). Source: ILOSTAT\n[f3] LB, Youth not in employment, education or training (% of ages 15-24): 23.5 percent (2019). Source: ILOSTAT\n[f4] LB, Youth unemployment rate, age 15-24 (%): 23.3 percent (2019). Source: ILOSTAT\n[f5] LB, Unemployment rate, age 15+ (%): 11.3 percent (2019). Source: ILOSTAT\n[f6] LB, Gross enrolment ratio, secondary education (%): 63.7 percent (2024). Source: UNESCO UIS education data\n[f7] LB, Adult literacy rate, age 15+ (%): 92 percent (2019). Source: UNESCO UIS education data\n[f8] LB, Government expenditure on education (% of GDP): 1.2 percent (2024). Source: UNESCO UIS education data\n[f9] LB, Foreign direct investment, net inflows (% of GDP): 6.7 percent (2024). Source: World Development Indicators\n[f10] LB, Personal remittances received (% of GDP): 33.3 percent (2023). Source: World Development Indicators\n[f11] LB, Inflation, consumer prices (annual %): 14.5 percent (2025). Source: World Development Indicators\n[f12] LB, Domestic credit to private sector by banks (% of GDP): 106.5 percent (2017). Source: World Development Indicators\n[f13] LB, Account ownership at a financial institution or mobile-money service (% of ages 15+): 23 percent (2024). Source: World Development Indicators\n[f14] LB, Mobile cellular subscriptions (per 100 people): 74 per_100_people (2022). Source: World Development Indicators\n[f15] LB, Fixed broadband subscriptions (per 100 people): 7.2 per_100_people (2022). Source: World Development Indicators\n[f16] LB, Secure internet servers (per 1 million people): 267.3 count (2024). Source: World Development Indicators\n[f17] LB, Individuals using the internet (% of population): 80.6 percent (2024). Source: World Development Indicators\n[f18] LB, Household consumption per capita (constant 2015 US$): 6386.6 usd (2024). Source: World Development Indicators\n[f19] LB, Exports of goods and services (% of GDP): 23.3 percent (2024). Source: World Development Indicators\n[f20] LB, Services, value added (% of GDP): 35.7 percent (2024). Source: World Development Indicators\n[f21] LB, GDP (current US$): 25971643441.3 usd (2024). Source: World Development Indicators\n[f22] LB, GDP per capita (current US$): 4473.2 usd (2024). Source: World Development Indicators\n[f23] LB, School enrolment, tertiary (% gross): 54.4 percent (2023). Source: World Development Indicators\n[f24] LB, Self-employed (% of total employment, modelled ILO estimate): 28.3 percent (2023). Source: World Development Indicators\n[f25] LB, Vulnerable employment (% of total employment, modelled ILO estimate): 19.3 percent (2023). Source: World Development Indicators\n[f26] LB, Labour force participation rate (% of population 15+, modelled ILO estimate): 43.4 percent (2023). Source: World Development Indicators\n[f27] LB, Labour force, total: 1837294 people (2023). Source: World Development Indicators\n[f28] LB, Unemployment, total (% of labour force, modelled ILO estimate): 10.9 percent (2023). Source: World Development Indicators\n[f29] LB, Population ages 15-64 (% of total population): 63.9 percent (2025). Source: World Development Indicators\n[f30] LB, Population growth (annual %): 0.7 percent (2025). Source: World Development Indicators\n[f31] LB, Population: 5849421 people (2025). Source: World Development Indicators\n[f32] LB, Urban population (% of total population): 90.9 percent (2025). Source: World Development Indicators\n[f33] LB, International tourism, number of arrivals: 1936000 people (2019). Source: World Development Indicators\n[f34] LB, Restaurants mapped (lower bound, volunteer-mapped): 1520 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f35] LB, Pharmacies mapped (lower bound, volunteer-mapped): 1031 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] LB, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 734 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] LB, Cafés mapped (lower bound, volunteer-mapped): 583 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] LB, Clothing shops mapped (lower bound, volunteer-mapped): 473 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] LB, Bakeries mapped (lower bound, volunteer-mapped): 471 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] LB, Banks mapped (lower bound, volunteer-mapped): 418 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] LB, Hotels and guest houses mapped (lower bound, volunteer-mapped): 399 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] LB, Beauty and hair salons mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] LB, Car repair shops mapped (lower bound, volunteer-mapped): 161 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] LB, Electronics and computer shops mapped (lower bound, volunteer-mapped): 145 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] LB, Mobile phone shops mapped (lower bound, volunteer-mapped): 142 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] LB, Furniture and decor shops mapped (lower bound, volunteer-mapped): 126 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] LB, Shops that list a website, mapped (lower bound, volunteer-mapped): 101 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] LB, Florists and gift shops mapped (lower bound, volunteer-mapped): 100 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] LB, Gyms mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] LB, Clinics mapped (lower bound, volunteer-mapped): 62 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] LB, Car washes mapped (lower bound, volunteer-mapped): 46 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] LB, Printing and stationery shops mapped (lower bound, volunteer-mapped): 38 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] LB, Dentists mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] LB, Opticians mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] LB, Travel agencies mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] LB, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 28 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] LB, Event venues and conference centres mapped (lower bound, volunteer-mapped): 27 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] LB, Pet shops mapped (lower bound, volunteer-mapped): 17 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] LB, Kindergartens mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] LB, Electronics repair workshops mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] LB, Photographers mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] LB, Veterinary clinics mapped (lower bound, volunteer-mapped): 9 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] LB, Estate agents mapped (lower bound, volunteer-mapped): 5 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] LB, Tailors mapped (lower bound, volunteer-mapped): 4 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] LB, Language and prep schools mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] LB, Coworking spaces mapped (lower bound, volunteer-mapped): 0 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "قائمة مطعم رقمية سهلة التحديث",
+        "title_en": "An easy-to-update digital restaurant menu",
+        "buyer_ar": "أصحاب المطاعم المستقلة في لبنان.",
+        "buyer_en": "Owners of independent restaurants in Lebanon.",
+        "problem_ar": "قد يجد بعض أصحاب المطاعم صعوبة في تحديث قوائم الطعام الرقمية بسرعة عند تغيّر الأصناف أو الأسعار.",
+        "problem_en": "Some restaurant owners may find it difficult to update digital menus quickly when items or prices change.",
+        "fit_ar": "تنسجم الفكرة مع اهتمامك بالمطاعم ومهاراتك في المبيعات والبرمجيات. يمكن اختبارها بخدمة يدوية وأدوات بسيطة، بما يناسب عملاً جانبياً محدود الساعات والميزانية. تشير البيانات إلى مطاعم مرصودة على الخريطة في لبنان، لكنها لا تثبت وجود طلب.",
+        "fit_en": "This fits your interest in restaurants and your sales and software skills. You can test it as a manual service with simple tools, suited to a low-cost side project with limited weekly hours. The data records restaurants mapped in Lebanon, but does not establish demand.",
+        "context_fact_ids": [
+          "f34"
+        ],
+        "unknowns_ar": [
+          "مدى تكرار مشكلة تحديث القوائم لدى المطاعم المستهدفة.",
+          "استعداد أصحاب المطاعم للدفع مقابل الخدمة.",
+          "السعر المناسب وطريقة تقديم الدعم والصيانة."
+        ],
+        "unknowns_en": [
+          "How often target restaurants experience menu-update problems.",
+          "Whether restaurant owners are willing to pay for the service.",
+          "The suitable price and way to provide support and maintenance."
+        ],
+        "riskiest_assumption_ar": "أن أصحاب المطاعم يرون مشكلة تحديث القوائم مهمة بما يكفي لدفع مقابل حلها.",
+        "riskiest_assumption_en": "Restaurant owners consider menu updates important enough to pay for a solution.",
+        "first_test_ar": "تحدث مع أصحاب مطاعم واعرض عليهم إعداد قائمة رقمية بسيطة قابلة للتحديث ورمز استجابة سريعة، ثم اقترح تجربة مدفوعة قصيرة.",
+        "first_test_en": "Talk with restaurant owners, offer to set up a simple editable digital menu and QR code, then propose a short paid pilot.",
+        "success_threshold_ar": "النجاح هو الحصول على موافقة مكتوبة من صاحب مطعم على تجربة مدفوعة.",
+        "success_threshold_en": "Success means obtaining written agreement from a restaurant owner to try a paid pilot."
+      },
+      {
+        "title_ar": "متابعة بسيطة للمخزون وإعادة الطلب",
+        "title_en": "Simple stock tracking and reorder reminders",
+        "buyer_ar": "أصحاب متاجر البقالة والمتاجر الصغيرة في لبنان.",
+        "buyer_en": "Owners of grocery and small retail shops in Lebanon.",
+        "problem_ar": "قد لا يملك بعض أصحاب المتاجر طريقة سهلة لملاحظة نفاد الأصناف المتكررة وإعادة طلبها في الوقت المناسب.",
+        "problem_en": "Some shop owners may lack an easy way to spot when regularly sold items are running low and reorder them in time.",
+        "fit_ar": "تستفيد الفكرة من مهاراتك البرمجية والبيعية واهتمامك بالمتاجر، ويمكن تقديمها يدوياً في البداية لتقليل التكلفة. تشير البيانات إلى متاجر بقالة ومتاجر صغيرة مرصودة على الخريطة في لبنان، ولا تثبت أن أصحابها يحتاجون هذا الحل أو سيدفعون مقابله.",
+        "fit_en": "The idea uses your software and sales skills and your interest in shops. It can begin as a manual service to keep costs low. The data records grocery and small shops mapped in Lebanon; it does not show that their owners need or would pay for this solution.",
+        "context_fact_ids": [
+          "f36"
+        ],
+        "unknowns_ar": [
+          "هل تمثل مشكلة نفاد الأصناف أولوية لدى المتاجر المستهدفة؟",
+          "هل تناسب جداول البيانات وطريقة التذكير سير العمل الحالي؟",
+          "هل سيدفع أصحاب المتاجر مقابل الخدمة، وما السعر المناسب؟"
+        ],
+        "unknowns_en": [
+          "Whether running out of items is a priority problem for target shops.",
+          "Whether spreadsheets and the reminder method fit their current workflow.",
+          "Whether shop owners would pay for the service, and at what price."
+        ],
+        "riskiest_assumption_ar": "أن أصحاب المتاجر يواجهون فعلاً صعوبة متكررة في متابعة المخزون، ويرغبون في تغيير طريقتهم الحالية.",
+        "riskiest_assumption_en": "Shop owners have recurring difficulty tracking stock and are willing to change their current process.",
+        "first_test_ar": "تحدث مع أصحاب المتاجر واعرض عليهم تجربة سجل بسيط لمتابعة الأصناف سريعة الحركة وتذكيرهم بإعادة طلبها. نفّذ السجل يدوياً باستخدام جدول بيانات قبل بناء أي برنامج.",
+        "first_test_en": "Talk with shop owners and offer a trial of a simple tracker for fast-moving items and reorder reminders. Run it manually in a spreadsheet before building software.",
+        "success_threshold_ar": "النجاح هو أن يوافق صاحب متجر على تجربة مدفوعة للسجل بعد اختبار عملي باستخدام بيانات أصناف متجره.",
+        "success_threshold_en": "Success means a shop owner agrees to a paid trial of the tracker after a hands-on test using the shop's item data."
+      },
+      {
+        "title_ar": "تنظيم طلبات المخابز المسبقة",
+        "title_en": "Organizing bakery advance orders",
+        "buyer_ar": "أصحاب المخابز الصغيرة التي تستقبل طلبات مسبقة أو مخصصة في لبنان.",
+        "buyer_en": "Owners of small bakeries in Lebanon that take advance or custom orders.",
+        "problem_ar": "قد يصعب على بعض المخابز تنظيم الطلبات المسبقة أو المخصصة الواردة عبر قنوات مختلفة ومتابعة مواعيد استلامها.",
+        "problem_en": "Some bakeries may find it difficult to organize advance or custom orders arriving through different channels and track pickup times.",
+        "fit_ar": "هذه فكرة مختلفة عن تحسين القوائم أو متابعة المخزون، وتناسب اهتمامك بالمتاجر ومهاراتك في البيع والبرمجيات. يمكن اختبارها بخدمة إعداد يدوية قليلة التكلفة وبجهد محدود، دون التزام ببناء منتج كامل.",
+        "fit_en": "This differs from menu updates or stock tracking and fits your interest in shops and your sales and software skills. You can test it as a low-cost setup service with limited effort, without committing to building a full product.",
+        "context_fact_ids": [
+          "f39"
+        ],
+        "unknowns_ar": [
+          "كم مرة تستقبل المخابز المستهدفة طلبات مسبقة أو مخصصة؟",
+          "هل تسبب الطلبات الموزعة بين قنوات مختلفة مشكلات فعلية؟",
+          "هل سيدفع أصحاب المخابز مقابل خدمة تنظيم الطلبات؟"
+        ],
+        "unknowns_en": [
+          "How often target bakeries receive advance or custom orders.",
+          "Whether orders spread across different channels cause real problems.",
+          "Whether bakery owners would pay for an order-organization service."
+        ],
+        "riskiest_assumption_ar": "أن المخابز المستهدفة تتلقى ما يكفي من الطلبات المسبقة أو المخصصة لتفضّل استخدام سجل موحد.",
+        "riskiest_assumption_en": "Target bakeries receive enough advance or custom orders to prefer using a shared order log.",
+        "first_test_ar": "تحدث مع أصحاب المخابز واعرض إعداد نموذج طلب بسيط وسجل موحد لمتابعة الطلبات ومواعيد الاستلام. جرّب الخدمة يدوياً مع مخبز واحد قبل تطوير برنامج.",
+        "first_test_en": "Talk with bakery owners and offer a simple order form and one shared log for tracking orders and pickup times. Try the service manually with a bakery before developing software.",
+        "success_threshold_ar": "النجاح هو أن يوافق صاحب مخبز على تجربة مدفوعة بعد استخدام النموذج والسجل في طلبات فعلية.",
+        "success_threshold_en": "Success means a bakery owner agrees to a paid trial after using the form and log for real orders."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.0115549,
+    "duration_ms": 38402,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6-luna",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2849,
+          "CachedTokens": 0,
+          "OutputTokens": 2652,
+          "ReasoningTokens": 878
+        },
+        "cost_usd": 0.0016109000000000002,
+        "latency_ms": 31789,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4117,
+          "CachedTokens": 0,
+          "OutputTokens": 171,
+          "ReasoningTokens": 64
+        },
+        "cost_usd": 0.009944,
+        "latency_ms": 6612,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-1 Beirut seller with software skills",
+    "drafter": "gpt-6.1-sol",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"LB\",\n  \"budget_band\": \"1k_5k\",\n  \"skills\": [\n    \"sales\",\n    \"software\"\n  ],\n  \"weekly_hours\": 15,\n  \"goal\": \"side_income\",\n  \"interests\": \"restaurants and small shops\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] LB, Employment-to-population ratio, age 15+ (%): 43.3 percent (2019). Source: ILOSTAT\n[f2] LB, Informal employment rate (% of total employment): 55.4 percent (2019). Source: ILOSTAT\n[f3] LB, Youth not in employment, education or training (% of ages 15-24): 23.5 percent (2019). Source: ILOSTAT\n[f4] LB, Youth unemployment rate, age 15-24 (%): 23.3 percent (2019). Source: ILOSTAT\n[f5] LB, Unemployment rate, age 15+ (%): 11.3 percent (2019). Source: ILOSTAT\n[f6] LB, Gross enrolment ratio, secondary education (%): 63.7 percent (2024). Source: UNESCO UIS education data\n[f7] LB, Adult literacy rate, age 15+ (%): 92 percent (2019). Source: UNESCO UIS education data\n[f8] LB, Government expenditure on education (% of GDP): 1.2 percent (2024). Source: UNESCO UIS education data\n[f9] LB, Foreign direct investment, net inflows (% of GDP): 6.7 percent (2024). Source: World Development Indicators\n[f10] LB, Personal remittances received (% of GDP): 33.3 percent (2023). Source: World Development Indicators\n[f11] LB, Inflation, consumer prices (annual %): 14.5 percent (2025). Source: World Development Indicators\n[f12] LB, Domestic credit to private sector by banks (% of GDP): 106.5 percent (2017). Source: World Development Indicators\n[f13] LB, Account ownership at a financial institution or mobile-money service (% of ages 15+): 23 percent (2024). Source: World Development Indicators\n[f14] LB, Mobile cellular subscriptions (per 100 people): 74 per_100_people (2022). Source: World Development Indicators\n[f15] LB, Fixed broadband subscriptions (per 100 people): 7.2 per_100_people (2022). Source: World Development Indicators\n[f16] LB, Secure internet servers (per 1 million people): 267.3 count (2024). Source: World Development Indicators\n[f17] LB, Individuals using the internet (% of population): 80.6 percent (2024). Source: World Development Indicators\n[f18] LB, Household consumption per capita (constant 2015 US$): 6386.6 usd (2024). Source: World Development Indicators\n[f19] LB, Exports of goods and services (% of GDP): 23.3 percent (2024). Source: World Development Indicators\n[f20] LB, Services, value added (% of GDP): 35.7 percent (2024). Source: World Development Indicators\n[f21] LB, GDP (current US$): 25971643441.3 usd (2024). Source: World Development Indicators\n[f22] LB, GDP per capita (current US$): 4473.2 usd (2024). Source: World Development Indicators\n[f23] LB, School enrolment, tertiary (% gross): 54.4 percent (2023). Source: World Development Indicators\n[f24] LB, Self-employed (% of total employment, modelled ILO estimate): 28.3 percent (2023). Source: World Development Indicators\n[f25] LB, Vulnerable employment (% of total employment, modelled ILO estimate): 19.3 percent (2023). Source: World Development Indicators\n[f26] LB, Labour force participation rate (% of population 15+, modelled ILO estimate): 43.4 percent (2023). Source: World Development Indicators\n[f27] LB, Labour force, total: 1837294 people (2023). Source: World Development Indicators\n[f28] LB, Unemployment, total (% of labour force, modelled ILO estimate): 10.9 percent (2023). Source: World Development Indicators\n[f29] LB, Population ages 15-64 (% of total population): 63.9 percent (2025). Source: World Development Indicators\n[f30] LB, Population growth (annual %): 0.7 percent (2025). Source: World Development Indicators\n[f31] LB, Population: 5849421 people (2025). Source: World Development Indicators\n[f32] LB, Urban population (% of total population): 90.9 percent (2025). Source: World Development Indicators\n[f33] LB, International tourism, number of arrivals: 1936000 people (2019). Source: World Development Indicators\n[f34] LB, Restaurants mapped (lower bound, volunteer-mapped): 1520 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f35] LB, Pharmacies mapped (lower bound, volunteer-mapped): 1031 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] LB, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 734 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] LB, Cafés mapped (lower bound, volunteer-mapped): 583 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] LB, Clothing shops mapped (lower bound, volunteer-mapped): 473 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] LB, Bakeries mapped (lower bound, volunteer-mapped): 471 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] LB, Banks mapped (lower bound, volunteer-mapped): 418 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] LB, Hotels and guest houses mapped (lower bound, volunteer-mapped): 399 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] LB, Beauty and hair salons mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] LB, Car repair shops mapped (lower bound, volunteer-mapped): 161 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] LB, Electronics and computer shops mapped (lower bound, volunteer-mapped): 145 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] LB, Mobile phone shops mapped (lower bound, volunteer-mapped): 142 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] LB, Furniture and decor shops mapped (lower bound, volunteer-mapped): 126 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] LB, Shops that list a website, mapped (lower bound, volunteer-mapped): 101 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] LB, Florists and gift shops mapped (lower bound, volunteer-mapped): 100 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] LB, Gyms mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] LB, Clinics mapped (lower bound, volunteer-mapped): 62 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] LB, Car washes mapped (lower bound, volunteer-mapped): 46 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] LB, Printing and stationery shops mapped (lower bound, volunteer-mapped): 38 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] LB, Dentists mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] LB, Opticians mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] LB, Travel agencies mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] LB, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 28 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] LB, Event venues and conference centres mapped (lower bound, volunteer-mapped): 27 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] LB, Pet shops mapped (lower bound, volunteer-mapped): 17 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] LB, Kindergartens mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] LB, Electronics repair workshops mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] LB, Photographers mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] LB, Veterinary clinics mapped (lower bound, volunteer-mapped): 9 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] LB, Estate agents mapped (lower bound, volunteer-mapped): 5 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] LB, Tailors mapped (lower bound, volunteer-mapped): 4 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] LB, Language and prep schools mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] LB, Coworking spaces mapped (lower bound, volunteer-mapped): 0 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "فرضية: خدمة تحديث قوائم الطعام للمطاعم",
+        "title_en": "Hypothesis: Restaurant Menu Update Service",
+        "buyer_ar": "مالك مطعم مستقل في لبنان يتولى تحديث قائمة الطعام والأسعار بنفسه.",
+        "buyer_en": "An independent restaurant owner in Lebanon who handles menu and price updates personally.",
+        "problem_ar": "فرضية: قد يواجه أصحاب المطاعم عملاً متكرراً لتحديث الأسعار وتوحيد قائمة الطعام بين النسخ المطبوعة والروابط الرقمية، وقد يفيدهم تفويض هذه المهمة.",
+        "problem_en": "Hypothesis: restaurant owners may face repetitive work updating prices and keeping printed menus and digital links consistent, and may benefit from delegating it.",
+        "fit_ar": "توظّف الفكرة مهاراتك في البيع والبرمجيات، ويمكن اختبارها بأدوات جاهزة ضمن فئة ميزانيتك والعمل عليها ضمن 15 ساعة أسبوعياً بهدف دخل جانبي. تضم البيانات 1520 مطعماً مرسوماً تطوعياً على الخريطة؛ وهذا حد أدنى للتغطية المكانية، وليس دليلاً على الطلب أو حجم السوق.",
+        "fit_en": "This uses your sales and software skills and can be tested with existing tools within your budget band and 15 weekly hours, aiming for side income. The data includes 1520 volunteer-mapped restaurants; this is a lower bound on mapping coverage, not evidence of demand or market size.",
+        "context_fact_ids": [
+          "f34"
+        ],
+        "unknowns_ar": [
+          "وجود طلب فعلي على تفويض تحديث القوائم وتكرار الحاجة إليه.",
+          "استعداد المشتري للدفع والسعر المقبول لديه.",
+          "حجم السوق القابل للوصول؛ عدد المواقع المرسومة لا يحدده.",
+          "الربحية بعد احتساب وقت البيع والتعديلات والدعم.",
+          "سهولة استخدام القائمة على أجهزة العملاء واتصالاتهم."
+        ],
+        "unknowns_en": [
+          "Actual demand for delegated menu updates and how frequently they are needed.",
+          "Buyer willingness to pay and an acceptable price.",
+          "Reachable market size; mapped locations do not establish it.",
+          "Profitability after accounting for sales, revisions, and support time.",
+          "Menu usability on customers' devices and connections."
+        ],
+        "riskiest_assumption_ar": "يرى صاحب المطعم أن تفويض تحديث القائمة يستحق الدفع بدلاً من الاستمرار بطريقته الحالية.",
+        "riskiest_assumption_en": "The restaurant owner considers delegated menu updates worth paying for rather than continuing with the current process.",
+        "first_test_ar": "خلال أسبوعين، تحدّث مع أصحاب مطاعم محلية واطلب مشاهدة طريقة تحديث قوائمهم. اعرض نموذج قائمة قابلة للتعديل باستخدام بيانات يوافقون على مشاركتها، ثم قدّم تجربة مدفوعة محددة النطاق والسعر قبل بناء برنامج مخصص.",
+        "first_test_en": "Within two weeks, speak with local restaurant owners and ask to see how they update their menus. Show an editable menu using information they agree to share, then offer a paid pilot with a defined scope and price before building custom software.",
+        "success_threshold_ar": "حدّد مسبقاً أن النجاح يعني دفع عميل مقابل التجربة بالسعر المعروض، وقبوله القائمة المحدّثة، وإتمام العمل ضمن نطاق التسليم ووقت العمل المحددين قبل نهاية الاختبار.",
+        "success_threshold_en": "Decide in advance that success means a customer pays for the pilot at the offered price, accepts the updated menu, and the work is completed within the defined scope and time allowance before the test ends."
+      },
+      {
+        "title_ar": "فرضية: متابعة المقاسات والألوان لمتاجر الملابس",
+        "title_en": "Hypothesis: Size-and-Colour Tracking for Clothing Shops",
+        "buyer_ar": "مالك متجر ملابس صغير في لبنان يسجل المخزون يدوياً أو في جداول متفرقة.",
+        "buyer_en": "The owner of a small clothing shop in Lebanon who records inventory manually or across scattered spreadsheets.",
+        "problem_ar": "فرضية: قد يصعب على متجر الملابس معرفة المقاسات والألوان النافدة عندما لا تُحدَّث سجلات المخزون باستمرار، ما يجعل أداة متابعة بسيطة جديرة بالاختبار.",
+        "problem_en": "Hypothesis: a clothing shop may struggle to identify missing sizes and colours when inventory records are not kept current, making a simple tracking tool worth testing.",
+        "fit_ar": "تجمع الخدمة بين البيع وإعداد أداة برمجية بسيطة، دون شراء مخزون أو استبدال نظام المحاسبة. يمكن ضبط نطاقها ليتناسب مع ميزانيتك و15 ساعة أسبوعياً ودخل جانبي. تضم البيانات 473 متجر ملابس مرسوماً تطوعياً؛ العدد حد أدنى للتغطية ولا يثبت وجود مشترين للخدمة.",
+        "fit_en": "The service combines sales with setting up a simple software tool, without buying inventory or replacing accounting software. Its scope can fit your budget, 15 weekly hours, and side-income goal. The data includes 473 volunteer-mapped clothing shops; this is a mapping lower bound and does not establish buyers for the service.",
+        "context_fact_ids": [
+          "f38"
+        ],
+        "unknowns_ar": [
+          "وجود طلب فعلي على هذه الخدمة بدلاً من الأدوات الحالية.",
+          "الاستعداد للدفع مقابل الإعداد أو الدعم المستمر.",
+          "حجم السوق القابل للوصول، وهو غير مستنتج من بيانات الخرائط.",
+          "الربحية بعد احتساب تنظيف البيانات والتدريب والدعم.",
+          "انتظام تسجيل الحركات ودقة بيانات المخزون الأولية."
+        ],
+        "unknowns_en": [
+          "Actual demand for this service instead of existing tools.",
+          "Willingness to pay for setup or ongoing support.",
+          "Reachable market size, which cannot be inferred from mapping data.",
+          "Profitability after data cleanup, training, and support.",
+          "Consistency of stock recording and accuracy of opening inventory data."
+        ],
+        "riskiest_assumption_ar": "سيُحدّث موظفو المتجر حركات المخزون بانتظام بما يكفي لإنتاج تنبيهات موثوقة.",
+        "riskiest_assumption_en": "Shop staff will update stock movements consistently enough to produce reliable alerts.",
+        "first_test_ar": "خلال أسبوعين، راقب مع أصحاب متاجر ملابس كيفية تسجيل المبيعات ووصول البضائع، دون جمع بيانات العملاء. اعرض تجربة مدفوعة لإعداد جدول للمقاسات والألوان وتنبيهات إعادة الطلب، باستخدام جزء محدود من المخزون بدلاً من بناء نظام كامل.",
+        "first_test_en": "Within two weeks, review with clothing shop owners how they record sales and incoming stock, without collecting customer data. Offer a paid pilot to set up a size-and-colour spreadsheet with reorder flags, using a limited portion of inventory rather than building a complete system.",
+        "success_threshold_ar": "حدّد مسبقاً أن النجاح يعني دفع صاحب متجر مقابل الإعداد، وتسجيل جميع الحركات المتفق على متابعتها خلال التجربة، ومطابقة الرصيد النهائي للعد الفعلي، ضمن وقت العمل المحدد.",
+        "success_threshold_en": "Decide in advance that success means a shop owner pays for setup, all stock movements within the agreed scope are recorded during the pilot, and closing balances match a physical count, within the allocated work time."
+      },
+      {
+        "title_ar": "فرضية: تقارير مقارنة عروض الموردين للبقالات",
+        "title_en": "Hypothesis: Supplier Offer Comparison Reports for Groceries",
+        "buyer_ar": "مالك بقالة أو متجر تموين صغير في لبنان يقارن عروض الموردين بنفسه.",
+        "buyer_en": "The owner of a small grocery or convenience store in Lebanon who compares supplier offers personally.",
+        "problem_ar": "فرضية: قد تستغرق مقارنة عروض الموردين وقتاً بسبب اختلاف أحجام العبوات وشروط التوصيل، وقد يستفيد صاحب المتجر من تقرير موحّد يساعده على المقارنة دون ضمان توفير مالي.",
+        "problem_en": "Hypothesis: comparing supplier offers may take time because pack sizes and delivery terms differ, and a store owner may benefit from a standardised comparison report without any guarantee of savings.",
+        "fit_ar": "يمكن البدء بخدمة يدوية مدعومة بجدول، ثم أتمتة الأجزاء المتكررة بمهاراتك البرمجية. لا تحتاج إلى مخزون، ويمكن حصرها ضمن ميزانيتك و15 ساعة أسبوعياً لتحقيق هدف الدخل الجانبي. تضم البيانات 734 سوبرماركت ومتجر تموين مرسوماً تطوعياً؛ هذه تغطية دنيا وليست تقديراً للطلب.",
+        "fit_en": "You can begin with a spreadsheet-assisted manual service and later automate repetitive steps using your software skills. It requires no inventory and can be scoped to your budget and 15 weekly hours for your side-income goal. The data includes 734 volunteer-mapped supermarkets and convenience stores; this is minimum mapping coverage, not a demand estimate.",
+        "context_fact_ids": [
+          "f36"
+        ],
+        "unknowns_ar": [
+          "وجود طلب فعلي وتكرار الحاجة إلى تقارير المقارنة.",
+          "استعداد أصحاب المتاجر للدفع والسعر المقبول.",
+          "حجم السوق القابل للوصول؛ بيانات الخرائط لا تثبته.",
+          "الربحية بعد احتساب جمع العروض وتوحيدها ومراجعتها.",
+          "إمكانية الحصول على عروض قابلة للمقارنة وحداثة الأسعار والشروط."
+        ],
+        "unknowns_en": [
+          "Actual demand and how frequently comparison reports are needed.",
+          "Store owners' willingness to pay and an acceptable price.",
+          "Reachable market size; mapping data does not establish it.",
+          "Profitability after collecting, standardising, and checking offers.",
+          "Access to comparable offers and the freshness of prices and terms."
+        ],
+        "riskiest_assumption_ar": "يرى صاحب المتجر قيمة كافية في تفويض مقارنة العروض ليدفع مقابل التقرير.",
+        "riskiest_assumption_en": "The store owner sees enough value in delegating offer comparisons to pay for the report.",
+        "first_test_ar": "خلال أسبوعين، تحدّث مع أصحاب متاجر عن طريقة مقارنة عروض الموردين. بموافقتهم، استخدم عروضاً حديثة بعد حذف البيانات غير الضرورية لإعداد مقارنة يدوية توحّد حجم العبوة وشروط التوصيل. اعرض تقرير مقارنة مدفوعاً بسعر ونطاق محددين، دون شراء البضائع أو التفاوض نيابة عن المتجر.",
+        "first_test_en": "Within two weeks, speak with store owners about how they compare supplier offers. With permission, use recent offers with unnecessary information removed to prepare a manual comparison that standardises pack sizes and delivery terms. Offer a paid comparison report with a fixed price and scope, without buying goods or negotiating on the store's behalf.",
+        "success_threshold_ar": "حدّد مسبقاً أن النجاح يعني دفع صاحب متجر مقابل التقرير بالسعر المعروض، وتأكيده استخدام المقارنة في قرار شراء فعلي، مع إنجاز التقرير ضمن وقت العمل المتفق عليه قبل نهاية الاختبار.",
+        "success_threshold_en": "Decide in advance that success means a store owner pays for the report at the offered price, confirms using the comparison in an actual purchasing decision, and the report is delivered within the agreed work allowance before the test ends."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.045065999999999995,
+    "duration_ms": 73618,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2849,
+          "CachedTokens": 0,
+          "OutputTokens": 2868,
+          "ReasoningTokens": 433
+        },
+        "cost_usd": 0.034378,
+        "latency_ms": 69500,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4754,
+          "CachedTokens": 0,
+          "OutputTokens": 118,
+          "ReasoningTokens": 0
+        },
+        "cost_usd": 0.010688,
+        "latency_ms": 4118,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-2 designer, tiny budget, no interests given",
+    "drafter": "gpt-6-luna",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"LB\",\n  \"budget_band\": \"under_1k\",\n  \"skills\": [\n    \"design\",\n    \"marketing\"\n  ],\n  \"weekly_hours\": 10,\n  \"goal\": \"exploring\",\n  \"interests\": null\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] LB, Employment-to-population ratio, age 15+ (%): 43.3 percent (2019). Source: ILOSTAT\n[f2] LB, Informal employment rate (% of total employment): 55.4 percent (2019). Source: ILOSTAT\n[f3] LB, Youth not in employment, education or training (% of ages 15-24): 23.5 percent (2019). Source: ILOSTAT\n[f4] LB, Youth unemployment rate, age 15-24 (%): 23.3 percent (2019). Source: ILOSTAT\n[f5] LB, Unemployment rate, age 15+ (%): 11.3 percent (2019). Source: ILOSTAT\n[f6] LB, Gross enrolment ratio, secondary education (%): 63.7 percent (2024). Source: UNESCO UIS education data\n[f7] LB, Adult literacy rate, age 15+ (%): 92 percent (2019). Source: UNESCO UIS education data\n[f8] LB, Government expenditure on education (% of GDP): 1.2 percent (2024). Source: UNESCO UIS education data\n[f9] LB, Foreign direct investment, net inflows (% of GDP): 6.7 percent (2024). Source: World Development Indicators\n[f10] LB, Personal remittances received (% of GDP): 33.3 percent (2023). Source: World Development Indicators\n[f11] LB, Inflation, consumer prices (annual %): 14.5 percent (2025). Source: World Development Indicators\n[f12] LB, Domestic credit to private sector by banks (% of GDP): 106.5 percent (2017). Source: World Development Indicators\n[f13] LB, Account ownership at a financial institution or mobile-money service (% of ages 15+): 23 percent (2024). Source: World Development Indicators\n[f14] LB, Mobile cellular subscriptions (per 100 people): 74 per_100_people (2022). Source: World Development Indicators\n[f15] LB, Fixed broadband subscriptions (per 100 people): 7.2 per_100_people (2022). Source: World Development Indicators\n[f16] LB, Secure internet servers (per 1 million people): 267.3 count (2024). Source: World Development Indicators\n[f17] LB, Individuals using the internet (% of population): 80.6 percent (2024). Source: World Development Indicators\n[f18] LB, Household consumption per capita (constant 2015 US$): 6386.6 usd (2024). Source: World Development Indicators\n[f19] LB, Exports of goods and services (% of GDP): 23.3 percent (2024). Source: World Development Indicators\n[f20] LB, Services, value added (% of GDP): 35.7 percent (2024). Source: World Development Indicators\n[f21] LB, GDP (current US$): 25971643441.3 usd (2024). Source: World Development Indicators\n[f22] LB, GDP per capita (current US$): 4473.2 usd (2024). Source: World Development Indicators\n[f23] LB, School enrolment, tertiary (% gross): 54.4 percent (2023). Source: World Development Indicators\n[f24] LB, Self-employed (% of total employment, modelled ILO estimate): 28.3 percent (2023). Source: World Development Indicators\n[f25] LB, Vulnerable employment (% of total employment, modelled ILO estimate): 19.3 percent (2023). Source: World Development Indicators\n[f26] LB, Labour force participation rate (% of population 15+, modelled ILO estimate): 43.4 percent (2023). Source: World Development Indicators\n[f27] LB, Labour force, total: 1837294 people (2023). Source: World Development Indicators\n[f28] LB, Unemployment, total (% of labour force, modelled ILO estimate): 10.9 percent (2023). Source: World Development Indicators\n[f29] LB, Population ages 15-64 (% of total population): 63.9 percent (2025). Source: World Development Indicators\n[f30] LB, Population growth (annual %): 0.7 percent (2025). Source: World Development Indicators\n[f31] LB, Population: 5849421 people (2025). Source: World Development Indicators\n[f32] LB, Urban population (% of total population): 90.9 percent (2025). Source: World Development Indicators\n[f33] LB, International tourism, number of arrivals: 1936000 people (2019). Source: World Development Indicators\n[f34] LB, Restaurants mapped (lower bound, volunteer-mapped): 1520 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f35] LB, Pharmacies mapped (lower bound, volunteer-mapped): 1031 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] LB, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 734 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] LB, Cafés mapped (lower bound, volunteer-mapped): 583 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] LB, Clothing shops mapped (lower bound, volunteer-mapped): 473 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] LB, Bakeries mapped (lower bound, volunteer-mapped): 471 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] LB, Banks mapped (lower bound, volunteer-mapped): 418 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] LB, Hotels and guest houses mapped (lower bound, volunteer-mapped): 399 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] LB, Beauty and hair salons mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] LB, Car repair shops mapped (lower bound, volunteer-mapped): 161 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] LB, Electronics and computer shops mapped (lower bound, volunteer-mapped): 145 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] LB, Mobile phone shops mapped (lower bound, volunteer-mapped): 142 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] LB, Furniture and decor shops mapped (lower bound, volunteer-mapped): 126 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] LB, Shops that list a website, mapped (lower bound, volunteer-mapped): 101 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] LB, Florists and gift shops mapped (lower bound, volunteer-mapped): 100 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] LB, Gyms mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] LB, Clinics mapped (lower bound, volunteer-mapped): 62 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] LB, Car washes mapped (lower bound, volunteer-mapped): 46 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] LB, Printing and stationery shops mapped (lower bound, volunteer-mapped): 38 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] LB, Dentists mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] LB, Opticians mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] LB, Travel agencies mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] LB, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 28 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] LB, Event venues and conference centres mapped (lower bound, volunteer-mapped): 27 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] LB, Pet shops mapped (lower bound, volunteer-mapped): 17 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] LB, Kindergartens mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] LB, Electronics repair workshops mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] LB, Photographers mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] LB, Veterinary clinics mapped (lower bound, volunteer-mapped): 9 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] LB, Estate agents mapped (lower bound, volunteer-mapped): 5 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] LB, Tailors mapped (lower bound, volunteer-mapped): 4 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] LB, Language and prep schools mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] LB, Coworking spaces mapped (lower bound, volunteer-mapped): 0 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "حزمة قوائم ومنشورات للمطاعم والمقاهي",
+        "title_en": "Menu and post kits for restaurants and cafés",
+        "buyer_ar": "أصحاب المطاعم والمقاهي المستقلة في لبنان",
+        "buyer_en": "Owners of independent restaurants and cafés in Lebanon",
+        "problem_ar": "قد يجد بعض أصحاب المطاعم والمقاهي صعوبة في إبقاء قوائمهم ومنشوراتهم البصرية محدثة ومتناسقة. الفرضية هي أن خدمة صغيرة لتصميم قائمة سهلة التحديث وحزمة منشورات ستوفر عليهم جهدًا يرغبون في دفع مقابل له.",
+        "problem_en": "Some restaurant and café owners may find it difficult to keep their menus and visual posts up to date and consistent. The hypothesis is that a small service designing an easy-to-update menu and a set of posts would save effort they are willing to pay for.",
+        "fit_ar": "تستفيد الفكرة من مهاراتك في التصميم والتسويق، ويمكن اختبارها يدويًا من دون بناء برنامج أو شراء معدات. وهي ملائمة لميزانيتك المحدودة ووقتك الأسبوعي، كما تناسب مرحلة الاستكشاف. أعداد الأماكن المدرجة في الخرائط سياق للاكتشاف فقط، ولا تثبت وجود طلب.",
+        "fit_en": "The idea uses your design and marketing skills and can be tested manually without building software or buying equipment. It fits your limited budget and weekly availability, as well as your exploration goal. Mapped-place counts are only discovery context and do not prove demand.",
+        "context_fact_ids": [
+          "f34",
+          "f37"
+        ],
+        "unknowns_ar": [
+          "هل يعدّ أصحاب هذه الأعمال تحديث القوائم والمنشورات مشكلة مهمة؟",
+          "هل سيدفعون مقابل هذه الخدمة، وما شكل العرض الذي يفضلونه؟",
+          "ما البدائل التي يستخدمونها حاليًا، وهل يمكن الوصول إليهم بتكلفة وجهد مناسبين؟"
+        ],
+        "unknowns_en": [
+          "Do owners consider menu and post updates an important problem?",
+          "Would they pay for this service, and what type of offer would they prefer?",
+          "What alternatives do they currently use, and can they be reached with reasonable cost and effort?"
+        ],
+        "riskiest_assumption_ar": "أن أصحاب المطاعم والمقاهي يرون تحديث القوائم والمنشورات مشكلة ملحّة بما يكفي لدفع مقابل حل تصميمي بسيط.",
+        "riskiest_assumption_en": "Restaurant and café owners consider updating menus and posts urgent enough to pay for a simple design solution.",
+        "first_test_ar": "خلال أسبوعين، تواصل مع أصحاب مطاعم ومقاهٍ محلية، واسألهم كيف يحدّثون قوائم الطعام والمنشورات، ثم اعرض نموذجًا بصريًا لقائمة ثنائية اللغة وحزمة منشورات مبنية على محتواهم الحالي.",
+        "first_test_en": "Within two weeks, contact local restaurant and café owners, ask how they update their menus and posts, then show a visual sample of a bilingual menu and a set of posts based on their current content.",
+        "success_threshold_ar": "يُعد الاختبار ناجحًا إذا وافق مالك واحد على الأقل على تجربة مدفوعة بعد رؤية النموذج.",
+        "success_threshold_en": "Count the test as successful if at least one owner agrees to a paid trial after seeing the sample."
+      },
+      {
+        "title_ar": "دليل بصري للنزلاء عبر الهاتف",
+        "title_en": "A mobile-friendly visual guide for guests",
+        "buyer_ar": "مديرو الفنادق وبيوت الضيافة المستقلة في لبنان",
+        "buyer_en": "Managers of independent hotels and guest houses in Lebanon",
+        "problem_ar": "قد تكون معلومات الوصول والخدمات التي يتلقاها النزيل موزعة بين رسائل أو مستندات يصعب قراءتها على الهاتف. الفرضية هي أن منشآت الضيافة ستقدّر دليلًا بصريًا موجزًا وسهل المشاركة، معدًا من معلوماتها المعتمدة.",
+        "problem_en": "Arrival and service information given to guests may be spread across messages or documents that are hard to read on a phone. The hypothesis is that hospitality properties would value a concise, shareable visual guide made from their approved information.",
+        "fit_ar": "هذه خدمة تصميم وتسويق محدودة النطاق يمكن تنفيذها بأدوات بسيطة وبميزانية صغيرة، من دون تطوير تقني. ويمكنك تخصيص وقتك الأسبوعي للمحادثات وإعداد نموذج واحد قبل الالتزام بعمل أكبر. قوائم الفنادق المدرجة في الخرائط لا تدل على الطلب أو القدرة على الدفع.",
+        "fit_en": "This is a limited-scope design and marketing service that can be delivered with simple tools and a small budget, without technical development. You can use your weekly hours for conversations and one sample before committing to larger work. Mapped hotel listings do not indicate demand or ability to pay.",
+        "context_fact_ids": [
+          "f41"
+        ],
+        "unknowns_ar": [
+          "هل يواجه المديرون فعلًا مشكلة في وضوح معلومات النزلاء أو مشاركتها؟",
+          "هل سيشترون دليلًا مصممًا، وما المعلومات والصيغة التي يحتاجون إليها؟",
+          "هل يفضلون تنفيذ ذلك داخليًا أو الاستعانة بمصمم آخر؟"
+        ],
+        "unknowns_en": [
+          "Do managers actually struggle with the clarity or sharing of guest information?",
+          "Would they buy a designed guide, and what information and format would they need?",
+          "Would they prefer to do this in-house or use another designer?"
+        ],
+        "riskiest_assumption_ar": "أن مديري منشآت الضيافة يرون طريقة عرض معلومات النزلاء مشكلة تستحق شراء خدمة تصميم لحلها.",
+        "riskiest_assumption_en": "Hospitality managers see the way guest information is presented as a problem worth paying a design service to solve.",
+        "first_test_ar": "خلال أسبوعين، تحدث مع مديري منشآت ضيافة واسألهم كيف يشاركون معلومات الوصول والخدمات مع النزلاء. أنشئ نموذجًا من صفحة واحدة باستخدام نصوص يزوّدونك بها، واعرض إعداد دليل بصري قابل للمشاركة عبر الهاتف.",
+        "first_test_en": "Within two weeks, speak with hospitality-property managers and ask how they share arrival and service information with guests. Create a one-page sample using text they provide, and offer to make a visual guide that can be shared by phone.",
+        "success_threshold_ar": "يُعد الاختبار ناجحًا إذا طلب مدير واحد على الأقل عرضًا مكتوبًا لتنفيذ الدليل بعد مراجعة النموذج.",
+        "success_threshold_en": "Count the test as successful if at least one manager requests a written proposal to produce the guide after reviewing the sample."
+      },
+      {
+        "title_ar": "حزم محتوى مرئي لمتاجر الملابس",
+        "title_en": "Visual content packs for clothing shops",
+        "buyer_ar": "أصحاب متاجر الملابس المستقلة في لبنان",
+        "buyer_en": "Owners of independent clothing shops in Lebanon",
+        "problem_ar": "قد يواجه بعض أصحاب متاجر الملابس صعوبة في إعداد صور ومنشورات متناسقة للمنتجات الجديدة، أو لا يجدون وقتًا لذلك. الفرضية هي أن حزمة محتوى جاهزة باستخدام صور المتجر ستساعدهم بما يكفي لشراء الخدمة.",
+        "problem_en": "Some clothing-shop owners may struggle to create consistent visuals and posts for new products, or lack the time to do so. The hypothesis is that a ready-to-use content pack based on the shop’s own photos would help enough for them to buy the service.",
+        "fit_ar": "تستثمر الفكرة مهاراتك في التصميم والتسويق ويمكن تنفيذها يدويًا من دون مخزون أو متجر إلكتروني أو تطوير برمجيات. صغر نطاق التجربة يجعلها مناسبة لميزانيتك ووقتك وهدفك الاستكشافي. عدد المتاجر المدرجة في الخرائط ليس دليلًا على الطلب.",
+        "fit_en": "The idea uses your design and marketing skills and can be delivered manually without inventory, an online shop, or software development. A small trial scope makes it suitable for your budget, available time, and exploration goal. The mapped-shop count is not evidence of demand.",
+        "context_fact_ids": [
+          "f38"
+        ],
+        "unknowns_ar": [
+          "هل يحتاج أصحاب المتاجر إلى مساعدة خارجية منتظمة في تصوير المنتجات أو إعداد المنشورات؟",
+          "هل سيدفعون مقابل حزمة محتوى، وما نطاقها الذي يرونه مناسبًا؟",
+          "ما القنوات والبدائل التي يعتمدون عليها حاليًا، وهل يمكن الوصول إلى المتاجر بكفاءة؟"
+        ],
+        "unknowns_en": [
+          "Do shop owners need regular outside help with product visuals or post creation?",
+          "Would they pay for a content pack, and what scope would they consider suitable?",
+          "What channels and alternatives do they currently rely on, and can the shops be reached efficiently?"
+        ],
+        "riskiest_assumption_ar": "أن أصحاب متاجر الملابس يرون إعداد المحتوى المرئي للمنتجات عبئًا يستحق دفع مقابل لتخفيفه.",
+        "riskiest_assumption_en": "Clothing-shop owners consider creating product visuals a burden worth paying to reduce.",
+        "first_test_ar": "خلال أسبوعين، تحدث مع أصحاب متاجر ملابس حول طريقة تصوير المنتجات وعرضها على القنوات الرقمية. جهّز نموذجًا لحزمة صغيرة من صور المنتجات ومنشورات ترويجية باستخدام صور يوافق المتجر على مشاركتها، ثم اعرض تجربة مدفوعة محددة النطاق.",
+        "first_test_en": "Within two weeks, speak with clothing-shop owners about how they photograph products and present them on digital channels. Prepare a sample mini-pack of product visuals and promotional posts using images the shop agrees to share, then offer a paid, clearly scoped trial.",
+        "success_threshold_ar": "يُعد الاختبار ناجحًا إذا وافق صاحب متجر واحد على الأقل على حزمة تجريبية مدفوعة بعد الاطلاع على النموذج.",
+        "success_threshold_en": "Count the test as successful if at least one shop owner agrees to a paid trial pack after reviewing the sample."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.0124204,
+    "duration_ms": 42817,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6-luna",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2844,
+          "CachedTokens": 0,
+          "OutputTokens": 3096,
+          "ReasoningTokens": 1095
+        },
+        "cost_usd": 0.0018324,
+        "latency_ms": 37304,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4544,
+          "CachedTokens": 0,
+          "OutputTokens": 150,
+          "ReasoningTokens": 42
+        },
+        "cost_usd": 0.010588,
+        "latency_ms": 5511,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-2 designer, tiny budget, no interests given",
+    "drafter": "gpt-6.1-sol",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"LB\",\n  \"budget_band\": \"under_1k\",\n  \"skills\": [\n    \"design\",\n    \"marketing\"\n  ],\n  \"weekly_hours\": 10,\n  \"goal\": \"exploring\",\n  \"interests\": null\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] LB, Employment-to-population ratio, age 15+ (%): 43.3 percent (2019). Source: ILOSTAT\n[f2] LB, Informal employment rate (% of total employment): 55.4 percent (2019). Source: ILOSTAT\n[f3] LB, Youth not in employment, education or training (% of ages 15-24): 23.5 percent (2019). Source: ILOSTAT\n[f4] LB, Youth unemployment rate, age 15-24 (%): 23.3 percent (2019). Source: ILOSTAT\n[f5] LB, Unemployment rate, age 15+ (%): 11.3 percent (2019). Source: ILOSTAT\n[f6] LB, Gross enrolment ratio, secondary education (%): 63.7 percent (2024). Source: UNESCO UIS education data\n[f7] LB, Adult literacy rate, age 15+ (%): 92 percent (2019). Source: UNESCO UIS education data\n[f8] LB, Government expenditure on education (% of GDP): 1.2 percent (2024). Source: UNESCO UIS education data\n[f9] LB, Foreign direct investment, net inflows (% of GDP): 6.7 percent (2024). Source: World Development Indicators\n[f10] LB, Personal remittances received (% of GDP): 33.3 percent (2023). Source: World Development Indicators\n[f11] LB, Inflation, consumer prices (annual %): 14.5 percent (2025). Source: World Development Indicators\n[f12] LB, Domestic credit to private sector by banks (% of GDP): 106.5 percent (2017). Source: World Development Indicators\n[f13] LB, Account ownership at a financial institution or mobile-money service (% of ages 15+): 23 percent (2024). Source: World Development Indicators\n[f14] LB, Mobile cellular subscriptions (per 100 people): 74 per_100_people (2022). Source: World Development Indicators\n[f15] LB, Fixed broadband subscriptions (per 100 people): 7.2 per_100_people (2022). Source: World Development Indicators\n[f16] LB, Secure internet servers (per 1 million people): 267.3 count (2024). Source: World Development Indicators\n[f17] LB, Individuals using the internet (% of population): 80.6 percent (2024). Source: World Development Indicators\n[f18] LB, Household consumption per capita (constant 2015 US$): 6386.6 usd (2024). Source: World Development Indicators\n[f19] LB, Exports of goods and services (% of GDP): 23.3 percent (2024). Source: World Development Indicators\n[f20] LB, Services, value added (% of GDP): 35.7 percent (2024). Source: World Development Indicators\n[f21] LB, GDP (current US$): 25971643441.3 usd (2024). Source: World Development Indicators\n[f22] LB, GDP per capita (current US$): 4473.2 usd (2024). Source: World Development Indicators\n[f23] LB, School enrolment, tertiary (% gross): 54.4 percent (2023). Source: World Development Indicators\n[f24] LB, Self-employed (% of total employment, modelled ILO estimate): 28.3 percent (2023). Source: World Development Indicators\n[f25] LB, Vulnerable employment (% of total employment, modelled ILO estimate): 19.3 percent (2023). Source: World Development Indicators\n[f26] LB, Labour force participation rate (% of population 15+, modelled ILO estimate): 43.4 percent (2023). Source: World Development Indicators\n[f27] LB, Labour force, total: 1837294 people (2023). Source: World Development Indicators\n[f28] LB, Unemployment, total (% of labour force, modelled ILO estimate): 10.9 percent (2023). Source: World Development Indicators\n[f29] LB, Population ages 15-64 (% of total population): 63.9 percent (2025). Source: World Development Indicators\n[f30] LB, Population growth (annual %): 0.7 percent (2025). Source: World Development Indicators\n[f31] LB, Population: 5849421 people (2025). Source: World Development Indicators\n[f32] LB, Urban population (% of total population): 90.9 percent (2025). Source: World Development Indicators\n[f33] LB, International tourism, number of arrivals: 1936000 people (2019). Source: World Development Indicators\n[f34] LB, Restaurants mapped (lower bound, volunteer-mapped): 1520 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f35] LB, Pharmacies mapped (lower bound, volunteer-mapped): 1031 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] LB, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 734 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] LB, Cafés mapped (lower bound, volunteer-mapped): 583 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] LB, Clothing shops mapped (lower bound, volunteer-mapped): 473 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] LB, Bakeries mapped (lower bound, volunteer-mapped): 471 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] LB, Banks mapped (lower bound, volunteer-mapped): 418 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] LB, Hotels and guest houses mapped (lower bound, volunteer-mapped): 399 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] LB, Beauty and hair salons mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] LB, Car repair shops mapped (lower bound, volunteer-mapped): 161 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] LB, Electronics and computer shops mapped (lower bound, volunteer-mapped): 145 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] LB, Mobile phone shops mapped (lower bound, volunteer-mapped): 142 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] LB, Furniture and decor shops mapped (lower bound, volunteer-mapped): 126 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] LB, Shops that list a website, mapped (lower bound, volunteer-mapped): 101 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] LB, Florists and gift shops mapped (lower bound, volunteer-mapped): 100 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] LB, Gyms mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] LB, Clinics mapped (lower bound, volunteer-mapped): 62 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] LB, Car washes mapped (lower bound, volunteer-mapped): 46 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] LB, Printing and stationery shops mapped (lower bound, volunteer-mapped): 38 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] LB, Dentists mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] LB, Opticians mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] LB, Travel agencies mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] LB, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 28 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] LB, Event venues and conference centres mapped (lower bound, volunteer-mapped): 27 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] LB, Pet shops mapped (lower bound, volunteer-mapped): 17 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] LB, Kindergartens mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] LB, Electronics repair workshops mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] LB, Photographers mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] LB, Veterinary clinics mapped (lower bound, volunteer-mapped): 9 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] LB, Estate agents mapped (lower bound, volunteer-mapped): 5 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] LB, Tailors mapped (lower bound, volunteer-mapped): 4 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] LB, Language and prep schools mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] LB, Coworking spaces mapped (lower bound, volunteer-mapped): 0 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "خدمة تحديث قوائم المقاهي",
+        "title_en": "Café Menu Update Service",
+        "buyer_ar": "أصحاب المقاهي المستقلة في لبنان الذين يديرون قوائمهم بأنفسهم.",
+        "buyer_en": "Independent café owners in Lebanon who manage their own menus.",
+        "problem_ar": "فرضية للاستكشاف: قد يصعب على بعض المقاهي تحديث قائمة واضحة ومتناسقة للطباعة والمشاركة عبر الهاتف عند تغيّر الأصناف أو الأسعار. يمكن اختبار خدمة تصميم قائمة قابلة للتعديل مع تسليم ملفاتها للمالك.",
+        "problem_en": "Hypothesis to investigate: some cafés may struggle to maintain a clear, consistent menu for print and phone sharing when items or prices change. Test a service that designs an editable menu and hands the files over to the owner.",
+        "fit_ar": "يستفيد من مهاراتك في التصميم والتسويق، ويمكن حصره في خدمة صغيرة ضمن 10 ساعات أسبوعيًا وبتكلفة منخفضة تناسب ميزانيتك الاستكشافية. بيانات المقاهي المرسومة على الخريطة سياق للبحث عن مشترين محتملين، وليست دليلًا على الطلب.",
+        "fit_en": "Uses your design and marketing skills and can stay a small service within 10 hours a week, at a low cost suited to your exploratory budget. Mapped café data provides context for finding potential buyers, not evidence of demand.",
+        "context_fact_ids": [
+          "f37"
+        ],
+        "unknowns_ar": [
+          "الطلب الفعلي ومدى تكرار الحاجة إلى التحديث.",
+          "الاستعداد للدفع والسعر المقبول.",
+          "حجم السوق القابل للوصول والربحية بعد احتساب وقت التعديلات.",
+          "قدرة المالك على استخدام الملفات القابلة للتعديل دون دعم مستمر."
+        ],
+        "unknowns_en": [
+          "Actual demand and how often updates are needed.",
+          "Willingness to pay and an acceptable price.",
+          "Reachable market size and profitability after accounting for revision time.",
+          "Whether the owner can use the editable files without ongoing support."
+        ],
+        "riskiest_assumption_ar": "تحديث القوائم مشكلة مهمة بما يكفي ليدفع صاحب المقهى مقابل حلها بدلًا من تنفيذها بنفسه.",
+        "riskiest_assumption_en": "Menu updates are important enough for a café owner to pay for help rather than handle them personally.",
+        "first_test_ar": "خلال أسبوعين، تواصل مع 10 أصحاب مقاهٍ واسألهم عن آخر تعديل لقائمة المشروبات والطعام وكيف نفّذوه. بإذن المهتمين، صمّم نموذجًا باستخدام محتواهم، ثم اعرض تجربة مدفوعة بسعر ونطاق عمل محددين مسبقًا. استخدم أدواتك الحالية دون إعلانات مدفوعة.",
+        "first_test_en": "Within two weeks, contact 10 café owners and ask about their latest menu update and how they handled it. With interested owners’ permission, design a sample using their content, then offer a paid pilot with a price and scope set in advance. Use your existing tools without paid advertising.",
+        "success_threshold_ar": "حدّد مسبقًا أن الاختبار ينجح فقط إذا دفع صاحب مقهى مقابل التجربة بالنطاق والسعر المعروضين قبل نهاية فترة الاختبار؛ الإعجاب بالنموذج لا يكفي.",
+        "success_threshold_en": "Decide in advance that the test succeeds only if a café owner pays for the pilot at the offered scope and price before the test ends; liking the sample is not enough."
+      },
+      {
+        "title_ar": "كتالوجات قابلة للمشاركة لمتاجر الأثاث",
+        "title_en": "Shareable Catalogs for Furniture Shops",
+        "buyer_ar": "أصحاب متاجر الأثاث والديكور المستقلة في لبنان الذين يرسلون معلومات المنتجات للزبائن عبر الرسائل.",
+        "buyer_en": "Owners of independent furniture and decor shops in Lebanon who send product information to customers through messaging.",
+        "problem_ar": "فرضية للاستكشاف: قد يكرر أصحاب المتاجر تجميع صور المنتجات وتفاصيلها لكل استفسار. يمكن اختبار خدمة إعداد بطاقات منتجات وكتالوج خفيف للمشاركة، دون بناء متجر إلكتروني أو إدارة الطلبات.",
+        "problem_en": "Hypothesis to investigate: shop owners may repeatedly assemble product photos and details for each inquiry. Test a service that creates product cards and a lightweight shareable catalog, without building an online store or managing orders.",
+        "fit_ar": "يعتمد على التصميم وتنظيم المحتوى التسويقي دون برمجة أو شراء مخزون. يمكن تحديد حجم كل مهمة بما يناسب 10 ساعات أسبوعيًا وميزانية منخفضة أثناء الاستكشاف. وجود متاجر مرسومة على الخريطة لا يثبت حاجتها إلى الخدمة.",
+        "fit_en": "Relies on design and marketing-content organization without coding or buying inventory. Each job can be scoped to fit 10 hours a week and a low exploratory budget. The presence of mapped shops does not establish their need for the service.",
+        "context_fact_ids": [
+          "f46"
+        ],
+        "unknowns_ar": [
+          "الطلب الفعلي ومدى إزعاج طريقة العمل الحالية.",
+          "الاستعداد للدفع مقابل التنظيم والتصميم.",
+          "حجم السوق القابل للوصول والربحية بعد احتساب جمع المحتوى.",
+          "جودة صور المتجر وتفاصيله وحجم العمل المطلوب لتحديث الكتالوج."
+        ],
+        "unknowns_en": [
+          "Actual demand and how troublesome the current workflow is.",
+          "Willingness to pay for organization and design.",
+          "Reachable market size and profitability after accounting for content collection.",
+          "The quality of the shop’s images and details, and the work required to keep the catalog current."
+        ],
+        "riskiest_assumption_ar": "تجميع معلومات المنتجات للرد على الاستفسارات عبء مهم بما يكفي ليدفع صاحب المتجر مقابل تنظيمها.",
+        "riskiest_assumption_en": "Assembling product information for inquiries is enough of a burden that a shop owner will pay to have it organized.",
+        "first_test_ar": "خلال أسبوعين، تواصل مع 10 أصحاب متاجر واسأل كيف يرسلون صور المنتجات ومقاساتها ومعلوماتها للزبائن. باستخدام صور يملكون حق استخدامها، اعرض نموذجًا لبطاقة منتج وكتالوج بسيط، ثم قدّم عرضًا مدفوعًا محدود النطاق بسعر محدد مسبقًا.",
+        "first_test_en": "Within two weeks, contact 10 shop owners and ask how they send product photos, dimensions, and details to customers. Using images they have permission to use, show a sample product card and simple catalog, then present a narrowly scoped paid offer at a price set in advance.",
+        "success_threshold_ar": "حدّد مسبقًا أن الاختبار ينجح فقط إذا دفع صاحب متجر مقابل العرض المحدد وأرسل المواد اللازمة للتنفيذ قبل انتهاء الاختبار؛ طلب عرض سعر وحده لا يكفي.",
+        "success_threshold_en": "Decide in advance that the test succeeds only if a shop owner pays for the defined offer and supplies the materials needed for delivery before the test ends; requesting a quote alone is not enough."
+      },
+      {
+        "title_ar": "تنظيم استقبال طلبات عروض أسعار الطباعة",
+        "title_en": "Print Quote Request Intake Setup",
+        "buyer_ar": "أصحاب المطابع الصغيرة في لبنان الذين يستقبلون طلبات عروض الأسعار عبر الرسائل.",
+        "buyer_en": "Small print-shop owners in Lebanon who receive quote requests through messaging.",
+        "problem_ar": "فرضية للاستكشاف: قد تؤدي طلبات الطباعة الناقصة إلى مراسلات متكررة قبل إعداد عرض السعر. يمكن اختبار خدمة إعداد نموذج يجمع مواصفات الطباعة، مع قوالب ردود للمعلومات الناقصة، دون حساب الأسعار آليًا أو معالجة المدفوعات.",
+        "problem_en": "Hypothesis to investigate: incomplete printing requests may cause repeated messages before a quote can be prepared. Test a service that sets up a form to collect printing specifications, with reply templates for missing information, without automatically calculating prices or processing payments.",
+        "fit_ar": "يجمع بين تصميم تجربة واضحة وكتابة رسائل تسويقية مفهومة، باستخدام أدوات دون برمجة. يقتصر العرض على الإعداد والتسليم، ليناسب 10 ساعات أسبوعيًا وميزانية منخفضة دون التزام بدعم يومي. بيانات المطابع المرسومة على الخريطة لا تثبت وجود طلب.",
+        "fit_en": "Combines clear experience design with understandable marketing copy using no-code tools. The offer is limited to setup and handover to fit 10 hours a week and a low budget without a daily support commitment. Mapped print-shop data does not establish demand.",
+        "context_fact_ids": [
+          "f52"
+        ],
+        "unknowns_ar": [
+          "الطلب الفعلي ومدى تكرار الطلبات الناقصة.",
+          "استعداد أصحاب المطابع للدفع واستعداد زبائنهم لاستخدام النموذج.",
+          "حجم السوق القابل للوصول والربحية بعد احتساب الإعداد والدعم.",
+          "مدى ملاءمة الأدوات المجانية وسياسات الوصول إلى البيانات لعمل المطبعة."
+        ],
+        "unknowns_en": [
+          "Actual demand and how often requests arrive incomplete.",
+          "Print-shop owners’ willingness to pay and their customers’ willingness to use the form.",
+          "Reachable market size and profitability after accounting for setup and support.",
+          "Whether free tools and their data-access settings suit the print shop’s workflow."
+        ],
+        "riskiest_assumption_ar": "المراسلات الناتجة عن نقص المواصفات مشكلة مهمة بما يكفي ليدفع صاحب المطبعة مقابل تنظيم استقبال الطلبات.",
+        "riskiest_assumption_en": "Messages caused by missing specifications are enough of a problem that a print-shop owner will pay to organize request intake.",
+        "first_test_ar": "خلال أسبوعين، تحدث مع 10 أصحاب مطابع عن المعلومات التي تنقص عادةً طلبات عروض الأسعار، دون الاطلاع على بيانات زبائنهم. أنشئ نموذج طلب تجريبيًا ببيانات وهمية باستخدام أداة مجانية، ثم اعرض تهيئته وتسليم قوالب الردود مقابل سعر محدد مسبقًا.",
+        "first_test_en": "Within two weeks, speak with 10 print-shop owners about information commonly missing from quote requests, without accessing their customers’ data. Build a demonstration request form with dummy data using a free tool, then offer to configure it and deliver reply templates at a price set in advance.",
+        "success_threshold_ar": "حدّد مسبقًا أن الاختبار ينجح فقط إذا دفع صاحب مطبعة مقابل الإعداد ووافق على استخدام النموذج في طلب عرض سعر فعلي قبل نهاية الاختبار؛ الموافقة الشفهية وحدها لا تكفي.",
+        "success_threshold_en": "Decide in advance that the test succeeds only if a print-shop owner pays for setup and agrees to use the form for a real quote request before the test ends; verbal approval alone is not enough."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.04381,
+    "duration_ms": 76113,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2844,
+          "CachedTokens": 0,
+          "OutputTokens": 2710,
+          "ReasoningTokens": 320
+        },
+        "cost_usd": 0.032788,
+        "latency_ms": 60540,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4716,
+          "CachedTokens": 0,
+          "OutputTokens": 159,
+          "ReasoningTokens": 43
+        },
+        "cost_usd": 0.011022,
+        "latency_ms": 15572,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-3 home cook and crafts",
+    "drafter": "gpt-6-luna",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"LB\",\n  \"budget_band\": \"under_1k\",\n  \"skills\": [\n    \"food\",\n    \"crafts\"\n  ],\n  \"weekly_hours\": 20,\n  \"goal\": \"side_income\",\n  \"interests\": \"home-made food, women working from villages\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] LB, Employment-to-population ratio, age 15+ (%): 43.3 percent (2019). Source: ILOSTAT\n[f2] LB, Informal employment rate (% of total employment): 55.4 percent (2019). Source: ILOSTAT\n[f3] LB, Youth not in employment, education or training (% of ages 15-24): 23.5 percent (2019). Source: ILOSTAT\n[f4] LB, Youth unemployment rate, age 15-24 (%): 23.3 percent (2019). Source: ILOSTAT\n[f5] LB, Unemployment rate, age 15+ (%): 11.3 percent (2019). Source: ILOSTAT\n[f6] LB, Gross enrolment ratio, secondary education (%): 63.7 percent (2024). Source: UNESCO UIS education data\n[f7] LB, Adult literacy rate, age 15+ (%): 92 percent (2019). Source: UNESCO UIS education data\n[f8] LB, Government expenditure on education (% of GDP): 1.2 percent (2024). Source: UNESCO UIS education data\n[f9] LB, Foreign direct investment, net inflows (% of GDP): 6.7 percent (2024). Source: World Development Indicators\n[f10] LB, Personal remittances received (% of GDP): 33.3 percent (2023). Source: World Development Indicators\n[f11] LB, Inflation, consumer prices (annual %): 14.5 percent (2025). Source: World Development Indicators\n[f12] LB, Domestic credit to private sector by banks (% of GDP): 106.5 percent (2017). Source: World Development Indicators\n[f13] LB, Account ownership at a financial institution or mobile-money service (% of ages 15+): 23 percent (2024). Source: World Development Indicators\n[f14] LB, Mobile cellular subscriptions (per 100 people): 74 per_100_people (2022). Source: World Development Indicators\n[f15] LB, Fixed broadband subscriptions (per 100 people): 7.2 per_100_people (2022). Source: World Development Indicators\n[f16] LB, Secure internet servers (per 1 million people): 267.3 count (2024). Source: World Development Indicators\n[f17] LB, Individuals using the internet (% of population): 80.6 percent (2024). Source: World Development Indicators\n[f18] LB, Household consumption per capita (constant 2015 US$): 6386.6 usd (2024). Source: World Development Indicators\n[f19] LB, Exports of goods and services (% of GDP): 23.3 percent (2024). Source: World Development Indicators\n[f20] LB, Services, value added (% of GDP): 35.7 percent (2024). Source: World Development Indicators\n[f21] LB, GDP (current US$): 25971643441.3 usd (2024). Source: World Development Indicators\n[f22] LB, GDP per capita (current US$): 4473.2 usd (2024). Source: World Development Indicators\n[f23] LB, School enrolment, tertiary (% gross): 54.4 percent (2023). Source: World Development Indicators\n[f24] LB, Self-employed (% of total employment, modelled ILO estimate): 28.3 percent (2023). Source: World Development Indicators\n[f25] LB, Vulnerable employment (% of total employment, modelled ILO estimate): 19.3 percent (2023). Source: World Development Indicators\n[f26] LB, Labour force participation rate (% of population 15+, modelled ILO estimate): 43.4 percent (2023). Source: World Development Indicators\n[f27] LB, Labour force, total: 1837294 people (2023). Source: World Development Indicators\n[f28] LB, Unemployment, total (% of labour force, modelled ILO estimate): 10.9 percent (2023). Source: World Development Indicators\n[f29] LB, Population ages 15-64 (% of total population): 63.9 percent (2025). Source: World Development Indicators\n[f30] LB, Population growth (annual %): 0.7 percent (2025). Source: World Development Indicators\n[f31] LB, Population: 5849421 people (2025). Source: World Development Indicators\n[f32] LB, Urban population (% of total population): 90.9 percent (2025). Source: World Development Indicators\n[f33] LB, International tourism, number of arrivals: 1936000 people (2019). Source: World Development Indicators\n[f34] LB, Restaurants mapped (lower bound, volunteer-mapped): 1520 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f35] LB, Pharmacies mapped (lower bound, volunteer-mapped): 1031 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] LB, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 734 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] LB, Cafés mapped (lower bound, volunteer-mapped): 583 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] LB, Clothing shops mapped (lower bound, volunteer-mapped): 473 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] LB, Bakeries mapped (lower bound, volunteer-mapped): 471 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] LB, Banks mapped (lower bound, volunteer-mapped): 418 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] LB, Hotels and guest houses mapped (lower bound, volunteer-mapped): 399 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] LB, Beauty and hair salons mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] LB, Car repair shops mapped (lower bound, volunteer-mapped): 161 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] LB, Electronics and computer shops mapped (lower bound, volunteer-mapped): 145 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] LB, Mobile phone shops mapped (lower bound, volunteer-mapped): 142 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] LB, Furniture and decor shops mapped (lower bound, volunteer-mapped): 126 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] LB, Shops that list a website, mapped (lower bound, volunteer-mapped): 101 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] LB, Florists and gift shops mapped (lower bound, volunteer-mapped): 100 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] LB, Gyms mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] LB, Clinics mapped (lower bound, volunteer-mapped): 62 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] LB, Car washes mapped (lower bound, volunteer-mapped): 46 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] LB, Printing and stationery shops mapped (lower bound, volunteer-mapped): 38 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] LB, Dentists mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] LB, Opticians mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] LB, Travel agencies mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] LB, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 28 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] LB, Event venues and conference centres mapped (lower bound, volunteer-mapped): 27 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] LB, Pet shops mapped (lower bound, volunteer-mapped): 17 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] LB, Kindergartens mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] LB, Electronics repair workshops mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] LB, Photographers mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] LB, Veterinary clinics mapped (lower bound, volunteer-mapped): 9 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] LB, Estate agents mapped (lower bound, volunteer-mapped): 5 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] LB, Tailors mapped (lower bound, volunteer-mapped): 4 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] LB, Language and prep schools mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] LB, Coworking spaces mapped (lower bound, volunteer-mapped): 0 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "كتالوج واتساب لبائعات الطعام المنزلي",
+        "title_en": "WhatsApp Catalogues for Homemade-Food Sellers",
+        "buyer_ar": "نساء من القرى يبعن أطعمة منزلية ويردن عرض منتجاتهن بوضوح على الإنترنت.",
+        "buyer_en": "Village-based women who sell homemade food and want to present their products clearly online.",
+        "problem_ar": "قد تجد بعض بائعات الطعام المنزلي صعوبة في عرض منتجاتهن وأسعارهن وطريقة الطلب بصورة موحدة وسهلة المشاركة.",
+        "problem_en": "Some homemade-food sellers may find it difficult to present their products, prices, and ordering process in a consistent, easy-to-share format.",
+        "fit_ar": "خدمة صغيرة قليلة التكلفة تستفيد من خبرتك في الطعام، ويمكن تنفيذها بشكل مرن إلى جانب عمل آخر؛ لا تتطلب منك إنتاج الطعام أو بيعه.",
+        "fit_en": "A low-cost small service that draws on your food experience and can be done flexibly alongside other work; it does not require you to make or sell the food.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل ستدفع البائعات مقابل الخدمة، وما السعر المقبول لهن؟",
+          "هل يمكن جمع صور وأوصاف دقيقة للمنتجات بكفاءة؟",
+          "ما المتطلبات المحلية التي تنطبق على بيع الطعام لدى كل بائعة؟"
+        ],
+        "unknowns_en": [
+          "Will sellers pay for the service, and what price would they accept?",
+          "Can accurate product photos and descriptions be gathered efficiently?",
+          "What local requirements apply to each seller’s food sales?"
+        ],
+        "riskiest_assumption_ar": "أن بائعات الطعام المنزلي مستعدات للدفع مقابل إعداد كتالوج، بدلًا من إنشائه بأنفسهن أو الاكتفاء بمنشورات عادية.",
+        "riskiest_assumption_en": "Homemade-food sellers are willing to pay for a catalogue rather than create one themselves or rely on ordinary posts.",
+        "first_test_ar": "خلال أسبوعين، اعرضي على بائعات محليات إعداد نموذج كتالوج بسيط على واتساب يتضمن صور المنتجات وأوصافها وطريقة الطلب. اعتبري الاختبار ناجحًا إذا وافقت بائعة مستهدفة على دفع عربون مقابل إعداد كتالوجها.",
+        "first_test_en": "Within two weeks, offer local sellers a simple WhatsApp catalogue sample with product photos, descriptions, and ordering details. Count the test as successful if a target seller agrees to pay a deposit for her catalogue.",
+        "success_threshold_ar": "يُعد الاختبار ناجحًا فقط عند الحصول على موافقة بائعة مستهدفة على دفع عربون فعلي مقابل الخدمة.",
+        "success_threshold_en": "The test succeeds only if a target seller agrees to pay an actual deposit for the service."
+      },
+      {
+        "title_ar": "تحسين قوائم المقاهي وبطاقات الوصفات",
+        "title_en": "Café Menu and Recipe-Card Refresh",
+        "buyer_ar": "مقاهٍ مستقلة تريد تحديث قوائمها أو توضيح أطباقها للزبائن.",
+        "buyer_en": "Independent cafés that want to refresh their menus or explain their dishes more clearly to customers.",
+        "problem_ar": "قد تكون أوصاف بعض القوائم غير واضحة أو غير متناسقة، وقد يحتاج أصحاب المقاهي إلى طريقة أبسط لتوثيق الأطباق ومكوناتها.",
+        "problem_en": "Some menus may have unclear or inconsistent descriptions, and café owners may need a simpler way to document dishes and their ingredients.",
+        "fit_ar": "تستفيد الخدمة من مهاراتك في الطعام، ويمكن اختبارها بعرض عينة من دون شراء معدات أو تطوير برنامج.",
+        "fit_en": "The service uses your food skills and can be tested with a sample offer without buying equipment or building software.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل يواجه أصحاب المقاهي هذه المشكلة فعلًا؟",
+          "هل سيدفعون مقابل الوصف وحده أم يحتاجون إلى توثيق داخلي أيضًا؟",
+          "ما النطاق والسعر اللذان يجعلان العمل مجديًا لك؟"
+        ],
+        "unknowns_en": [
+          "Do café owners actually face this problem?",
+          "Would they pay for descriptions alone, or do they also need internal documentation?",
+          "What scope and price would make the work worthwhile for you?"
+        ],
+        "riskiest_assumption_ar": "أن أصحاب المقاهي يرون قيمة كافية في تحسين أوصاف الأطباق أو توثيقها ليدفعوا مقابل هذه الخدمة.",
+        "riskiest_assumption_en": "Café owners see enough value in improving dish descriptions or documenting recipes to pay for the service.",
+        "first_test_ar": "خلال أسبوعين، تحدثي مع أصحاب مقاهٍ واعرضي إعداد وصف منسق لعينة من أطباقهم، مع بطاقة وصفة داخلية مختصرة إذا رغبوا. اعتبري الاختبار ناجحًا إذا وافق مقهى مستهدف على دفع عربون لتجربة مدفوعة محدودة.",
+        "first_test_en": "Within two weeks, speak with café owners and offer to prepare polished descriptions for a sample of their dishes, plus a brief internal recipe card if they want one. Count the test as successful if a target café agrees to pay a deposit for a small paid trial.",
+        "success_threshold_ar": "يُعد الاختبار ناجحًا فقط إذا وافق مقهى مستهدف على دفع عربون لتجربة الخدمة.",
+        "success_threshold_en": "The test succeeds only if a target café agrees to pay a deposit for a trial of the service."
+      },
+      {
+        "title_ar": "مجموعات هدايا من حرف نساء القرى",
+        "title_en": "Gift Sets Featuring Village Women’s Crafts",
+        "buyer_ar": "شركات محلية تبحث عن هدايا للموظفين أو العملاء، مع اهتمام بالحرف المصنوعة محليًا.",
+        "buyer_en": "Local businesses looking for gifts for employees or clients, with an interest in locally made crafts.",
+        "problem_ar": "قد ترغب بعض الشركات في هدايا ذات طابع محلي، لكن قد يصعب عليها العثور على خيارات منسقة من منتجات حرفيين محليين.",
+        "problem_en": "Some businesses may want locally themed gifts but find it difficult to source coordinated options from local craft makers.",
+        "fit_ar": "تستفيد الفكرة من اهتمامك بالحرف والعمل مع نساء القرى، ويمكن اختبارها بنموذج أولي من دون شراء مخزون كبير.",
+        "fit_en": "The idea draws on your interest in crafts and working with village women, and can be tested with a mock-up without buying substantial inventory.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل تفضّل الشركات هذا النوع من الهدايا وتدفع مقابله؟",
+          "هل تستطيع الحرفيات توفير منتجات متناسقة بالجودة والمواعيد المطلوبة؟",
+          "هل تغطي تكلفة التنسيق والتغليف والتوصيل هامشًا مناسبًا؟"
+        ],
+        "unknowns_en": [
+          "Do businesses prefer this kind of gift and pay for it?",
+          "Can craft makers supply products with consistent quality and timing?",
+          "Can coordination, packaging, and delivery costs leave a suitable margin?"
+        ],
+        "riskiest_assumption_ar": "أن الشركات ستختار مجموعة هدايا من حرف محلية وتدفع مقابلها بدلًا من شراء هدايا جاهزة من موردين آخرين.",
+        "riskiest_assumption_en": "Businesses will choose and pay for a gift set made from local crafts rather than buy ready-made gifts from other suppliers.",
+        "first_test_ar": "خلال أسبوعين، جهزي نموذجًا بصريًا لمجموعة هدايا من حرف غير غذائية، ثم اعرضيه على مسؤولين عن المشتريات أو شؤون الموظفين لدى شركات محلية. اعتبري الاختبار ناجحًا إذا طلبت شركة عرض سعر رسميًا أو وافقت على حجز طلب تجريبي مدفوع.",
+        "first_test_en": "Within two weeks, prepare a visual mock-up of a gift set using non-food crafts, then show it to purchasing or HR contacts at local businesses. Count the test as successful if a business requests a formal quote or agrees to book a paid trial order.",
+        "success_threshold_ar": "يُعد الاختبار ناجحًا فقط إذا طلبت شركة مستهدفة عرض سعر رسميًا أو وافقت على حجز طلب تجريبي مدفوع.",
+        "success_threshold_en": "The test succeeds only if a target business requests a formal quote or agrees to book a paid trial order."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.011653799999999999,
+    "duration_ms": 34797,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6-luna",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2853,
+          "CachedTokens": 0,
+          "OutputTokens": 2721,
+          "ReasoningTokens": 1034
+        },
+        "cost_usd": 0.0016458,
+        "latency_ms": 29614,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4239,
+          "CachedTokens": 0,
+          "OutputTokens": 153,
+          "ReasoningTokens": 33
+        },
+        "cost_usd": 0.010008,
+        "latency_ms": 5182,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-3 home cook and crafts",
+    "drafter": "gpt-6.1-sol",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"LB\",\n  \"budget_band\": \"under_1k\",\n  \"skills\": [\n    \"food\",\n    \"crafts\"\n  ],\n  \"weekly_hours\": 20,\n  \"goal\": \"side_income\",\n  \"interests\": \"home-made food, women working from villages\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] LB, Employment-to-population ratio, age 15+ (%): 43.3 percent (2019). Source: ILOSTAT\n[f2] LB, Informal employment rate (% of total employment): 55.4 percent (2019). Source: ILOSTAT\n[f3] LB, Youth not in employment, education or training (% of ages 15-24): 23.5 percent (2019). Source: ILOSTAT\n[f4] LB, Youth unemployment rate, age 15-24 (%): 23.3 percent (2019). Source: ILOSTAT\n[f5] LB, Unemployment rate, age 15+ (%): 11.3 percent (2019). Source: ILOSTAT\n[f6] LB, Gross enrolment ratio, secondary education (%): 63.7 percent (2024). Source: UNESCO UIS education data\n[f7] LB, Adult literacy rate, age 15+ (%): 92 percent (2019). Source: UNESCO UIS education data\n[f8] LB, Government expenditure on education (% of GDP): 1.2 percent (2024). Source: UNESCO UIS education data\n[f9] LB, Foreign direct investment, net inflows (% of GDP): 6.7 percent (2024). Source: World Development Indicators\n[f10] LB, Personal remittances received (% of GDP): 33.3 percent (2023). Source: World Development Indicators\n[f11] LB, Inflation, consumer prices (annual %): 14.5 percent (2025). Source: World Development Indicators\n[f12] LB, Domestic credit to private sector by banks (% of GDP): 106.5 percent (2017). Source: World Development Indicators\n[f13] LB, Account ownership at a financial institution or mobile-money service (% of ages 15+): 23 percent (2024). Source: World Development Indicators\n[f14] LB, Mobile cellular subscriptions (per 100 people): 74 per_100_people (2022). Source: World Development Indicators\n[f15] LB, Fixed broadband subscriptions (per 100 people): 7.2 per_100_people (2022). Source: World Development Indicators\n[f16] LB, Secure internet servers (per 1 million people): 267.3 count (2024). Source: World Development Indicators\n[f17] LB, Individuals using the internet (% of population): 80.6 percent (2024). Source: World Development Indicators\n[f18] LB, Household consumption per capita (constant 2015 US$): 6386.6 usd (2024). Source: World Development Indicators\n[f19] LB, Exports of goods and services (% of GDP): 23.3 percent (2024). Source: World Development Indicators\n[f20] LB, Services, value added (% of GDP): 35.7 percent (2024). Source: World Development Indicators\n[f21] LB, GDP (current US$): 25971643441.3 usd (2024). Source: World Development Indicators\n[f22] LB, GDP per capita (current US$): 4473.2 usd (2024). Source: World Development Indicators\n[f23] LB, School enrolment, tertiary (% gross): 54.4 percent (2023). Source: World Development Indicators\n[f24] LB, Self-employed (% of total employment, modelled ILO estimate): 28.3 percent (2023). Source: World Development Indicators\n[f25] LB, Vulnerable employment (% of total employment, modelled ILO estimate): 19.3 percent (2023). Source: World Development Indicators\n[f26] LB, Labour force participation rate (% of population 15+, modelled ILO estimate): 43.4 percent (2023). Source: World Development Indicators\n[f27] LB, Labour force, total: 1837294 people (2023). Source: World Development Indicators\n[f28] LB, Unemployment, total (% of labour force, modelled ILO estimate): 10.9 percent (2023). Source: World Development Indicators\n[f29] LB, Population ages 15-64 (% of total population): 63.9 percent (2025). Source: World Development Indicators\n[f30] LB, Population growth (annual %): 0.7 percent (2025). Source: World Development Indicators\n[f31] LB, Population: 5849421 people (2025). Source: World Development Indicators\n[f32] LB, Urban population (% of total population): 90.9 percent (2025). Source: World Development Indicators\n[f33] LB, International tourism, number of arrivals: 1936000 people (2019). Source: World Development Indicators\n[f34] LB, Restaurants mapped (lower bound, volunteer-mapped): 1520 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f35] LB, Pharmacies mapped (lower bound, volunteer-mapped): 1031 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] LB, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 734 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] LB, Cafés mapped (lower bound, volunteer-mapped): 583 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] LB, Clothing shops mapped (lower bound, volunteer-mapped): 473 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] LB, Bakeries mapped (lower bound, volunteer-mapped): 471 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] LB, Banks mapped (lower bound, volunteer-mapped): 418 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] LB, Hotels and guest houses mapped (lower bound, volunteer-mapped): 399 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] LB, Beauty and hair salons mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] LB, Car repair shops mapped (lower bound, volunteer-mapped): 161 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] LB, Electronics and computer shops mapped (lower bound, volunteer-mapped): 145 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] LB, Mobile phone shops mapped (lower bound, volunteer-mapped): 142 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] LB, Furniture and decor shops mapped (lower bound, volunteer-mapped): 126 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] LB, Shops that list a website, mapped (lower bound, volunteer-mapped): 101 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] LB, Florists and gift shops mapped (lower bound, volunteer-mapped): 100 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] LB, Gyms mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] LB, Clinics mapped (lower bound, volunteer-mapped): 62 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] LB, Car washes mapped (lower bound, volunteer-mapped): 46 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] LB, Printing and stationery shops mapped (lower bound, volunteer-mapped): 38 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] LB, Dentists mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] LB, Opticians mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] LB, Travel agencies mapped (lower bound, volunteer-mapped): 30 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] LB, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 28 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] LB, Event venues and conference centres mapped (lower bound, volunteer-mapped): 27 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] LB, Pet shops mapped (lower bound, volunteer-mapped): 17 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] LB, Kindergartens mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] LB, Electronics repair workshops mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] LB, Photographers mapped (lower bound, volunteer-mapped): 11 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] LB, Veterinary clinics mapped (lower bound, volunteer-mapped): 9 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] LB, Estate agents mapped (lower bound, volunteer-mapped): 5 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] LB, Tailors mapped (lower bound, volunteer-mapped): 4 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] LB, Language and prep schools mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] LB, Coworking spaces mapped (lower bound, volunteer-mapped): 0 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "فرضية: تنسيق صور المنتجات والقوائم للمقاهي والمخابز",
+        "title_en": "Hypothesis: Product styling, photos, and menus for cafés and bakeries",
+        "buyer_ar": "مقاهٍ ومخابز صغيرة في لبنان لديها منتجات جاهزة للبيع، وتملك التراخيص اللازمة لنشاطها.",
+        "buyer_en": "Small cafés and bakeries in Lebanon with products ready to sell and the necessary licences for their activities.",
+        "problem_ar": "قد يجد أصحاب المقاهي والمخابز صعوبة في عرض منتجاتهم بصور وقوائم واضحة، ولا يملكون الوقت لإعدادها بأنفسهم.",
+        "problem_en": "Café and bakery owners may struggle to present their products with clear photos and menus, and may lack the time to prepare them themselves.",
+        "fit_ar": "فرضية تستفيد من مهارتك في الطعام دون تصنيع أغذية أو بيعها. يمكن تنفيذها بمواعيد محدودة تناسب وقتك المتاح وهدف الدخل الجانبي، وبأدوات متاحة. تتضمن البيانات مقاهي ومخابز مرسومة على الخرائط، لكنها لا تثبت حاجتها إلى الخدمة.",
+        "fit_en": "This hypothesis uses your food skills without manufacturing or selling food. It can be delivered through limited appointments that fit your available time and side-income goal, using existing tools. The data includes mapped cafés and bakeries, but does not establish their need for this service.",
+        "context_fact_ids": [
+          "f37",
+          "f39"
+        ],
+        "unknowns_ar": [
+          "وجود طلب فعلي على الخدمة واستعداد المشترين للدفع.",
+          "حجم السوق القابل للوصول وربحية الخدمة بعد احتساب التنقل والتعديلات ووقتك.",
+          "قدرتك على إنتاج جودة مقبولة بالهاتف المتاح، والحاجة إلى تعلّم أدوات تحرير بسيطة."
+        ],
+        "unknowns_en": [
+          "Actual demand for the service and buyers’ willingness to pay.",
+          "Reachable market size and profitability after travel, revisions, and your time.",
+          "Your ability to deliver acceptable quality with the available phone, and the need to learn simple editing tools."
+        ],
+        "riskiest_assumption_ar": "أن أصحاب هذه المنشآت مستعدون للدفع مقابل تحسين عرض منتجاتهم بدلاً من إعداد المحتوى بأنفسهم.",
+        "riskiest_assumption_en": "These business owners are willing to pay for improved product presentation rather than create the content themselves.",
+        "first_test_ar": "اعرض نموذجاً بسيطاً لتحسين عرض منتج، ثم تحدث مع أصحاب مقاهٍ ومخابز قريبة عن طريقة إعداد صورهم وقوائمهم الحالية. قدّم عرضاً مدفوعاً محدود النطاق لتنسيق المنتجات وتصويرها بهاتف متاح وإعداد قائمة قابلة للمشاركة، دون شراء معدات.",
+        "first_test_en": "Show a simple example of improved product presentation, then speak with nearby café and bakery owners about how they prepare their current photos and menus. Offer a narrowly scoped paid package covering product styling, photography with an available phone, and a shareable menu, without buying equipment.",
+        "success_threshold_ar": "حدّد مسبقاً أن النجاح هو دفع صاحب منشأة عربوناً على حزمة محددة المخرجات والموعد والسعر، لا مجرد الإعجاب بالنموذج.",
+        "success_threshold_en": "Decide in advance that success means a business owner pays a deposit for a package with agreed deliverables, timing, and price—not merely expresses approval of the sample."
+      },
+      {
+        "title_ar": "فرضية: تغليف يدوي حسب الطلب لمحال الهدايا",
+        "title_en": "Hypothesis: Made-to-order handmade wrapping for gift shops",
+        "buyer_ar": "محال الهدايا والزهور اللبنانية التي تتولى تغليف مشتريات عملائها.",
+        "buyer_en": "Lebanese gift shops and florists that wrap their customers’ purchases.",
+        "problem_ar": "قد تحتاج محال الهدايا إلى تغليف يدوي متناسق، لكن تنفيذه داخل المحل قد يستهلك وقت الموظفين أثناء الانشغال.",
+        "problem_en": "Gift shops may need consistent handmade wrapping, while producing it in-store may consume staff time during busy periods.",
+        "fit_ar": "فرضية تعتمد على مهارتك في الأشغال اليدوية، ويمكن اختبارها دون مخزون أو محل. يتيح العمل حسب الطلب ضبط الإنفاق والوقت، مع إمكانية استكشاف تعاون لاحق مع نساء يعملن من القرى. وجود محال مرسومة على الخرائط لا يثبت الطلب على التغليف الخارجي.",
+        "fit_en": "This hypothesis uses your craft skills and can be tested without inventory or premises. Made-to-order work helps control spending and time, with the option to explore later collaboration with women working from villages. The existence of mapped shops does not establish demand for outsourced wrapping.",
+        "context_fact_ids": [
+          "f48"
+        ],
+        "unknowns_ar": [
+          "وجود طلب متكرر واستعداد المحال للدفع.",
+          "حجم السوق القابل للوصول وربحية الطلبات بعد المواد والتوصيل ووقت العمل.",
+          "المواصفات المطلوبة، ومواعيد التسليم المقبولة، وإمكانية التعاون لاحقاً بشروط عادلة مع حرفيات من القرى."
+        ],
+        "unknowns_en": [
+          "Recurring demand and shops’ willingness to pay.",
+          "Reachable market size and order profitability after materials, delivery, and labour time.",
+          "Required specifications, acceptable turnaround times, and the feasibility of later collaboration with village craftswomen on fair terms."
+        ],
+        "riskiest_assumption_ar": "أن المحال ستدفع مقابل تغليف خارجي بسعر يغطي المواد والعمل بدلاً من تنفيذه داخلياً.",
+        "riskiest_assumption_en": "Shops will pay for outsourced wrapping at a price that covers materials and labour rather than handle it internally.",
+        "first_test_ar": "اصنع عينات تغليف غير غذائي من مواد متاحة، واعرضها على محال قريبة مع عرض سعر لطلب تجريبي صغير. اطلب عربوناً يغطي المواد قبل شرائها، ونفّذ التجربة بنفسك قبل التفكير في التعاون مع حرفيات من القرى.",
+        "first_test_en": "Make non-food wrapping samples using available materials, and show them to nearby shops with a quote for a small trial order. Request a deposit covering materials before purchasing them, and deliver the trial yourself before considering collaboration with village craftswomen.",
+        "success_threshold_ar": "حدّد مسبقاً أن النجاح هو استلام عربون لطلب تجريبي وتنفيذه ضمن الوقت وتكلفة المواد المتفق عليهما، مع بقاء مقابل لعملك.",
+        "success_threshold_en": "Decide in advance that success means receiving a deposit for a trial order and delivering within the agreed time and material cost, with compensation remaining for your labour."
+      },
+      {
+        "title_ar": "فرضية: خدمة متابعة الطلبات لحرفيات القرى",
+        "title_en": "Hypothesis: Order-tracking support for village craftswomen",
+        "buyer_ar": "حرفيات بالغات في القرى اللبنانية يبعن منتجات غير غذائية حسب الطلب عبر الرسائل.",
+        "buyer_en": "Adult craftswomen in Lebanese villages who sell made-to-order non-food products through messaging.",
+        "problem_ar": "قد تؤدي متابعة الطلبات عبر محادثات متفرقة إلى نسيان تعديلات أو مواعيد، فتستهلك وقت الحرفية المخصص للإنتاج.",
+        "problem_en": "Tracking orders across scattered conversations may lead to missed changes or deadlines, consuming time the craftswoman could spend producing.",
+        "fit_ar": "فرضية تجمع فهمك للأشغال اليدوية واهتمامك بعمل النساء من القرى. يمكن اختبارها بأداة مجانية ومواعيد متابعة محددة، دون برمجة أو توظيف أو مخزون، مع حصر نطاق الخدمة بما يناسب وقتك وهدف الدخل الجانبي.",
+        "fit_en": "This hypothesis combines your understanding of crafts with your interest in women working from villages. It can be tested with a free tool and scheduled check-ins, without coding, hiring, or inventory, while limiting the scope to fit your available time and side-income goal.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "وجود طلب فعلي واستعداد الحرفيات للدفع مقابل المتابعة.",
+          "حجم السوق القابل للوصول وربحية الخدمة بعد احتساب وقت التواصل والتحديثات.",
+          "حجم عبء الطلبات، وسهولة استخدام الجدول، وقدرتك على تقديم المتابعة دون الحاجة إلى بيانات شخصية."
+        ],
+        "unknowns_en": [
+          "Actual demand and craftswomen’s willingness to pay for order-tracking support.",
+          "Reachable market size and profitability after communication and update time.",
+          "The order-management workload, ease of spreadsheet use, and your ability to provide support without needing personal data."
+        ],
+        "riskiest_assumption_ar": "أن عبء متابعة الطلبات مؤلم بما يكفي لتدفع الحرفية مقابل تفويضه.",
+        "riskiest_assumption_en": "The burden of tracking orders is painful enough for a craftswoman to pay to delegate it.",
+        "first_test_ar": "تحدث مع حرفيات عن طريقة متابعة الطلبات والتعديلات ومواعيد التسليم. اعرض تجربة مدفوعة قصيرة لتنظيم طلبات قائمة في جدول بسيط وإعداد ملخصات متابعة، دون بناء تطبيق أو استلام أموال زبائنهن، وباستخدام رموز للطلبات بدلاً من بيانات الزبائن الشخصية.",
+        "first_test_en": "Speak with craftswomen about how they track orders, changes, and delivery dates. Offer a short paid trial to organise existing orders in a simple spreadsheet and prepare follow-up summaries, without building an app or handling their customers’ money, using order codes instead of customers’ personal data.",
+        "success_threshold_ar": "حدّد مسبقاً أن النجاح هو دفع حرفية مقابل التجربة، واستخدامها سجل الطلبات أثناءها، ثم موافقتها على استمرار مدفوع بسعر متفق عليه.",
+        "success_threshold_en": "Decide in advance that success means a craftswoman pays for the trial, uses the order tracker during it, and then agrees to continue at an agreed paid rate."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.044182,
+    "duration_ms": 74977,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2853,
+          "CachedTokens": 0,
+          "OutputTokens": 2784,
+          "ReasoningTokens": 572
+        },
+        "cost_usd": 0.033546,
+        "latency_ms": 69710,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4558,
+          "CachedTokens": 0,
+          "OutputTokens": 152,
+          "ReasoningTokens": 45
+        },
+        "cost_usd": 0.010636,
+        "latency_ms": 5265,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-4 Saudi full-time founder",
+    "drafter": "gpt-6-luna",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"SA\",\n  \"budget_band\": \"5k_20k\",\n  \"skills\": [\n    \"software\",\n    \"finance\"\n  ],\n  \"weekly_hours\": 40,\n  \"goal\": \"full_time\",\n  \"interests\": \"logistics for small businesses\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] SA, Employment-to-population ratio, age 15+ (%): 65.2 percent (2025). Source: ILOSTAT\n[f2] SA, Youth not in employment, education or training (% of ages 15-24): 16.3 percent (2025). Source: ILOSTAT\n[f3] SA, Youth unemployment rate, age 15-24 (%): 11.2 percent (2025). Source: ILOSTAT\n[f4] SA, Unemployment rate, age 15+ (%): 3.2 percent (2025). Source: ILOSTAT\n[f5] SA, Gross enrolment ratio, secondary education (%): 110.6 percent (2024). Source: UNESCO UIS education data\n[f6] SA, Adult literacy rate, age 15+ (%): 97.9 percent (2024). Source: UNESCO UIS education data\n[f7] SA, Government expenditure on education (% of GDP): 4.4 percent (2023). Source: UNESCO UIS education data\n[f8] SA, Foreign direct investment, net inflows (% of GDP): 2.5 percent (2025). Source: World Development Indicators\n[f9] SA, Personal remittances received (% of GDP): 0 percent (2025). Source: World Development Indicators\n[f10] SA, Inflation, consumer prices (annual %): 2 percent (2025). Source: World Development Indicators\n[f11] SA, Domestic credit to private sector by banks (% of GDP): 50.1 percent (2017). Source: World Development Indicators\n[f12] SA, Account ownership at a financial institution or mobile-money service (% of ages 15+): 78.8 percent (2024). Source: World Development Indicators\n[f13] SA, Research and development expenditure (% of GDP): 0.6 percent (2024). Source: World Development Indicators\n[f14] SA, New business density (new registrations per 1,000 people ages 15-64): 5.4 count (2024). Source: World Development Indicators\n[f15] SA, Mobile cellular subscriptions (per 100 people): 159.5 per_100_people (2024). Source: World Development Indicators\n[f16] SA, Fixed broadband subscriptions (per 100 people): 44 per_100_people (2024). Source: World Development Indicators\n[f17] SA, Secure internet servers (per 1 million people): 482.7 count (2024). Source: World Development Indicators\n[f18] SA, Individuals using the internet (% of population): 100 percent (2024). Source: World Development Indicators\n[f19] SA, Household consumption per capita (constant 2015 US$): 11864.9 usd (2025). Source: World Development Indicators\n[f20] SA, Exports of goods and services (% of GDP): 29.7 percent (2025). Source: World Development Indicators\n[f21] SA, Services, value added (% of GDP): 48.9 percent (2025). Source: World Development Indicators\n[f22] SA, GDP (current US$): 1276942933333.3 usd (2025). Source: World Development Indicators\n[f23] SA, GDP per capita (current US$): 34536.6 usd (2025). Source: World Development Indicators\n[f24] SA, School enrolment, tertiary (% gross): 83.8 percent (2024). Source: World Development Indicators\n[f25] SA, Self-employed (% of total employment, modelled ILO estimate): 5.5 percent (2025). Source: World Development Indicators\n[f26] SA, Vulnerable employment (% of total employment, modelled ILO estimate): 1.6 percent (2025). Source: World Development Indicators\n[f27] SA, Labour force participation rate (% of population 15+, modelled ILO estimate): 65 percent (2025). Source: World Development Indicators\n[f28] SA, Labour force, total: 18383677 people (2025). Source: World Development Indicators\n[f29] SA, Unemployment, total (% of labour force, modelled ILO estimate): 3 percent (2025). Source: World Development Indicators\n[f30] SA, Population ages 15-64 (% of total population): 73.3 percent (2025). Source: World Development Indicators\n[f31] SA, Population growth (annual %): 4.6 percent (2025). Source: World Development Indicators\n[f32] SA, Population: 36973555 people (2025). Source: World Development Indicators\n[f33] SA, Urban population (% of total population): 84.6 percent (2025). Source: World Development Indicators\n[f34] SA, International tourism, number of arrivals: 20292000 people (2019). Source: World Development Indicators\n[f35] SA, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 2755 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] SA, Restaurants mapped (lower bound, volunteer-mapped): 2641 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] SA, Hotels and guest houses mapped (lower bound, volunteer-mapped): 1983 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] SA, Cafés mapped (lower bound, volunteer-mapped): 1383 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] SA, Car repair shops mapped (lower bound, volunteer-mapped): 1309 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] SA, Shops that list a website, mapped (lower bound, volunteer-mapped): 1132 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] SA, Pharmacies mapped (lower bound, volunteer-mapped): 810 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] SA, Banks mapped (lower bound, volunteer-mapped): 718 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] SA, Clothing shops mapped (lower bound, volunteer-mapped): 607 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] SA, Clinics mapped (lower bound, volunteer-mapped): 417 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] SA, Beauty and hair salons mapped (lower bound, volunteer-mapped): 332 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] SA, Electronics and computer shops mapped (lower bound, volunteer-mapped): 271 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] SA, Bakeries mapped (lower bound, volunteer-mapped): 241 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] SA, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 183 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] SA, Car washes mapped (lower bound, volunteer-mapped): 166 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] SA, Gyms mapped (lower bound, volunteer-mapped): 149 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] SA, Florists and gift shops mapped (lower bound, volunteer-mapped): 140 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] SA, Mobile phone shops mapped (lower bound, volunteer-mapped): 133 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] SA, Furniture and decor shops mapped (lower bound, volunteer-mapped): 107 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] SA, Opticians mapped (lower bound, volunteer-mapped): 105 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] SA, Printing and stationery shops mapped (lower bound, volunteer-mapped): 81 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] SA, Event venues and conference centres mapped (lower bound, volunteer-mapped): 74 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] SA, Estate agents mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] SA, Tailors mapped (lower bound, volunteer-mapped): 63 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] SA, Travel agencies mapped (lower bound, volunteer-mapped): 59 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] SA, Dentists mapped (lower bound, volunteer-mapped): 53 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] SA, Kindergartens mapped (lower bound, volunteer-mapped): 49 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] SA, Veterinary clinics mapped (lower bound, volunteer-mapped): 26 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] SA, Electronics repair workshops mapped (lower bound, volunteer-mapped): 18 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] SA, Pet shops mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] SA, Photographers mapped (lower bound, volunteer-mapped): 8 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] SA, Language and prep schools mapped (lower bound, volunteer-mapped): 6 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f67] SA, Coworking spaces mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "مساعد إعادة الطلب للمتاجر الصغيرة",
+        "title_en": "Replenishment assistant for small shops",
+        "buyer_ar": "مالك أو مدير متجر بقالة أو متجر صغير في السعودية.",
+        "buyer_en": "The owner or manager of a grocery or small retail shop in Saudi Arabia.",
+        "problem_ar": "قد يواجه المتجر صعوبة في تنسيق إعادة طلب السلع ومتابعة المخزون عند التعامل مع موردين متعددين. يمكن لخدمة بسيطة اقتراح ما ينبغي طلبه وتجميعه في خطة واضحة؛ ووجود متاجر بقالة ومتاجر صغيرة مدرجة على الخرائط يوفر سياقاً محلياً، لا دليلاً على وجود طلب.",
+        "problem_en": "A shop may struggle to coordinate replenishment and track stock when dealing with multiple suppliers. A simple service could suggest what to reorder and organize it into a clear plan; mapped grocery and small retail locations offer local context, not evidence of demand.",
+        "fit_ar": "تستفيد الفكرة من مهاراتك البرمجية والمالية واهتمامك بلوجستيات المنشآت الصغيرة. يمكنك اختبارها كخدمة يدوية منخفضة التكلفة قبل بناء برنامج، مع إمكان تخصيص وقتك للعمل عليها بدوام كامل.",
+        "fit_en": "The idea draws on your software and finance skills and your interest in logistics for small businesses. You can test it as a low-cost manual service before building software, with room to pursue it full time.",
+        "context_fact_ids": [
+          "f35"
+        ],
+        "unknowns_ar": [
+          "هل تتكرر المشكلة بما يكفي لتبرير استخدام الخدمة؟",
+          "هل يقبل أصحاب المتاجر مشاركة بيانات المخزون أو المبيعات؟",
+          "ما الاستعداد الفعلي للدفع، وما السعر المقبول؟",
+          "هل تستطيع التوصيات تقليل النقص أو الهدر دون إضافة عبء على الموظفين؟"
+        ],
+        "unknowns_en": [
+          "Does the problem occur often enough to justify using the service?",
+          "Will shop owners share inventory or sales data?",
+          "What is their actual willingness to pay, and what price would be acceptable?",
+          "Can the recommendations reduce stockouts or waste without adding work for staff?"
+        ],
+        "riskiest_assumption_ar": "أن أصحاب المتاجر يرون في التخطيط الأفضل لإعادة الطلب مشكلة تستحق مشاركة بياناتهم وتغيير طريقتهم الحالية.",
+        "riskiest_assumption_en": "Shop owners see better replenishment planning as a problem worth sharing data and changing their current process to address.",
+        "first_test_ar": "خلال أسبوعين، تحدث مع أصحاب متاجر واعرض إعداد خطة طلب أسبوعية يدوياً باستخدام جدول بسيط. اطلب من متجر مشاركة بيانات مخزون أو مبيعات منزوعة الهوية لتجربة الخطة على مشترياته القادمة.",
+        "first_test_en": "Within two weeks, speak with shop owners and offer to prepare a weekly replenishment plan manually in a simple spreadsheet. Ask a shop to share anonymized inventory or sales data so you can try the plan on its next orders.",
+        "success_threshold_ar": "النجاح الأولي هو موافقة متجر على تجربة الخطة في مشترياته القادمة، مع تأكيد صاحب القرار استعداده لدفع مقابلها إذا أفادته.",
+        "success_threshold_en": "An initial success is a shop agreeing to try the plan on its next orders, with the decision-maker confirming they would pay for it if it proves useful."
+      },
+      {
+        "title_ar": "تخطيط مسارات التوصيل للموزعين الصغار",
+        "title_en": "Delivery route planning for small distributors",
+        "buyer_ar": "مالك أو مدير موزع صغير يسلّم البضائع إلى المتاجر في السعودية.",
+        "buyer_en": "The owner or manager of a small distributor delivering goods to shops in Saudi Arabia.",
+        "problem_ar": "قد يجد الموزع الصغير صعوبة في ترتيب التوقفات ومواعيد التسليم عندما تتغير الطلبات أو الوجهات. يمكن لخدمة تخطيط مسار خفيفة تنظيم جدول اليوم من دون الحاجة إلى نظام لوجستي متكامل.",
+        "problem_en": "A small distributor may find it difficult to sequence stops and delivery times when orders or destinations change. A lightweight route-planning service could organize the day's schedule without requiring a full logistics system.",
+        "fit_ar": "تعالج الفكرة مشكلة لوجستية مباشرة وتستفيد من مهاراتك البرمجية، بينما يتيح لك جانب المالية مقارنة المسار المقترح بالطريقة الحالية في الوقت أو التكلفة. ابدأ بخدمة يدوية قليلة التكلفة ثم قرر ما إذا كان تكرارها يبرر برنامجاً بسيطاً.",
+        "fit_en": "The idea addresses a direct logistics problem and uses your software skills, while your finance skills can help compare the proposed route with the current approach in time or cost. Start with a low-cost manual service, then assess whether repeat use justifies simple software.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "كم مرة تتغير الوجهات أو تتعطل خطط التسليم؟",
+          "هل يمكن للموزعين توفير بيانات كافية عن الوجهات ونوافذ التسليم؟",
+          "هل يفضّلون خدمة يدوية أم برنامجاً ذاتياً؟",
+          "هل توجد استعدادات فعلية للدفع مقابل التخطيط، وبأي صيغة؟"
+        ],
+        "unknowns_en": [
+          "How often do destinations change or delivery plans break down?",
+          "Can distributors provide enough information about destinations and delivery windows?",
+          "Would they prefer a manual service or self-serve software?",
+          "Is there actual willingness to pay for planning, and in what form?"
+        ],
+        "riskiest_assumption_ar": "أن الموزع يواجه مشكلات متكررة في تنظيم المسارات، وأنه مستعد لتغيير تخطيطه الحالي استناداً إلى اقتراح خارجي.",
+        "riskiest_assumption_en": "The distributor faces recurring route-planning problems and is willing to change its current planning based on an external recommendation.",
+        "first_test_ar": "خلال أسبوعين، اعرض على موزع إعداد جدول يدوي لمسار يوم توصيل فعلي بالاعتماد على قائمة الوجهات ونوافذ التسليم التي يقدمها. راجع معه المسار المقترح قبل التنفيذ واطلب منه استخدامه في يوم عمل.",
+        "first_test_en": "Within two weeks, offer a distributor a manually prepared route schedule for a real delivery day, using the destinations and delivery windows they provide. Review the proposed route with them before execution and ask them to use it on a working day.",
+        "success_threshold_ar": "النجاح الأولي هو أن يستخدم الموزع الخطة في يوم توصيل فعلي ويطلب إعداد خطة أخرى أو يوافق على تجربة مدفوعة.",
+        "success_threshold_en": "An initial success is the distributor using the plan on a real delivery day and requesting another plan or agreeing to a paid trial."
+      },
+      {
+        "title_ar": "مطابقة فواتير الشحن للمتاجر الإلكترونية الصغيرة",
+        "title_en": "Shipping invoice reconciliation for small online shops",
+        "buyer_ar": "مالك متجر إلكتروني صغير يشحن طلباته عبر شركات توصيل في السعودية.",
+        "buyer_en": "The owner of a small online shop shipping orders through delivery companies in Saudi Arabia.",
+        "problem_ar": "قد يصعب على متجر إلكتروني صغير مطابقة الشحنات مع الرسوم والفواتير وفهم تكلفة التوصيل لكل طلب. يمكن لخدمة تسوية بسيطة تنظيم السجلات وإبراز البنود التي تحتاج إلى تحقق، من دون تقديم خدمات مالية مرخصة.",
+        "problem_en": "A small online shop may struggle to match shipments with fees and invoices or understand delivery cost per order. A simple reconciliation service could organize the records and flag items needing review, without providing regulated financial services.",
+        "fit_ar": "تجمع الفكرة بين مهاراتك المالية والبرمجية واهتمامك باللوجستيات، ويمكن اختبارها بتحليل يدوي بدلاً من بناء تكاملات مكلفة. إذا ثبتت الحاجة، يمكن تحويل العمل المتكرر إلى أداة بسيطة.",
+        "fit_en": "The idea combines your finance and software skills with your interest in logistics, and can be tested through manual analysis rather than costly integrations. If the need is established, the repeatable work could become a simple tool.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل يعاني أصحاب المتاجر من فروقات أو أعمال مطابقة تستغرق وقتاً؟",
+          "هل يمكنهم مشاركة سجلات منزوعة الهوية بأمان؟",
+          "هل تكفي السجلات المتاحة لإنتاج ملخص موثوق دون تكامل تقني؟",
+          "هل سيدفعون لقاء هذه الخدمة، وهل تتكرر حاجتهم إليها؟"
+        ],
+        "unknowns_en": [
+          "Do shop owners face discrepancies or time-consuming reconciliation work?",
+          "Can they safely share anonymized records?",
+          "Are the available records sufficient for a reliable summary without technical integrations?",
+          "Will they pay for this service, and is the need recurring?"
+        ],
+        "riskiest_assumption_ar": "أن أصحاب المتاجر يجدون صعوبة ملموسة في مطابقة سجلات الشحن والفواتير، ويقبلون دفع مقابل توفير الوقت أو كشف فروقات قابلة للتحقق.",
+        "riskiest_assumption_en": "Shop owners have a meaningful problem matching shipping records and invoices, and will pay to save time or identify verifiable discrepancies.",
+        "first_test_ar": "خلال أسبوعين، اعرض مراجعة يدوية لسجلات شحن وفواتير متجر، باستخدام جدول بيانات، لربط كل شحنة بتكلفتها ورسومها المسجلة. شارك ملخصاً بالملاحظات واطلب من المالك تجربة المراجعة على دورة فوترة فعلية.",
+        "first_test_en": "Within two weeks, offer a manual review of a shop's shipping records and invoices in a spreadsheet, matching each shipment to its recorded cost and fees. Share a summary of findings and ask the owner to try the review on a real billing cycle.",
+        "success_threshold_ar": "النجاح الأولي هو أن يزوّد متجر سجلات منزوعة الهوية لتجربة المراجعة، ثم يوافق على تجربة مدفوعة إذا وجد الملخص مفيداً.",
+        "success_threshold_en": "An initial success is a shop providing anonymized records for a trial review, then agreeing to a paid trial if it finds the summary useful."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.012639599999999999,
+    "duration_ms": 44599,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6-luna",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2886,
+          "CachedTokens": 0,
+          "OutputTokens": 3218,
+          "ReasoningTokens": 1177
+        },
+        "cost_usd": 0.0018976,
+        "latency_ms": 39246,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4626,
+          "CachedTokens": 0,
+          "OutputTokens": 149,
+          "ReasoningTokens": 45
+        },
+        "cost_usd": 0.010742,
+        "latency_ms": 5352,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-4 Saudi full-time founder",
+    "drafter": "gpt-6.1-sol",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"SA\",\n  \"budget_band\": \"5k_20k\",\n  \"skills\": [\n    \"software\",\n    \"finance\"\n  ],\n  \"weekly_hours\": 40,\n  \"goal\": \"full_time\",\n  \"interests\": \"logistics for small businesses\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] SA, Employment-to-population ratio, age 15+ (%): 65.2 percent (2025). Source: ILOSTAT\n[f2] SA, Youth not in employment, education or training (% of ages 15-24): 16.3 percent (2025). Source: ILOSTAT\n[f3] SA, Youth unemployment rate, age 15-24 (%): 11.2 percent (2025). Source: ILOSTAT\n[f4] SA, Unemployment rate, age 15+ (%): 3.2 percent (2025). Source: ILOSTAT\n[f5] SA, Gross enrolment ratio, secondary education (%): 110.6 percent (2024). Source: UNESCO UIS education data\n[f6] SA, Adult literacy rate, age 15+ (%): 97.9 percent (2024). Source: UNESCO UIS education data\n[f7] SA, Government expenditure on education (% of GDP): 4.4 percent (2023). Source: UNESCO UIS education data\n[f8] SA, Foreign direct investment, net inflows (% of GDP): 2.5 percent (2025). Source: World Development Indicators\n[f9] SA, Personal remittances received (% of GDP): 0 percent (2025). Source: World Development Indicators\n[f10] SA, Inflation, consumer prices (annual %): 2 percent (2025). Source: World Development Indicators\n[f11] SA, Domestic credit to private sector by banks (% of GDP): 50.1 percent (2017). Source: World Development Indicators\n[f12] SA, Account ownership at a financial institution or mobile-money service (% of ages 15+): 78.8 percent (2024). Source: World Development Indicators\n[f13] SA, Research and development expenditure (% of GDP): 0.6 percent (2024). Source: World Development Indicators\n[f14] SA, New business density (new registrations per 1,000 people ages 15-64): 5.4 count (2024). Source: World Development Indicators\n[f15] SA, Mobile cellular subscriptions (per 100 people): 159.5 per_100_people (2024). Source: World Development Indicators\n[f16] SA, Fixed broadband subscriptions (per 100 people): 44 per_100_people (2024). Source: World Development Indicators\n[f17] SA, Secure internet servers (per 1 million people): 482.7 count (2024). Source: World Development Indicators\n[f18] SA, Individuals using the internet (% of population): 100 percent (2024). Source: World Development Indicators\n[f19] SA, Household consumption per capita (constant 2015 US$): 11864.9 usd (2025). Source: World Development Indicators\n[f20] SA, Exports of goods and services (% of GDP): 29.7 percent (2025). Source: World Development Indicators\n[f21] SA, Services, value added (% of GDP): 48.9 percent (2025). Source: World Development Indicators\n[f22] SA, GDP (current US$): 1276942933333.3 usd (2025). Source: World Development Indicators\n[f23] SA, GDP per capita (current US$): 34536.6 usd (2025). Source: World Development Indicators\n[f24] SA, School enrolment, tertiary (% gross): 83.8 percent (2024). Source: World Development Indicators\n[f25] SA, Self-employed (% of total employment, modelled ILO estimate): 5.5 percent (2025). Source: World Development Indicators\n[f26] SA, Vulnerable employment (% of total employment, modelled ILO estimate): 1.6 percent (2025). Source: World Development Indicators\n[f27] SA, Labour force participation rate (% of population 15+, modelled ILO estimate): 65 percent (2025). Source: World Development Indicators\n[f28] SA, Labour force, total: 18383677 people (2025). Source: World Development Indicators\n[f29] SA, Unemployment, total (% of labour force, modelled ILO estimate): 3 percent (2025). Source: World Development Indicators\n[f30] SA, Population ages 15-64 (% of total population): 73.3 percent (2025). Source: World Development Indicators\n[f31] SA, Population growth (annual %): 4.6 percent (2025). Source: World Development Indicators\n[f32] SA, Population: 36973555 people (2025). Source: World Development Indicators\n[f33] SA, Urban population (% of total population): 84.6 percent (2025). Source: World Development Indicators\n[f34] SA, International tourism, number of arrivals: 20292000 people (2019). Source: World Development Indicators\n[f35] SA, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 2755 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] SA, Restaurants mapped (lower bound, volunteer-mapped): 2641 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] SA, Hotels and guest houses mapped (lower bound, volunteer-mapped): 1983 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] SA, Cafés mapped (lower bound, volunteer-mapped): 1383 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] SA, Car repair shops mapped (lower bound, volunteer-mapped): 1309 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] SA, Shops that list a website, mapped (lower bound, volunteer-mapped): 1132 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] SA, Pharmacies mapped (lower bound, volunteer-mapped): 810 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] SA, Banks mapped (lower bound, volunteer-mapped): 718 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] SA, Clothing shops mapped (lower bound, volunteer-mapped): 607 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] SA, Clinics mapped (lower bound, volunteer-mapped): 417 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] SA, Beauty and hair salons mapped (lower bound, volunteer-mapped): 332 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] SA, Electronics and computer shops mapped (lower bound, volunteer-mapped): 271 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] SA, Bakeries mapped (lower bound, volunteer-mapped): 241 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] SA, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 183 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] SA, Car washes mapped (lower bound, volunteer-mapped): 166 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] SA, Gyms mapped (lower bound, volunteer-mapped): 149 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] SA, Florists and gift shops mapped (lower bound, volunteer-mapped): 140 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] SA, Mobile phone shops mapped (lower bound, volunteer-mapped): 133 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] SA, Furniture and decor shops mapped (lower bound, volunteer-mapped): 107 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] SA, Opticians mapped (lower bound, volunteer-mapped): 105 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] SA, Printing and stationery shops mapped (lower bound, volunteer-mapped): 81 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] SA, Event venues and conference centres mapped (lower bound, volunteer-mapped): 74 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] SA, Estate agents mapped (lower bound, volunteer-mapped): 65 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] SA, Tailors mapped (lower bound, volunteer-mapped): 63 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] SA, Travel agencies mapped (lower bound, volunteer-mapped): 59 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] SA, Dentists mapped (lower bound, volunteer-mapped): 53 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] SA, Kindergartens mapped (lower bound, volunteer-mapped): 49 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] SA, Veterinary clinics mapped (lower bound, volunteer-mapped): 26 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] SA, Electronics repair workshops mapped (lower bound, volunteer-mapped): 18 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] SA, Pet shops mapped (lower bound, volunteer-mapped): 14 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] SA, Photographers mapped (lower bound, volunteer-mapped): 8 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] SA, Language and prep schools mapped (lower bound, volunteer-mapped): 6 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f67] SA, Coworking spaces mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "فرضية: مراجعة رسوم الشحن لمتاجر الملابس",
+        "title_en": "Hypothesis: Shipping-fee reviews for clothing retailers",
+        "buyer_ar": "مالك متجر ملابس صغير في السعودية يبيع عبر الإنترنت ويستخدم شركات شحن خارجية.",
+        "buyer_en": "The owner of a small clothing retailer in Saudi Arabia that sells online and uses external shipping companies.",
+        "problem_ar": "فرضية للتحقق: قد يصعب على المتجر اكتشاف رسوم الشحن المكررة أو غير المطابقة للتعرفة عندما تتوزع البيانات بين ملفات الطلبات وفواتير الناقل.",
+        "problem_en": "Hypothesis to investigate: a retailer may struggle to identify duplicate shipping charges or charges inconsistent with agreed rates when data is spread across order files and carrier invoices.",
+        "fit_ar": "تجمع الفرضية بين مهاراتك البرمجية والمالية واهتمامك باللوجستيات. يمكن اختبارها ضمن ميزانيتك ووقتك المعلنين باستخدام جداول وبرنامج بسيط، دون تشغيل خدمة نقل. ترصد الخرائط التطوعية 607 متاجر ملابس كحد أدنى؛ وهذا سياق لوجود النشاط، لا دليل على البيع الإلكتروني أو الطلب. يمكن بحث تحويل الخدمة إلى اشتراك يخدم هدف التفرغ إذا ثبت تكرار الاستخدام.",
+        "fit_en": "This hypothesis combines your software and finance skills with your logistics interest. It can be tested within your stated budget and time using spreadsheets and a simple script, without operating a transport service. Volunteer mapping records a lower bound of 607 clothing shops; this indicates business presence, not online selling or demand. A subscription supporting your full-time goal could be investigated if repeat use is demonstrated.",
+        "context_fact_ids": [
+          "f43"
+        ],
+        "unknowns_ar": [
+          "وجود طلب فعلي وتكرار الحاجة إلى المراجعة.",
+          "الاستعداد للدفع والسعر المقبول.",
+          "حجم السوق القابل للوصول وربحية الخدمة بعد احتساب وقت المراجعة.",
+          "إمكانية الحصول على ملفات قابلة للمقارنة مع حذف بيانات العملاء، ومدى تغطية الأدوات الحالية للمشكلة."
+        ],
+        "unknowns_en": [
+          "Actual demand and how frequently reviews are needed.",
+          "Willingness to pay and an acceptable price.",
+          "Reachable market size and service profitability after accounting for review time.",
+          "Access to comparable files with customer data removed, and how well existing tools address the problem."
+        ],
+        "riskiest_assumption_ar": "أن مراجعة رسوم الشحن تكشف فروقًا قابلة للتحقق تجعل صاحب المتجر مستعدًا للدفع مقابل مراجعة متكررة.",
+        "riskiest_assumption_en": "Shipping-fee reviews reveal verifiable discrepancies that make the retailer willing to pay for recurring reviews.",
+        "first_test_ar": "قابل أصحاب متاجر، واطلب ملفات شحن وفواتير منزوعة بيانات العملاء. أنشئ يدويًا تقريرًا يقارن الرسوم المتوقعة بالمفروضة، ثم اعرض تجربة مدفوعة بسعر ثابت معلن مسبقًا، دون بناء تكاملات برمجية.",
+        "first_test_en": "Interview store owners and request shipment files and invoices with customer data removed. Manually prepare a report comparing expected and charged fees, then offer a paid trial at a fixed price stated in advance, without building software integrations.",
+        "success_threshold_ar": "الاستمرار فقط إذا قدّم صاحب متجر البيانات اللازمة، وأكّد صحة فرق موثق في الرسوم، ودفع السعر المعلن لتجربة متابعة قبل تطوير المنتج.",
+        "success_threshold_en": "Proceed only if a store owner supplies the necessary data, confirms a documented fee discrepancy, and pays the stated price for a follow-up trial before product development."
+      },
+      {
+        "title_ar": "فرضية: لوحة جاهزية تسليم الأثاث وتركيبه",
+        "title_en": "Hypothesis: Furniture delivery and installation readiness board",
+        "buyer_ar": "مدير متجر أثاث صغير في السعودية ينسق التسليم والتركيب مع فريقه أو مزود خارجي.",
+        "buyer_en": "The manager of a small furniture retailer in Saudi Arabia coordinating delivery and installation with an internal team or external provider.",
+        "problem_ar": "فرضية للتحقق: قد تُحدد مواعيد تسليم الأثاث قبل اكتمال تجهيز الطلب أو تأكيد توفر فريق التركيب، مما يسبب إعادة جدولة يمكن تجنبها.",
+        "problem_en": "Hypothesis to investigate: furniture deliveries may be scheduled before order preparation or installation-team availability is confirmed, causing avoidable rescheduling.",
+        "fit_ar": "تستفيد من مهاراتك البرمجية لبناء لوحة خفيفة، ومن مهاراتك المالية لتسجيل تكلفة إعادة الجدولة. البداية لا تتطلب أسطولًا أو تطبيقًا متكاملًا وتناسب ميزانيتك ووقتك المعلنين. ترصد الخرائط التطوعية 107 متاجر أثاث وديكور كحد أدنى، دون أن يثبت ذلك حاجتها للحل. يمكن بحث خدمة اشتراك لاحقًا بما يتسق مع هدف التفرغ.",
+        "fit_en": "Your software skills support a lightweight board, while your finance skills support tracking rescheduling costs. Starting requires neither a fleet nor a full application and fits your stated budget and time. Volunteer mapping records a lower bound of 107 furniture and decor shops, without establishing their need for the solution. A subscription service could later be investigated in line with your full-time goal.",
+        "context_fact_ids": [
+          "f53"
+        ],
+        "unknowns_ar": [
+          "الطلب الفعلي ومدى تكرار تعثر التسليم بسبب التنسيق.",
+          "استعداد المدير للدفع والتزام الفريق بتحديث الحالات.",
+          "حجم السوق القابل للوصول وربحية الاشتراك بعد احتساب الدعم.",
+          "قدرة أنظمة المتاجر الحالية على حل المشكلة دون أداة إضافية."
+        ],
+        "unknowns_en": [
+          "Actual demand and the frequency of coordination-related delivery breakdowns.",
+          "The manager's willingness to pay and the team's commitment to updating statuses.",
+          "Reachable market size and subscription profitability after support costs.",
+          "Whether existing store systems can solve the problem without another tool."
+        ],
+        "riskiest_assumption_ar": "أن نقص التنسيق بشأن الجاهزية سبب متكرر لتعثر التسليم ويمكن للوحة بسيطة معالجته.",
+        "riskiest_assumption_en": "Poor readiness coordination is a recurring cause of delivery breakdowns that a simple board can address.",
+        "first_test_ar": "ناقش مع مديري المتاجر حالات تعثر التسليم الأخيرة. أنشئ لوحة مشتركة بسيطة لحالة تجهيز الطلب وجاهزية فريق التركيب، باستخدام رموز الطلبات دون عناوين العملاء. اعرض تشغيلها يدويًا خلال اختبار قصير مدفوع بسعر متفق عليه مسبقًا.",
+        "first_test_en": "Discuss recent delivery breakdowns with store managers. Create a simple shared board showing order preparation and installation-team readiness, using order references without customer addresses. Offer to operate it manually during a short paid test at a price agreed in advance.",
+        "success_threshold_ar": "الاستمرار فقط إذا استخدم مدير متجر اللوحة في طلبات فعلية، ووثّق حالة اكتُشف فيها نقص الجاهزية قبل الإرسال، ودفع السعر المتفق عليه لمواصلة الاستخدام.",
+        "success_threshold_en": "Proceed only if a store manager uses the board for live orders, documents a case where incomplete readiness was detected before dispatch, and pays the agreed price to continue using it."
+      },
+      {
+        "title_ar": "فرضية: سجل عهدة لأكياس نقل المغاسل",
+        "title_en": "Hypothesis: Transport-bag custody log for laundries",
+        "buyer_ar": "مالك مغسلة صغيرة في السعودية تستخدم أكياس نقل قابلة لإعادة الاستخدام بين الفروع أو مع عملاء المنشآت.",
+        "buyer_en": "The owner of a small laundry business in Saudi Arabia using reusable transport bags between branches or with business customers.",
+        "problem_ar": "فرضية للتحقق: قد تفقد المغسلة معرفة موقع أكياس النقل ومن تسلمها عندما تعتمد عمليات التسليم والاسترداد على رسائل وسجلات متفرقة.",
+        "problem_en": "Hypothesis to investigate: a laundry may lose track of transport bags and their custodians when handovers and returns rely on scattered messages and records.",
+        "fit_ar": "يمكنك بدء الخدمة بسجل بسيط ثم أتمتتها بمهاراتك البرمجية، مع استخدام مهاراتك المالية لتقدير تكلفة فقد الأكياس. تناسب البداية ميزانيتك ووقتك المعلنين ولا تتطلب تقديم خدمات نقل. ترصد الخرائط التطوعية 183 مغسلة ومحل تنظيف جاف كحد أدنى؛ ولا يوضح ذلك استخدام الأكياس أو الطلب على تتبعها. يُبحث التوسع نحو دخل متكرر فقط بعد اختبار الاستخدام المدفوع.",
+        "fit_en": "You can start with a simple log and later automate it using your software skills, while applying your finance skills to estimate bag-loss costs. The starting approach fits your stated budget and time and does not require providing transport services. Volunteer mapping records a lower bound of 183 laundry and dry-cleaning shops; it does not establish reusable-bag use or demand for tracking. Expansion toward recurring income should be investigated only after testing paid use.",
+        "context_fact_ids": [
+          "f48"
+        ],
+        "unknowns_ar": [
+          "الطلب الفعلي ومدى انتشار استخدام الأكياس القابلة لإعادة الاستخدام.",
+          "الاستعداد للدفع مقارنة بتكلفة الفقد الحالية.",
+          "حجم السوق القابل للوصول وربحية الخدمة بعد التدريب والدعم.",
+          "قدرة الملصقات على تحمل الاستخدام المتكرر ومدى توافر حلول بديلة مناسبة."
+        ],
+        "unknowns_en": [
+          "Actual demand and how widely reusable transport bags are used.",
+          "Willingness to pay relative to current loss costs.",
+          "Reachable market size and service profitability after training and support.",
+          "Label durability under repeated use and the availability of suitable alternatives."
+        ],
+        "riskiest_assumption_ar": "أن العاملين سيسجلون حركة الأكياس باستمرار أثناء العمل الفعلي.",
+        "riskiest_assumption_en": "Staff will consistently record bag movements during actual operations.",
+        "first_test_ar": "قابل أصحاب مغاسل تستخدم أكياس نقل قابلة لإعادة الاستخدام، وافحص طريقة تسجيل تسليمها واستردادها. استخدم ملصقات متاحة وسجلًا مشتركًا لتتبع حركة الأكياس برموز لا تتضمن بيانات أفراد، ثم اعرض تجربة مدفوعة بسعر محدد مسبقًا دون شراء أجهزة.",
+        "first_test_en": "Interview laundry owners using reusable transport bags and examine how they record handovers and returns. Use readily available labels and a shared log to track bag movements through references containing no personal data, then offer a paid trial at a predetermined price without buying devices.",
+        "success_threshold_ar": "الاستمرار فقط إذا سجّل العاملون دورة تسليم واسترداد كاملة دون تذكير منك، واستطاع المالك تحديد الأكياس غير المستردة من السجل، ودفع السعر المعلن لمواصلة التجربة.",
+        "success_threshold_en": "Proceed only if staff record a complete handover-and-return cycle without reminders from you, the owner can identify outstanding bags from the log, and the owner pays the stated price to continue the trial."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.045678,
+    "duration_ms": 116055,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2886,
+          "CachedTokens": 0,
+          "OutputTokens": 2868,
+          "ReasoningTokens": 408
+        },
+        "cost_usd": 0.034452,
+        "latency_ms": 69092,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4828,
+          "CachedTokens": 0,
+          "OutputTokens": 157,
+          "ReasoningTokens": 38
+        },
+        "cost_usd": 0.011226,
+        "latency_ms": 46962,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-5 UAE teacher",
+    "drafter": "gpt-6-luna",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"AE\",\n  \"budget_band\": \"1k_5k\",\n  \"skills\": [\n    \"languages\",\n    \"education\",\n    \"customer_service\"\n  ],\n  \"weekly_hours\": 20,\n  \"goal\": \"side_income\",\n  \"interests\": \"tutoring, expat families\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] AE, Employment-to-population ratio, age 15+ (%): 80.7 percent (2025). Source: ILOSTAT\n[f2] AE, Informal employment rate (% of total employment): 3.9 percent (2025). Source: ILOSTAT\n[f3] AE, Youth not in employment, education or training (% of ages 15-24): 7.4 percent (2025). Source: ILOSTAT\n[f4] AE, Youth unemployment rate, age 15-24 (%): 4.9 percent (2025). Source: ILOSTAT\n[f5] AE, Unemployment rate, age 15+ (%): 1.7 percent (2025). Source: ILOSTAT\n[f6] AE, Gross enrolment ratio, secondary education (%): 102.1 percent (2024). Source: UNESCO UIS education data\n[f7] AE, Adult literacy rate, age 15+ (%): 98.8 percent (2024). Source: UNESCO UIS education data\n[f8] AE, Government expenditure on education (% of GDP): 3.8 percent (2021). Source: UNESCO UIS education data\n[f9] AE, Foreign direct investment, net inflows (% of GDP): 8.2 percent (2024). Source: World Development Indicators\n[f10] AE, Inflation, consumer prices (annual %): 1.2 percent (2025). Source: World Development Indicators\n[f11] AE, Domestic credit to private sector by banks (% of GDP): 65.4 percent (2022). Source: World Development Indicators\n[f12] AE, Account ownership at a financial institution or mobile-money service (% of ages 15+): 85.7 percent (2021). Source: World Development Indicators\n[f13] AE, Research and development expenditure (% of GDP): 1.4 percent (2021). Source: World Development Indicators\n[f14] AE, New business density (new registrations per 1,000 people ages 15-64): 2.4 count (2020). Source: World Development Indicators\n[f15] AE, Mobile cellular subscriptions (per 100 people): 203.2 per_100_people (2024). Source: World Development Indicators\n[f16] AE, Fixed broadband subscriptions (per 100 people): 40.8 per_100_people (2024). Source: World Development Indicators\n[f17] AE, Secure internet servers (per 1 million people): 4192.2 count (2024). Source: World Development Indicators\n[f18] AE, Individuals using the internet (% of population): 100 percent (2024). Source: World Development Indicators\n[f19] AE, Household consumption per capita (constant 2015 US$): 22906.4 usd (2023). Source: World Development Indicators\n[f20] AE, Exports of goods and services (% of GDP): 106.8 percent (2023). Source: World Development Indicators\n[f21] AE, Services, value added (% of GDP): 54.9 percent (2024). Source: World Development Indicators\n[f22] AE, GDP (current US$): 552324919095.8 usd (2024). Source: World Development Indicators\n[f23] AE, GDP per capita (current US$): 50273.5 usd (2024). Source: World Development Indicators\n[f24] AE, School enrolment, tertiary (% gross): 63.7 percent (2024). Source: World Development Indicators\n[f25] AE, Self-employed (% of total employment, modelled ILO estimate): 5 percent (2025). Source: World Development Indicators\n[f26] AE, Vulnerable employment (% of total employment, modelled ILO estimate): 1.5 percent (2025). Source: World Development Indicators\n[f27] AE, Labour force participation rate (% of population 15+, modelled ILO estimate): 78.5 percent (2025). Source: World Development Indicators\n[f28] AE, Labour force, total: 7602907 people (2025). Source: World Development Indicators\n[f29] AE, Unemployment, total (% of labour force, modelled ILO estimate): 2.1 percent (2025). Source: World Development Indicators\n[f30] AE, Population ages 15-64 (% of total population): 82.2 percent (2025). Source: World Development Indicators\n[f31] AE, Population growth (annual %): 4.6 percent (2025). Source: World Development Indicators\n[f32] AE, Population: 11513149 people (2025). Source: World Development Indicators\n[f33] AE, Urban population (% of total population): 85.9 percent (2025). Source: World Development Indicators\n[f34] AE, International tourism, number of arrivals: 8084000 people (2020). Source: World Development Indicators\n[f35] AE, Restaurants mapped (lower bound, volunteer-mapped): 5628 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] AE, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 4166 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] AE, Beauty and hair salons mapped (lower bound, volunteer-mapped): 2361 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] AE, Cafés mapped (lower bound, volunteer-mapped): 2073 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] AE, Hotels and guest houses mapped (lower bound, volunteer-mapped): 1575 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] AE, Clothing shops mapped (lower bound, volunteer-mapped): 1434 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] AE, Pharmacies mapped (lower bound, volunteer-mapped): 1216 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] AE, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 916 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] AE, Electronics and computer shops mapped (lower bound, volunteer-mapped): 854 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] AE, Shops that list a website, mapped (lower bound, volunteer-mapped): 784 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] AE, Mobile phone shops mapped (lower bound, volunteer-mapped): 779 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] AE, Tailors mapped (lower bound, volunteer-mapped): 693 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] AE, Banks mapped (lower bound, volunteer-mapped): 675 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] AE, Car repair shops mapped (lower bound, volunteer-mapped): 672 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] AE, Furniture and decor shops mapped (lower bound, volunteer-mapped): 660 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] AE, Clinics mapped (lower bound, volunteer-mapped): 577 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] AE, Printing and stationery shops mapped (lower bound, volunteer-mapped): 577 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] AE, Travel agencies mapped (lower bound, volunteer-mapped): 556 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] AE, Bakeries mapped (lower bound, volunteer-mapped): 489 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] AE, Florists and gift shops mapped (lower bound, volunteer-mapped): 389 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] AE, Opticians mapped (lower bound, volunteer-mapped): 364 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] AE, Estate agents mapped (lower bound, volunteer-mapped): 320 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] AE, Car washes mapped (lower bound, volunteer-mapped): 264 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] AE, Gyms mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] AE, Dentists mapped (lower bound, volunteer-mapped): 148 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] AE, Kindergartens mapped (lower bound, volunteer-mapped): 120 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] AE, Pet shops mapped (lower bound, volunteer-mapped): 83 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] AE, Event venues and conference centres mapped (lower bound, volunteer-mapped): 71 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] AE, Veterinary clinics mapped (lower bound, volunteer-mapped): 54 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] AE, Photographers mapped (lower bound, volunteer-mapped): 31 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] AE, Electronics repair workshops mapped (lower bound, volunteer-mapped): 20 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] AE, Language and prep schools mapped (lower bound, volunteer-mapped): 8 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f67] AE, Coworking spaces mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "مساعدة تنظيمية لبدء المدرسة للأسر الوافدة",
+        "title_en": "School-start organization support for expat families",
+        "buyer_ar": "أسر وافدة وصلت حديثًا إلى الإمارات وتحتاج إلى تنظيم شؤون المدرسة لأطفالها.",
+        "buyer_en": "Recently arrived expat families in the UAE that need help organizing their children’s school-related tasks.",
+        "problem_ar": "قد تجد الأسرة الوافدة صعوبة في تتبع الخطوات والمواعيد والمراسلات المتعلقة ببدء الدراسة في بيئة جديدة.",
+        "problem_en": "An expat family may find it difficult to keep track of steps, appointments, and school communications when starting in a new environment.",
+        "fit_ar": "يمكن اختبارها كخدمة يدوية منخفضة التكلفة تستفيد من مهاراتك في اللغات والتعليم وخدمة العملاء، وتناسب العمل الجزئي بواقع 20 ساعة أسبوعيًا. تحقّق من أي متطلبات محلية قبل تقديم خدمات تعليمية أو ترجمة.",
+        "fit_en": "This can be tested as a low-cost, hands-on service using your language, education, and customer-service skills, and fits part-time work of 20 hours per week. Check local requirements before offering educational or translation services.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل تواجه الأسر هذه المشكلة بما يكفي لطلب المساعدة؟",
+          "هل ستدفع الأسر مقابل الخدمة، وما السعر المقبول لديها؟",
+          "ما قنوات الوصول المناسبة إلى الأسر، وما المتطلبات المحلية التي تنطبق على الخدمة؟"
+        ],
+        "unknowns_en": [
+          "Do families experience this problem often enough to seek help?",
+          "Will families pay for the service, and what price would they accept?",
+          "What are suitable ways to reach families, and what local requirements apply to the service?"
+        ],
+        "riskiest_assumption_ar": "أن أسرًا وافدة ستدفع مقابل مساعدة تنظيمية غير رسمية بدلًا من تدبير هذه المهام بنفسها.",
+        "riskiest_assumption_en": "That expat families will pay for informal organizational support instead of handling these tasks themselves.",
+        "first_test_ar": "خلال أسبوعين، أجرِ مقابلات مع أسر وافدة واعرض باقة تجريبية تشمل قائمة مهام للبدء المدرسي، وتنظيم المواعيد، وإعداد أسئلة لاجتماعات المدرسة. لا تقدم ترجمة معتمدة أو نصائح بشأن اختيار المدرسة.",
+        "first_test_en": "Within two weeks, interview expat families and offer a pilot package with a school-start checklist, appointment organization, and preparation of questions for school meetings. Do not provide certified translation or school-selection advice.",
+        "success_threshold_ar": "يتحقق النجاح إذا دفعت أسرة مقابل الباقة التجريبية قبل انتهاء الاختبار.",
+        "success_threshold_en": "Success means a family pays for the pilot package before the test ends."
+      },
+      {
+        "title_ar": "حزمة ردود متعددة اللغات لمزودي التعليم",
+        "title_en": "Multilingual reply packs for education providers",
+        "buyer_ar": "مراكز تعليم اللغات أو التحضير للاختبارات الصغيرة والمدرسون المستقلون في الإمارات.",
+        "buyer_en": "Small language or test-preparation providers and independent tutors in the UAE.",
+        "problem_ar": "قد تستغرق الإجابة عن الاستفسارات المتكررة بلغات متعددة وقتًا من مزودي الخدمات التعليمية وتؤدي إلى تفاوت الردود.",
+        "problem_en": "Answering recurring inquiries in multiple languages may take education providers’ time and lead to inconsistent replies.",
+        "fit_ar": "هذه خدمة صغيرة يمكن تنفيذها يدويًا دون بناء برنامج، وتستفيد من مهاراتك في اللغات وخدمة العملاء. يمكن اختبارها بميزانية منخفضة وتنظيمها حول ساعات العمل الجزئي.",
+        "fit_en": "This is a small service that can be delivered manually without building software, using your language and customer-service skills. It can be tested on a low budget and scheduled around part-time hours.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل تتكرر الاستفسارات متعددة اللغات لدى المزودين بما يكفي لتبرير الخدمة؟",
+          "هل سيدفع المزودون مقابل الإعداد، أم يفضلون إعداد الردود داخليًا؟",
+          "ما اللغات وأنواع الاستفسارات التي يحتاج إليها العملاء المحتملون؟"
+        ],
+        "unknowns_en": [
+          "Do providers receive enough recurring multilingual inquiries to justify the service?",
+          "Will providers pay for setup, or prefer to prepare replies internally?",
+          "Which languages and inquiry types do prospective customers need?"
+        ],
+        "riskiest_assumption_ar": "أن مزودي الخدمات التعليمية يرون أن إعداد ردود متعددة اللغات يوفر لهم قيمة تستحق الدفع.",
+        "riskiest_assumption_en": "That education providers see enough value in prepared multilingual replies to pay for them.",
+        "first_test_ar": "خلال أسبوعين، تحدّث مع مزودي خدمات تعليمية واعرض إعداد حزمة أولية من الأسئلة الشائعة والردود الجاهزة باللغات التي تتقنها، مع تنظيم خطوات متابعة الاستفسارات. استخدم معلومات عامة فقط، ولا تتعامل مع سجلات الطلاب.",
+        "first_test_en": "Within two weeks, speak with education providers and offer to create an initial pack of FAQs and ready-to-use replies in the languages you know, along with an inquiry follow-up process. Use general information only and do not handle student records.",
+        "success_threshold_ar": "يتحقق النجاح إذا وافق مزود تعليمي على دفع مقابل إعداد الحزمة التجريبية.",
+        "success_threshold_en": "Success means an education provider agrees to pay for the pilot pack."
+      },
+      {
+        "title_ar": "أدلة الاستعداد المدرسي لفرق الانتقال",
+        "title_en": "School-preparation guides for relocation teams",
+        "buyer_ar": "شركات نقل الموظفين والاستقرار أو فرق الموارد البشرية التي تساعد موظفين وافدين وأسرهم على الانتقال إلى الإمارات.",
+        "buyer_en": "Employee relocation and settling-in firms, or HR teams that help expat employees and their families move to the UAE.",
+        "problem_ar": "قد تحتاج الجهات التي تساعد الموظفين الوافدين إلى مادة واضحة ومتعددة اللغات عن الاستعداد المدرسي، دون إعدادها من الصفر لكل أسرة.",
+        "problem_en": "Organizations assisting expat employees may need clear, multilingual material on school preparation without creating it from scratch for each family.",
+        "fit_ar": "يمكن إعداد الدليل يدويًا بتكلفة منخفضة والاستفادة من مهاراتك اللغوية والتعليمية وخدمة العملاء. يختلف هذا عن مساعدة الأسر مباشرة، ويمكن تنفيذ المشروع على نطاق محدود بما يلائم العمل الجزئي.",
+        "fit_en": "The guide can be prepared manually at low cost using your language, education, and customer-service skills. Unlike direct family support, this is a project for an organization and can be kept small enough for part-time work.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "هل تحتاج الجهات المستهدفة إلى هذه المادة، أم لديها أدلة جاهزة؟",
+          "هل تدفع مقابل إعداد دليل مخصص، وما متطلبات المراجعة والتحديث؟",
+          "ما اللغات والمعلومات التي تهم العملاء، وكيف يمكن الوصول إلى أصحاب قرار الشراء؟"
+        ],
+        "unknowns_en": [
+          "Do target organizations need this material, or do they already have guides?",
+          "Will they pay for a tailored guide, and what review and update requirements would they have?",
+          "Which languages and information matter to customers, and how can purchasing decision-makers be reached?"
+        ],
+        "riskiest_assumption_ar": "أن جهة نقل أو فريق موارد بشرية سيشتري دليلًا مخصصًا بدلًا من إعداد المعلومات داخليًا أو الاكتفاء بموادها الحالية.",
+        "riskiest_assumption_en": "That a relocation firm or HR team will buy a tailored guide rather than prepare the information internally or rely on its existing materials.",
+        "first_test_ar": "خلال أسبوعين، اعرض على فرق الموارد البشرية أو شركات الانتقال إعداد دليل تجريبي مبسط يشرح خطوات الاستعداد للمدرسة والأسئلة التي يمكن للأسرة طرحها، بصياغة واضحة وباللغات المطلوبة. اجعل الدليل معلوماتيًا عامًا، واطلب من العميل مراجعة المعلومات قبل توزيعها.",
+        "first_test_en": "Within two weeks, offer HR teams or relocation firms a pilot guide explaining school-preparation steps and questions a family can ask, written clearly in the requested languages. Keep it general and informational, and ask the client to review it before distribution.",
+        "success_threshold_ar": "يتحقق النجاح إذا وافقت جهة واحدة على شراء دليل تجريبي أو دفعت عربونًا لإعداده.",
+        "success_threshold_en": "Success means an organization agrees to buy a pilot guide or pays a deposit for its preparation."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.0120097,
+    "duration_ms": 44712,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6-luna",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2902,
+          "CachedTokens": 0,
+          "OutputTokens": 3015,
+          "ReasoningTokens": 1290
+        },
+        "cost_usd": 0.0017977,
+        "latency_ms": 39810,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4326,
+          "CachedTokens": 0,
+          "OutputTokens": 156,
+          "ReasoningTokens": 46
+        },
+        "cost_usd": 0.010212,
+        "latency_ms": 4901,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  },
+  {
+    "profile": "DEMO-5 UAE teacher",
+    "drafter": "gpt-6.1-sol",
+    "input": "\u003cfounder_profile\u003e\n{\n  \"country_code\": \"AE\",\n  \"budget_band\": \"1k_5k\",\n  \"skills\": [\n    \"languages\",\n    \"education\",\n    \"customer_service\"\n  ],\n  \"weekly_hours\": 20,\n  \"goal\": \"side_income\",\n  \"interests\": \"tutoring, expat families\"\n}\n\u003c/founder_profile\u003e\n\u003cfacts\u003e\n[f1] AE, Employment-to-population ratio, age 15+ (%): 80.7 percent (2025). Source: ILOSTAT\n[f2] AE, Informal employment rate (% of total employment): 3.9 percent (2025). Source: ILOSTAT\n[f3] AE, Youth not in employment, education or training (% of ages 15-24): 7.4 percent (2025). Source: ILOSTAT\n[f4] AE, Youth unemployment rate, age 15-24 (%): 4.9 percent (2025). Source: ILOSTAT\n[f5] AE, Unemployment rate, age 15+ (%): 1.7 percent (2025). Source: ILOSTAT\n[f6] AE, Gross enrolment ratio, secondary education (%): 102.1 percent (2024). Source: UNESCO UIS education data\n[f7] AE, Adult literacy rate, age 15+ (%): 98.8 percent (2024). Source: UNESCO UIS education data\n[f8] AE, Government expenditure on education (% of GDP): 3.8 percent (2021). Source: UNESCO UIS education data\n[f9] AE, Foreign direct investment, net inflows (% of GDP): 8.2 percent (2024). Source: World Development Indicators\n[f10] AE, Inflation, consumer prices (annual %): 1.2 percent (2025). Source: World Development Indicators\n[f11] AE, Domestic credit to private sector by banks (% of GDP): 65.4 percent (2022). Source: World Development Indicators\n[f12] AE, Account ownership at a financial institution or mobile-money service (% of ages 15+): 85.7 percent (2021). Source: World Development Indicators\n[f13] AE, Research and development expenditure (% of GDP): 1.4 percent (2021). Source: World Development Indicators\n[f14] AE, New business density (new registrations per 1,000 people ages 15-64): 2.4 count (2020). Source: World Development Indicators\n[f15] AE, Mobile cellular subscriptions (per 100 people): 203.2 per_100_people (2024). Source: World Development Indicators\n[f16] AE, Fixed broadband subscriptions (per 100 people): 40.8 per_100_people (2024). Source: World Development Indicators\n[f17] AE, Secure internet servers (per 1 million people): 4192.2 count (2024). Source: World Development Indicators\n[f18] AE, Individuals using the internet (% of population): 100 percent (2024). Source: World Development Indicators\n[f19] AE, Household consumption per capita (constant 2015 US$): 22906.4 usd (2023). Source: World Development Indicators\n[f20] AE, Exports of goods and services (% of GDP): 106.8 percent (2023). Source: World Development Indicators\n[f21] AE, Services, value added (% of GDP): 54.9 percent (2024). Source: World Development Indicators\n[f22] AE, GDP (current US$): 552324919095.8 usd (2024). Source: World Development Indicators\n[f23] AE, GDP per capita (current US$): 50273.5 usd (2024). Source: World Development Indicators\n[f24] AE, School enrolment, tertiary (% gross): 63.7 percent (2024). Source: World Development Indicators\n[f25] AE, Self-employed (% of total employment, modelled ILO estimate): 5 percent (2025). Source: World Development Indicators\n[f26] AE, Vulnerable employment (% of total employment, modelled ILO estimate): 1.5 percent (2025). Source: World Development Indicators\n[f27] AE, Labour force participation rate (% of population 15+, modelled ILO estimate): 78.5 percent (2025). Source: World Development Indicators\n[f28] AE, Labour force, total: 7602907 people (2025). Source: World Development Indicators\n[f29] AE, Unemployment, total (% of labour force, modelled ILO estimate): 2.1 percent (2025). Source: World Development Indicators\n[f30] AE, Population ages 15-64 (% of total population): 82.2 percent (2025). Source: World Development Indicators\n[f31] AE, Population growth (annual %): 4.6 percent (2025). Source: World Development Indicators\n[f32] AE, Population: 11513149 people (2025). Source: World Development Indicators\n[f33] AE, Urban population (% of total population): 85.9 percent (2025). Source: World Development Indicators\n[f34] AE, International tourism, number of arrivals: 8084000 people (2020). Source: World Development Indicators\n[f35] AE, Restaurants mapped (lower bound, volunteer-mapped): 5628 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f36] AE, Supermarkets and convenience stores mapped (lower bound, volunteer-mapped): 4166 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f37] AE, Beauty and hair salons mapped (lower bound, volunteer-mapped): 2361 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f38] AE, Cafés mapped (lower bound, volunteer-mapped): 2073 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f39] AE, Hotels and guest houses mapped (lower bound, volunteer-mapped): 1575 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f40] AE, Clothing shops mapped (lower bound, volunteer-mapped): 1434 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f41] AE, Pharmacies mapped (lower bound, volunteer-mapped): 1216 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f42] AE, Laundry and dry cleaning shops mapped (lower bound, volunteer-mapped): 916 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f43] AE, Electronics and computer shops mapped (lower bound, volunteer-mapped): 854 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f44] AE, Shops that list a website, mapped (lower bound, volunteer-mapped): 784 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f45] AE, Mobile phone shops mapped (lower bound, volunteer-mapped): 779 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f46] AE, Tailors mapped (lower bound, volunteer-mapped): 693 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f47] AE, Banks mapped (lower bound, volunteer-mapped): 675 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f48] AE, Car repair shops mapped (lower bound, volunteer-mapped): 672 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f49] AE, Furniture and decor shops mapped (lower bound, volunteer-mapped): 660 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f50] AE, Clinics mapped (lower bound, volunteer-mapped): 577 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f51] AE, Printing and stationery shops mapped (lower bound, volunteer-mapped): 577 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f52] AE, Travel agencies mapped (lower bound, volunteer-mapped): 556 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f53] AE, Bakeries mapped (lower bound, volunteer-mapped): 489 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f54] AE, Florists and gift shops mapped (lower bound, volunteer-mapped): 389 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f55] AE, Opticians mapped (lower bound, volunteer-mapped): 364 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f56] AE, Estate agents mapped (lower bound, volunteer-mapped): 320 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f57] AE, Car washes mapped (lower bound, volunteer-mapped): 264 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f58] AE, Gyms mapped (lower bound, volunteer-mapped): 254 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f59] AE, Dentists mapped (lower bound, volunteer-mapped): 148 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f60] AE, Kindergartens mapped (lower bound, volunteer-mapped): 120 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f61] AE, Pet shops mapped (lower bound, volunteer-mapped): 83 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f62] AE, Event venues and conference centres mapped (lower bound, volunteer-mapped): 71 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f63] AE, Veterinary clinics mapped (lower bound, volunteer-mapped): 54 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f64] AE, Photographers mapped (lower bound, volunteer-mapped): 31 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f65] AE, Electronics repair workshops mapped (lower bound, volunteer-mapped): 20 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f66] AE, Language and prep schools mapped (lower bound, volunteer-mapped): 8 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n[f67] AE, Coworking spaces mapped (lower bound, volunteer-mapped): 2 count (2026-10-26). Source: OpenStreetMap (Overpass API)\n\u003c/facts\u003e",
+    "status": "completed",
+    "repaired": false,
+    "kept": [
+      {
+        "title_ar": "فرضية: حزم إجابات متعددة اللغات لمراكز تعليم البالغين",
+        "title_en": "Hypothesis: Multilingual enquiry packs for adult-learning centres",
+        "buyer_ar": "مديرو مراكز اللغات في الإمارات التي تقدم برامج للبالغين.",
+        "buyer_en": "Managers of language centres in the UAE offering adult programmes.",
+        "problem_ar": "قد يكرر موظفو المراكز شرح مواعيد دورات البالغين ومستوياتها وشروط التسجيل بلغات مختلفة، مع غياب إجابات موحدة وسهلة التحديث.",
+        "problem_en": "Centre staff may repeatedly explain adult-course schedules, levels and enrolment terms in different languages without consistent, easily updated answers.",
+        "fit_ar": "فرضية تستثمر مهاراتك اللغوية والتعليمية وخدمة العملاء دون تقديم تدريس مباشر. يمكن اختبارها بأدوات مستندات بسيطة ضمن ميزانيتك ووقتك الأسبوعي المتاح، ثم تقديمها كمشروعات جانبية محددة النطاق. المراكز المرسومة في البيانات تصلح كبداية للبحث عن مشترين، لا كدليل على الطلب.",
+        "fit_en": "This hypothesis uses your language, education and customer-service skills without providing teaching directly. It can be tested with simple document tools within your budget and available weekly hours, then delivered as tightly scoped side projects. Mapped centres provide a starting point for prospecting, not evidence of demand.",
+        "context_fact_ids": [
+          "f66"
+        ],
+        "unknowns_ar": [
+          "الطلب الفعلي واستعداد المراكز للدفع.",
+          "حجم السوق القابل للوصول والربحية بعد احتساب وقت الإعداد والتعديلات.",
+          "اللغات المطلوبة ومدى قدرتك على تقديمها بجودة مناسبة.",
+          "متطلبات ممارسة نشاط إعداد المحتوى، وإمكانية الوصول إلى أصحاب القرار."
+        ],
+        "unknowns_en": [
+          "Actual demand and centres’ willingness to pay.",
+          "Reachable market size and profitability after preparation and revision time.",
+          "Required languages and your ability to deliver them at suitable quality.",
+          "Requirements for operating a content-preparation business and access to decision-makers."
+        ],
+        "riskiest_assumption_ar": "يرى مدير المركز أن إعداد حزمة إجابات متعددة اللغات يستحق الدفع لمزود خارجي بدلاً من إنجازها داخلياً.",
+        "riskiest_assumption_en": "A centre manager considers a multilingual response pack worth paying an external provider for rather than producing it internally.",
+        "first_test_ar": "أعد نموذجاً للأسئلة الشائعة حول دورة للبالغين، باستخدام معلومات منشورة فقط. اعرضه على مديري مراكز، واسألهم عن الاستفسارات المتكررة، ثم قدم عرضاً محدود النطاق بسعر واضح. اطلب قبولاً كتابياً مشروطاً باستكمال المتطلبات النظامية، دون تحصيل أموال أو جمع بيانات متعلمين.",
+        "first_test_en": "Create a sample adult-course FAQ using only public information. Show it to centre managers, ask about recurring enquiries, and present a tightly scoped offer at a stated price. Seek written acceptance conditional on completing applicable business requirements, without collecting money or learner data.",
+        "success_threshold_ar": "قبول كتابي من مدير مخول لعرض تجريبي مدفوع، يتضمن السعر والنطاق وموعد التسليم، ومشروط باستكمال المتطلبات النظامية؛ لا يكفي الإعجاب بالنموذج.",
+        "success_threshold_en": "Written acceptance from an authorised manager of a paid pilot, specifying price, scope and delivery date, conditional on completing applicable business requirements; liking the sample is not sufficient."
+      },
+      {
+        "title_ar": "فرضية: أدلة استقرار بعلامة شركات الانتقال",
+        "title_en": "Hypothesis: Branded settling-in guides for relocation companies",
+        "buyer_ar": "شركات الانتقال والاستقرار الصغيرة في الإمارات التي تخدم الأسر الوافدة.",
+        "buyer_en": "Small relocation and settling-in companies in the UAE serving expatriate families.",
+        "problem_ar": "قد تعيد شركات الانتقال جمع المعلومات اليومية نفسها للبالغين القادمين حديثاً، بينما يصعب عليها إبقاء الأدلة واضحة ومحدثة ومتسقة مع علامتها.",
+        "problem_en": "Relocation companies may repeatedly assemble the same everyday information for newly arrived adults while struggling to keep guides clear, current and consistent with their brand.",
+        "fit_ar": "فرضية قريبة من اهتمامك بالأسر الوافدة، وتستخدم مهارات الشرح واللغات وخدمة العملاء. يمكن إعداد النموذج بتكلفة محدودة والعمل على الطلب ضمن وقتك المتاح، دون بناء منصة أو تقديم خدمات هجرة أو وساطة.",
+        "fit_en": "This hypothesis aligns with your interest in expatriate families and uses your explanation, language and customer-service skills. A sample is inexpensive to produce, and work can be delivered on demand within your available time, without building a platform or providing immigration or brokerage services.",
+        "context_fact_ids": [],
+        "unknowns_ar": [
+          "تكرار الحاجة الفعلية واستعداد الشركات للدفع.",
+          "حجم السوق القابل للوصول والربحية بعد البحث والتحديث.",
+          "من يتحمل مراجعة المعلومات ووتيرة تغيرها.",
+          "متطلبات نشاط إعداد المحتوى وحقوق استخدام المصادر والصور."
+        ],
+        "unknowns_en": [
+          "Actual frequency of need and companies’ willingness to pay.",
+          "Reachable market size and profitability after research and updates.",
+          "Who takes responsibility for checking information and how often it changes.",
+          "Content-business requirements and rights to use sources and images."
+        ],
+        "riskiest_assumption_ar": "تفضل شركة الانتقال شراء دليل مخصص ومراجع بدلاً من الاكتفاء بروابط مجانية أو مواد تعدها داخلياً.",
+        "riskiest_assumption_en": "A relocation company prefers to purchase a customised, checked guide rather than rely on free links or internally prepared materials.",
+        "first_test_ar": "أنشئ نموذج دليل مختصر لمنطقة تعرفها، يتناول خدمات يومية عامة للبالغين مع روابط المصادر وتاريخ المراجعة، دون نصائح قانونية أو معلومات عن الأطفال. اعرضه على مسؤولي شركات الانتقال، وناقش آخر دليل أعدوه، ثم قدم عرضاً بسعر ثابت لإعداد نسخة تحمل علامتهم.",
+        "first_test_en": "Create a short sample guide for an area you know, covering general everyday services for adults with source links and a review date, without legal advice or information about children. Show it to relocation-company managers, discuss the last guide they produced, and offer a fixed-price version under their brand.",
+        "success_threshold_ar": "طلب كتابي لدليل مخصص بالسعر المعروض، مع تحديد المحتوى ومسؤول اعتماد المعلومات وموعد التسليم، على أن يبدأ العمل المدفوع بعد استكمال المتطلبات النظامية.",
+        "success_threshold_en": "A written request for a customised guide at the offered price, specifying content, the person responsible for approving information and a delivery date, with paid work starting after applicable business requirements are completed."
+      },
+      {
+        "title_ar": "فرضية: تنظيم رسائل طلبات المغاسل متعددة اللغات",
+        "title_en": "Hypothesis: Multilingual laundry-order communication workflows",
+        "buyer_ar": "أصحاب المغاسل ومحال التنظيف الجاف المستقلة في الإمارات التي تخدم عملاء بلغات مختلفة.",
+        "buyer_en": "Owners of independent laundries and dry cleaners in the UAE serving customers in different languages.",
+        "problem_ar": "قد يؤدي غياب خطوات موحدة لتأكيد تفاصيل الطلب والسعر وموعد الجاهزية إلى رسائل متابعة متكررة وسوء فهم بين الموظف والعميل.",
+        "problem_en": "A lack of consistent steps for confirming order details, price and readiness may cause repeated follow-up messages and misunderstandings between staff and customers.",
+        "fit_ar": "فرضية تستخدم خبرتك في خدمة العملاء واللغات لتبسيط سير العمل، لا لبناء برنامج. يمكن تنفيذها بقوالب جاهزة على أدوات المحل الحالية ضمن الميزانية والوقت المتاحين. وجود مغاسل مرسومة في البيانات يساعد في البحث عن مشترين محتملين فقط، ولا يثبت الطلب.",
+        "fit_en": "This hypothesis uses your customer-service and language skills to simplify a workflow rather than build software. It can be delivered through templates on the shop’s existing tools within your available budget and time. Mapped laundries help identify potential prospects only; they do not establish demand.",
+        "context_fact_ids": [
+          "f42"
+        ],
+        "unknowns_ar": [
+          "مدى شيوع المشكلة والطلب الفعلي والاستعداد للدفع.",
+          "حجم السوق القابل للوصول والربحية بعد التخصيص والدعم.",
+          "قدرة الموظفين على الالتزام بالخطوات ومدى ملاءمتها للأدوات الحالية.",
+          "اللغات المطلوبة ومتطلبات ممارسة نشاط دعم العمليات."
+        ],
+        "unknowns_en": [
+          "How common the problem is, actual demand and willingness to pay.",
+          "Reachable market size and profitability after customisation and support.",
+          "Staff ability to follow the steps and compatibility with existing tools.",
+          "Required languages and requirements for operating an operations-support business."
+        ],
+        "riskiest_assumption_ar": "يرى صاحب المغسلة أن مشكلات التواصل مؤثرة بما يكفي لشراء إعداد مسار عمل وقوالب جاهزة.",
+        "riskiest_assumption_en": "The laundry owner considers communication problems significant enough to purchase a workflow setup and ready-made templates.",
+        "first_test_ar": "اعرض على أصحاب مغاسل نموذج مسار مبسط لاستلام الطلب وتأكيد السعر وإبلاغ العميل بجاهزيته، باستخدام طلبات وهمية. اطلب منهم تجربة النموذج بأنفسهم ومقارنته بطريقتهم الحالية، ثم قدم عرضاً محدد السعر لتكييفه مع سياسات المحل، دون الاطلاع على بيانات العملاء.",
+        "first_test_en": "Show laundry owners a simple sample workflow for accepting an order, confirming its price and notifying the customer when it is ready, using fictional orders. Ask them to try it themselves and compare it with their current process, then offer a stated-price adaptation to their shop’s policies without accessing customer data.",
+        "success_threshold_ar": "موافقة كتابية من صاحب محل على تجربة مدفوعة بالسعر المعروض، مع تسمية الموظف الذي سيستخدم القوالب وتحديد موعد البدء، بعد استكمال المتطلبات النظامية.",
+        "success_threshold_en": "Written agreement from a shop owner to a paid pilot at the offered price, naming the employee who will use the templates and setting a start date, after applicable business requirements are completed."
+      }
+    ],
+    "removed": null,
+    "cost_usd": 0.04463,
+    "duration_ms": 78927,
+    "ledger": [
+      {
+        "stage": "ideas",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 2902,
+          "CachedTokens": 0,
+          "OutputTokens": 2805,
+          "ReasoningTokens": 516
+        },
+        "cost_usd": 0.033854,
+        "latency_ms": 74196,
+        "rate_card": "openai-2026-10-25"
+      },
+      {
+        "stage": "check",
+        "model": "gpt-6.1-sol",
+        "outcome": "ok",
+        "usage": {
+          "InputTokens": 4673,
+          "CachedTokens": 0,
+          "OutputTokens": 143,
+          "ReasoningTokens": 33
+        },
+        "cost_usd": 0.010776,
+        "latency_ms": 4730,
+        "rate_card": "openai-2026-10-25"
+      }
+    ]
+  }
+]

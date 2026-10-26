@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero sample 8 — Ridgelines</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>
+  .bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 46% 40% at 50% 48%, var(--canvas) 0%, transparent 100%); opacity: .35; }
+</style>
+</head>
+<body>
+<nav class="demo-bar">
+  <div class="demo-nav"></div>
+  <div class="demo-tools"><button data-lang="en">EN</button><button data-lang="ar">AR</button><button data-theme-set="dark">Dark</button><button data-theme-set="light">Light</button></div>
+</nav>
+<section class="hero">
+  <div class="bg" aria-hidden="true"><canvas id="c"></canvas></div>
+  <div class="content"></div>
+  <p class="caption"><b>Ridgelines.</b> Stacked data lines that swell at the edges and settle into a calm valley behind the headline; each line hides the one behind it. The pointer lifts the ridge near it.</p>
+</section>
+<script src="base.js"></script>
+<script>
+const LINES = 34;
+heroCanvas(document.getElementById("c"), (ctx, s) => {
+  ctx.clearRect(0, 0, s.w, s.h);
+  const top = s.h * 0.2, bot = s.h * 0.96, step = 6, bgc = s.dark ? "#000" : "#f5f7f9", t = s.t;
+  ctx.lineJoin = "round"; ctx.lineWidth = 1.1;
+  for (let l = 0; l < LINES; l++) {
+    const f = l / (LINES - 1), base = top + (bot - top) * f, amp = 20 + f * 56;
+    ctx.beginPath();
+    for (let x = 0; x <= s.w + step; x += step) {
+      const u = x / s.w, edge = Math.pow(Math.abs(u - 0.5) * 2, 1.5);
+      const n = Math.sin(u * 9 + l * 0.35 + t * 0.5) * 0.5 + Math.sin(u * 17 - l * 0.6 - t * 0.8) * 0.3 + Math.sin(u * 4 + l * 0.2 + t * 0.25) * 0.4;
+      let y = base - (0.12 + edge * 0.88) * amp * (0.5 + n * 0.5) * 1.5;
+      if (s.pointerIn) { const dx = (x - s.mx * s.w) / 140, dy = (base - s.my * s.h) / 110; y -= 34 * Math.exp(-(dx * dx + dy * dy)); }
+      x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+    }
+    ctx.strokeStyle = `rgba(${s.rgb},${0.18 + f * 0.5})`; ctx.stroke();
+    ctx.lineTo(s.w + step, s.h + 4); ctx.lineTo(0, s.h + 4); ctx.closePath(); ctx.fillStyle = bgc; ctx.fill();
+  }
+}, { maxDpr: 1.5 });
+</script>
+</body>
+</html>

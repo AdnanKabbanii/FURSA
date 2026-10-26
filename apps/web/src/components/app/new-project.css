@@ -1,0 +1,85 @@
+/* New project: centred header over a single card of three numbered fields. */
+
+.np { width: 100%; max-width: 680px; margin: 0 auto; padding-block: 8px 24px; animation: np-in .5s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes np-in { from { opacity: 0; translate: 0 10px; } }
+
+.np-back { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; color: var(--muted); font-size: 14px; transition: color .2s ease; }
+.np-back .icon { width: 16px; height: 16px; }
+.np-back:hover { color: var(--ink); }
+
+.np-head { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 12px 0 28px; text-align: center; }
+.np-mark {
+  display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 6px; border-radius: 16px; color: var(--brand);
+  border: 1px solid color-mix(in srgb, var(--brand) 35%, var(--line));
+  background: radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--brand) 24%, transparent), transparent 75%), var(--surface);
+  box-shadow: 0 16px 40px -22px color-mix(in srgb, var(--brand) 70%, transparent);
+}
+.np-mark .icon { width: 26px; height: 26px; }
+.np-title { font-size: clamp(28px, 3.4vw, 38px); font-weight: 600; line-height: 1.15; letter-spacing: -.03em; }
+:lang(ar) .np-title { letter-spacing: 0; font-weight: 700; }
+.np-lead { max-width: 48ch; color: var(--muted); font-size: 16px; line-height: 1.6; }
+
+.np-card {
+  display: flex; flex-direction: column; gap: 28px; padding: clamp(20px, 3.6vw, 36px);
+  border: 1px solid var(--line); border-radius: 20px; background: var(--surface);
+  box-shadow: 0 1px 2px var(--shadow-soft), 0 24px 60px -40px var(--shadow);
+}
+
+.np-field { display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.np-field label:not(.np-country), .np-field legend { display: inline-flex; align-items: center; gap: 10px; padding: 0; font-size: 15px; font-weight: 600; }
+.np-field legend { margin-bottom: 10px; }
+.np-step {
+  display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
+  font-size: 12px; font-weight: 700; color: var(--brand); background: color-mix(in srgb, var(--brand) 14%, transparent);
+}
+.np-label-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.np-label-tools { display: inline-flex; align-items: center; gap: 10px; }
+.np-count { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; transition: color .2s ease; }
+.np-count[data-state="short"] { color: var(--caution); }
+.np-count[data-state="ok"] { color: var(--brand); }
+.np-hint { font-size: 13px; line-height: 1.5; color: var(--muted); }
+
+.np-input {
+  width: 100%; min-height: 50px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px;
+  background: color-mix(in srgb, var(--chip) 55%, var(--surface)); color: var(--ink); font: inherit; font-size: 15px;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+.np-input::placeholder { color: color-mix(in srgb, var(--muted) 65%, transparent); }
+.np-input:hover { border-color: var(--line-hover); }
+.np-input:focus { outline: none; border-color: var(--brand); background: var(--surface); box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand) 22%, transparent); }
+.np-textarea { min-height: 156px; resize: vertical; line-height: 1.65; }
+.field-error .np-input { border-color: var(--caution); }
+.field-error label, .field-error legend { color: var(--caution); }
+
+.np-input-icon { position: relative; }
+.np-input-icon > .icon { position: absolute; inset-inline-start: 14px; top: 50%; translate: 0 -50%; width: 18px; height: 18px; color: var(--muted); pointer-events: none; }
+.np-input-icon .np-input { padding-inline-start: 42px; }
+.np-input-icon:focus-within > .icon { color: var(--brand); }
+
+.np-countries { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.np-country {
+  position: relative; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--chip) 55%, var(--surface));
+  font-size: 14px; font-weight: 500; cursor: pointer;
+  transition: border-color .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+.np-country input { position: absolute; opacity: 0; pointer-events: none; }
+.np-country:hover { border-color: var(--line-hover); }
+.np-country:has(input:checked) { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 10%, var(--surface)); box-shadow: 0 0 0 1px var(--brand); }
+.np-country:has(input:focus-visible) { outline: 3px solid var(--brand); outline-offset: 2px; }
+.np-country span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.np-flag { width: 27px; height: 18px; border-radius: 3px; flex-shrink: 0; box-shadow: 0 0 0 1px var(--line); }
+.np-tick { width: 18px; height: 18px; flex-shrink: 0; color: var(--brand); opacity: 0; scale: .6; transition: opacity .2s ease, scale .2s ease; }
+.np-country:has(input:checked) .np-tick { opacity: 1; scale: 1; }
+
+.np-actions { display: flex; justify-content: flex-end; gap: 10px; padding-top: 20px; margin-top: -4px; border-top: 1px solid var(--line); }
+.np-actions .button { min-height: 46px; border-radius: 999px; padding-inline: 20px; }
+.np-submit { gap: 8px; padding-inline: 22px 18px; box-shadow: 0 12px 30px -16px color-mix(in srgb, var(--brand) 80%, transparent); }
+.np-submit .icon { width: 16px; height: 16px; }
+
+@media (prefers-reduced-motion: reduce) { .np { animation: none; } }
+@media (max-width: 560px) {
+  .np-countries { grid-template-columns: 1fr; }
+  .np-actions { flex-direction: column-reverse; }
+  .np-actions .button { width: 100%; }
+}
