@@ -85,7 +85,7 @@ type Connector interface {
 // All returns every implemented connector. Implemented is not the same as
 // enabled: see source_permissions.status.
 func All() []Connector {
-	return []Connector{WorldBank{}, IMFWEO{}, ILOSTAT{}, OSMOverpass{}, UNESCOUIS{}, GDELT{}, WikimediaPageviews{}}
+	return []Connector{WorldBank{}, IMFWEO{}, ILOSTAT{}, OSMOverpass{}, UNESCOUIS{}, WikimediaPageviews{}}
 }
 
 // Client is a small HTTP client with a fixed user agent, bounded retries and a

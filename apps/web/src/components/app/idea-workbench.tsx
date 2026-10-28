@@ -77,11 +77,12 @@ export function IdeaWorkbench() {
   async function adopt() {
     setBusy(true);
     setError(null);
-    const res = await api<Project>(`/idea-starters/${batchId}/adopt`, { method: "POST", body: { index, locale } });
+    const res = await api<Project & { experiment_id: string | null }>(`/idea-starters/${batchId}/adopt`, { method: "POST", body: { index, locale } });
     setBusy(false);
     if (!res.ok) return setError(res.error);
     await reload();
-    router.push(`/${locale}/app/project?id=${res.data.id}`);
+    // Adopting starts the two-week test; open its tracker.
+    router.push(res.data.experiment_id ? `/${locale}/app/test?id=${res.data.experiment_id}` : `/${locale}/app/project?id=${res.data.id}`);
   }
 
   async function copy() {
@@ -120,7 +121,7 @@ export function IdeaWorkbench() {
         </dl>
         <div className="wb-actions">
           <button type="button" className="button button-primary" onClick={adopt} disabled={busy}>
-            {busy ? t.auth.working : <><Icon name="rocket" />{t.discover.adopt}</>}
+            {busy ? t.auth.working : <><Icon name="rocket" />{w.startTest}</>}
           </button>
         </div>
         <ErrorNote error={error} t={t} />

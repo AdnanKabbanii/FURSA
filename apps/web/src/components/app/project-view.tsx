@@ -423,6 +423,7 @@ function AssumptionsTab({ projectId, readOnly, nav, t }: { projectId: string; re
 }
 
 function ExperimentsTab({ projectId, readOnly, nav, t }: { projectId: string; readOnly: boolean; nav: StepNav; t: AppDictionary }) {
+  const { locale } = useMe();
   const { items, reload } = useList<Experiment>(`/projects/${projectId}/experiments`, "experiments");
   const { busy, setBusy, error, setError } = useForm();
   const [recording, setRecording] = useState<string | null>(null);
@@ -471,7 +472,8 @@ function ExperimentsTab({ projectId, readOnly, nav, t }: { projectId: string; re
             <ul className="item-list">
               {items.map((x) => (
                 <li key={x.id} className="item">
-                  <div className="item-top"><span className="badge">{t.experiments.statuses[x.status]}</span>{x.starts_on && <span className="item-meta"><bdi>{x.starts_on}{x.ends_on ? ` → ${x.ends_on}` : ""}</bdi></span>}</div>
+                  <div className="item-top"><span className="badge">{t.experiments.statuses[x.status]}</span>{x.starts_on && <span className="item-meta"><bdi>{x.starts_on}{x.ends_on ? ` → ${x.ends_on}` : ""}</bdi></span>}
+                    {(x.status === "running" || (x.steps && x.steps.length > 0)) && <Link className="text-link" href={`/${locale}/app/test?id=${x.id}`}>{t.today.open}</Link>}</div>
                   <dl className="ps-facts">
                     <div><dt>{t.experiments.hypothesis}</dt><dd dir="auto">{x.hypothesis}</dd></div>
                     <div><dt>{t.experiments.method}</dt><dd dir="auto">{x.method}</dd></div>

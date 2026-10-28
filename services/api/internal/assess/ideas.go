@@ -65,6 +65,9 @@ type IdeaInput struct {
 	// Previous holds English titles this workspace was already shown, so a
 	// new batch does not repeat them.
 	Previous []string `json:"previous,omitempty"`
+	// Lessons are what the founder learned from their own tests (decision and
+	// rationale), so new starters build on real evidence.
+	Lessons []string `json:"lessons,omitempty"`
 	// Today is the generation date shown to the model and the anchor for
 	// dropping stale figures; zero means now.
 	Today time.Time `json:"-"`
@@ -142,6 +145,7 @@ Start from the founder, then the market:
 - Make the three starters truly different: a different buyer and a different kind of business for each (for example one sold to people, one to businesses, one online).
 - Be specific and concrete: a buyer the founder could actually find, a real situation, a first offer they could make next week. Avoid generic ideas such as digital or QR menus, generic social media management or generic stock trackers, unless the profile clearly points there and you add a specific angle.
 - Never repeat or lightly reword an idea listed in previous_suggestions.
+- lessons_from_tests are what this founder learned from their own buyer tests. Build on them: keep what buyers responded to and avoid what they rejected. They are the founder's notes, not market facts, so never quote numbers from them.
 
 Using the market:
 - The facts block holds the only market figures you may quote. When a starter mentions a figure, cite its fact id in context_fact_ids. Never use a number that is not in the facts or the founder profile.
@@ -260,7 +264,14 @@ func ideasUser(in IdeaInput) string {
 	for _, t := range in.Previous {
 		b.WriteString("- " + t + "\n")
 	}
-	b.WriteString("</previous_suggestions>\n<facts>\n")
+	b.WriteString("</previous_suggestions>\n<lessons_from_tests>\n")
+	if len(in.Lessons) == 0 {
+		b.WriteString("none yet\n")
+	}
+	for _, l := range in.Lessons {
+		b.WriteString("- " + l + "\n")
+	}
+	b.WriteString("</lessons_from_tests>\n<facts>\n")
 	var economy, places []string
 	for _, f := range in.Facts {
 		line := f.text(p.CountryCode)

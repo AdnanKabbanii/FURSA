@@ -207,6 +207,17 @@ type Experiment struct {
 	Limitations      *string   `json:"limitations"`
 	CreatedAt        time.Time `json:"created_at"`
 	UpdatedAt        time.Time `json:"updated_at"`
+	// Test loop (0009): what it tests, the plan as a checklist and the target.
+	AssumptionID    *string    `json:"assumption_id"`
+	Steps           []TestStep `json:"steps"`
+	TargetSuccesses *int       `json:"target_successes"`
+	TargetContacts  *int       `json:"target_contacts"`
+	FirstMessage    *string    `json:"first_message"`
+}
+
+type TestStep struct {
+	Text string `json:"text"`
+	Done bool   `json:"done"`
 }
 
 type ExperimentInput struct {
@@ -222,7 +233,8 @@ type ExperimentInput struct {
 
 var experimentStatus = map[string]bool{"planned": true, "running": true, "completed": true, "cancelled": true}
 
-const experimentColumns = `id, hypothesis, method, success_threshold, starts_on::text, ends_on::text, status, result_summary, limitations, created_at, updated_at`
+const experimentColumns = `id, hypothesis, method, success_threshold, starts_on::text, ends_on::text, status, result_summary, limitations, created_at, updated_at,
+	assumption_id, steps, target_successes, target_contacts, first_message`
 
 func (in *ExperimentInput) validate() error {
 	if in.Status == "" {
@@ -256,7 +268,11 @@ func (in *ExperimentInput) validate() error {
 
 func scanExperiment(r pgx.Row) (Experiment, error) {
 	var x Experiment
-	err := r.Scan(&x.ID, &x.Hypothesis, &x.Method, &x.SuccessThreshold, &x.StartsOn, &x.EndsOn, &x.Status, &x.ResultSummary, &x.Limitations, &x.CreatedAt, &x.UpdatedAt)
+	err := r.Scan(&x.ID, &x.Hypothesis, &x.Method, &x.SuccessThreshold, &x.StartsOn, &x.EndsOn, &x.Status, &x.ResultSummary, &x.Limitations, &x.CreatedAt, &x.UpdatedAt,
+		&x.AssumptionID, &x.Steps, &x.TargetSuccesses, &x.TargetContacts, &x.FirstMessage)
+	if x.Steps == nil {
+		x.Steps = []TestStep{}
+	}
 	return x, err
 }
 

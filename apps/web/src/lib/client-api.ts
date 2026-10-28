@@ -78,8 +78,26 @@ export type Assumption = { id: string; statement: string; risk: string; status: 
 export type Experiment = {
   id: string; hypothesis: string; method: string; success_threshold: string; starts_on: string | null; ends_on: string | null;
   status: string; result_summary: string | null; limitations: string | null; created_at: string; updated_at: string;
+  assumption_id?: string | null; steps?: { text: string; done: boolean }[];
+  target_successes?: number | null; target_contacts?: number | null; first_message?: string | null;
 };
 export type Decision = { id: string; decision: string; rationale: string; next_review_on: string | null; decided_at: string };
+
+// Two-week test loop.
+export type ContactStage = "contacted" | "replied" | "interested" | "paid" | "declined";
+export type TestContact = { id: string; label: string; channel: string | null; stage: ContactStage; notes: number; updated_at: string };
+export type TestNote = { id: string; summary: string; contact_id: string | null; created_at: string };
+export type TestProject = { id: string; title: string; buyer_segment: string; country_code: string };
+export type TestView = {
+  experiment: Experiment; project: TestProject; assumption: string | null; contacts: TestContact[]; notes: TestNote[];
+  stages: Partial<Record<ContactStage, number>>; day: number; days: number; decision: Decision | null;
+};
+export type TestSummary = {
+  experiment_id: string; project: TestProject; day: number; days: number; ends_on: string | null; next_step: string | null;
+  steps_done: number; steps_total: number; stages: Partial<Record<ContactStage, number>>; contacts: number;
+  target_successes: number | null; target_contacts: number | null; success_threshold: string;
+};
+export type Today = { tests: TestSummary[]; week: { contacts_added: number; notes_logged: number; decisions: number } };
 export type Job = { id: string; project_id: string; state: "queued" | "running" | "completed" | "failed" | "cancelled"; created_at: string; finished_at: string | null; error: string | null; assessment_id: string | null };
 export type AssessmentSummary = { id: string; job_id: string; status: string; evidence_status: string | null; review_status: string; created_at: string };
 

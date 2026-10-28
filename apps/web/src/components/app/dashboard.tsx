@@ -7,6 +7,7 @@ import { getAppDictionary } from "@/i18n/app-dictionary";
 import { api, type ApiError, type Project } from "@/lib/client-api";
 import { formatDate, UsageCard, useMe } from "./app-shell";
 import { CommandCenter } from "./command-center";
+import { TodayPanel } from "./today-panel";
 import { IdeaSpark } from "./idea-spark";
 import { Icon } from "@/components/icon";
 import { ErrorNote, invalidField } from "./form";
@@ -16,6 +17,7 @@ export function Dashboard() {
   const { locale, me } = useMe();
   const t = getAppDictionary(locale);
   const [projects, setProjects] = useState<Project[] | null>(null);
+  const [hasTests, setHasTests] = useState(false);
 
   useEffect(() => {
     void api<{ projects: Project[] }>("/projects").then((r) => r.ok && setProjects(r.data.projects));
@@ -24,8 +26,9 @@ export function Dashboard() {
   const atCap = me.usage.active_projects >= me.usage.active_projects_limit;
   return (
     <>
-    {/* A new workspace starts with the guided idea flow, not an empty engine. */}
-    {projects?.length === 0 && <StartHere />}
+    {/* Running tests come first; a new workspace starts with the guided idea flow. */}
+    <TodayPanel onLoaded={setHasTests} />
+    {projects?.length === 0 && !hasTests && <StartHere />}
     <CommandCenter />
     <div className="app-grid">
       <section aria-labelledby="projects-title">

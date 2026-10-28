@@ -59,6 +59,7 @@ func (s *Server) Handler() http.Handler {
 		s.registerAuth(mux)
 		s.registerWorkspace(mux)
 		s.registerDictation(mux)
+		s.registerTests(mux)
 	}
 
 	// CSRF: reject cross-origin state-changing browser requests using

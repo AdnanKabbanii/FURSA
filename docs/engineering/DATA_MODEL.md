@@ -25,10 +25,11 @@ Catalog raw evidence and permission records are editorial/internal data. Public 
 | workspaces | owner_user_id, name, status, created_at; v1 personal workspace |
 | memberships | workspace_id, user_id, role, status; unique pair; single member enforced in launch entitlement |
 | projects | workspace_id, idea, buyer_segment, country_code, origin_report_version_id nullable, status, active flag, archived_at |
-| private_evidence | workspace_id, project_id, source type, permission/consent reference, observation date, summary, visibility, expiry, is_demo |
+| private_evidence | workspace_id, project_id, source type, permission/consent reference, observation date, summary, visibility, expiry, is_demo; optional experiment_id and contact_id for notes taken during a test |
 | assumptions | workspace_id, project_id, statement, risk, status, supporting/contradicting evidence IDs |
-| experiments | workspace_id, project_id, hypothesis, method, precommitted thresholds, start/end, status, results, limitations, is_demo |
-| decisions | workspace_id, project_id, proceed/revise/stop/investigate, rationale, evidence references, decided_at, next_review_at |
+| experiments | workspace_id, project_id, hypothesis, method, precommitted thresholds, start/end, status, results, limitations, is_demo; for two-week tests also assumption_id, steps (checklist), target_successes and target_contacts read from "K of N", first_message |
+| decisions | workspace_id, project_id, proceed/revise/stop/investigate, rationale, evidence references, decided_at, next_review_at, experiment_id (the test it closed) |
+| test_contacts | workspace_id, experiment_id, founder-chosen label (initials or nickname), channel, stage (contacted, replied, interested, paid, declined); no contact details |
 | assessments | workspace_id, project_id, job_id, input/source versions, model/prompt/schema versions, structured content, review_status, evidence_status, is_demo |
 | economics_scenarios | workspace_id, project_id, named scenario, versioned inputs/units/sources, calculated outputs, missing-cost flags |
 

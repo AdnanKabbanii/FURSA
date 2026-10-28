@@ -50,6 +50,23 @@ Each mutation checks parent/child ownership and returns only permitted data. A s
 
 Audio and transcripts never reach FURSA's servers. `GET /me` usage includes `dictation_seconds_limit` and `dictation_seconds_used`.
 
+## Two-week tests
+
+A test is an experiment in status `running`. Every route is workspace-scoped; another workspace's test is 404. Changes to a test that is no longer running return 409 `TEST_NOT_RUNNING`.
+
+| Route | Contract |
+| --- | --- |
+| POST /idea-starters/{id}/adopt | Also starts the starter's test: running, today to today + 13 days, steps, target, first message, linked to the riskiest assumption (marked `testing`). Response adds `experiment_id`. |
+| POST /projects/{id}/tests | Body `{hypothesis, method, success_threshold, steps[], first_message?, assumption_id?}`. Starts a running two-week test; `target_successes`/`target_contacts` are read from "K of N" in the threshold (English or Arabic). 201 experiment. |
+| GET /tests/{id} | `{experiment, project{id,title,buyer_segment,country_code}, assumption, contacts[], notes[], stages{}, day, days, decision}`. |
+| POST /tests/{id}/contacts | Body `{label, channel?, stage?}`; label 1 to 80 characters, chosen by the founder. Max 100 per test (`CONTACT_LIMIT`). |
+| PATCH /tests/{id}/contacts/{contact} | Body `{label?, channel?, stage?}`; stage is `contacted`, `replied`, `interested`, `paid` or `declined`. |
+| DELETE /tests/{id}/contacts/{contact} | 204. Notes about the contact stay, unlinked. |
+| PUT /tests/{id}/steps/{index} | Body `{done}`. |
+| POST /tests/{id}/notes | Body `{summary, contact_id?, rights_ack: true}`. Saved as private evidence (interview, today) on the project; counts toward the evidence limit. |
+| POST /tests/{id}/decide | Body `{decision, rationale, result_summary?, next_review_on?}`. One transaction: completes the test (result counted from the scoreboard when none is given), moves the tested assumption (proceed → supported, stop → contradicted, revise or investigate → unclear) and records the decision. 201 `{decision, next_assumption}`. |
+| GET /today | `{tests[], week{contacts_added, notes_logged, decisions}}`; up to 10 running tests on active projects with day, next step and stage counts. |
+
 ## Assessment job
 
 POST /projects/{id}/assessments requires an Idempotency-Key header and a project version. Country and buyer come from validated immutable job input. Body identifies the user's evidence entries and requested locale; reject foreign-workspace IDs. Return 202:

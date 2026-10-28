@@ -1,0 +1,28 @@
+/* Today: running tests first, each one a row with its day and next step. */
+.today { display: flex; flex-direction: column; gap: 14px; margin-bottom: 32px; }
+.today-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.today-head h1 { font-size: clamp(28px, 3vw, 40px); font-weight: 600; letter-spacing: -.02em; }
+:lang(ar) .today-head h1 { letter-spacing: 0; }
+.today-head p { color: var(--muted); font-size: 14.5px; margin-top: 4px; }
+.today-week { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--muted); }
+.today-tests { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.today-test { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 18px; align-items: start; padding: 20px 8px; border-bottom: 1px solid var(--line); color: var(--ink); transition: background-color .2s ease; }
+.today-test:hover { background: var(--surface); }
+.today-test:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 8px; }
+.today-day { display: flex; align-items: baseline; gap: 3px; font-variant-numeric: tabular-nums; }
+.today-day strong { font-size: 30px; font-weight: 700; line-height: 1; }
+.today-day small { font-size: 13px; color: var(--muted); }
+.today-day[data-over] strong { color: var(--caution); }
+.today-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.today-title { font-size: clamp(17px, 1.6vw, 20px); font-weight: 600; line-height: 1.35; }
+.today-next { font-size: 15px; line-height: 1.55; }
+.today-next em { font-style: normal; font-weight: 600; margin-inline-end: 8px; color: var(--muted); font-size: 13px; }
+.today-progress { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 13.5px; color: var(--muted); }
+.today-decide { color: var(--caution); font-weight: 600; }
+.today-open { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; white-space: nowrap; padding-top: 6px; }
+.today-open .icon { width: 16px; height: 16px; }
+.today-more { font-size: 14px; }
+@media (max-width: 640px) {
+  .today-test { grid-template-columns: 52px minmax(0, 1fr); }
+  .today-open { grid-column: 2; padding-top: 0; }
+}

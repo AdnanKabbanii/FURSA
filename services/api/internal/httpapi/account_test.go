@@ -646,13 +646,24 @@ func TestIdeaStartersQuotaIdempotencyAndAdopt(t *testing.T) {
 	if n := len(as["assumptions"].([]any)); n < 2 {
 		t.Fatalf("adopted project has %d assumptions", n)
 	}
+	// Nothing is validated: the riskiest assumption is under test and the rest
+	// wait untested.
+	testing, untested := 0, 0
 	for _, a := range as["assumptions"].([]any) {
-		if a.(map[string]any)["status"] != "untested" {
-			t.Fatal("adopted assumption not marked untested")
+		switch a.(map[string]any)["status"] {
+		case "testing":
+			testing++
+		case "untested":
+			untested++
+		default:
+			t.Fatalf("adopted assumption marked %v", a.(map[string]any)["status"])
 		}
 	}
-	if n := len(ex["experiments"].([]any)); n != 1 {
-		t.Fatalf("adopted project has %d experiments", n)
+	if testing != 1 || untested < 1 {
+		t.Fatalf("adopted assumptions: %d testing, %d untested", testing, untested)
+	}
+	if n := len(ex["experiments"].([]any)); n != 1 || ex["experiments"].([]any)[0].(map[string]any)["status"] != "running" {
+		t.Fatalf("adopted project experiments: %v", ex["experiments"])
 	}
 	if st := c.do("POST", "/api/v1/idea-starters/"+batchID+"/adopt", map[string]any{"index": 2, "locale": "ar"}, &res); st != 403 || errCode(res) != "ACTIVE_PROJECT_LIMIT" {
 		t.Fatalf("second adopt over Free cap: %d %v", st, res)

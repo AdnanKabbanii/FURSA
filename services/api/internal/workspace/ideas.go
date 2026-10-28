@@ -275,6 +275,10 @@ func (s *Service) GenerateIdeas(ctx context.Context, a *Access, ai assess.Comple
 	if err != nil {
 		return IdeaBatch{}, err
 	}
+	lessons, err := s.testLessons(ctx, a.WorkspaceID)
+	if err != nil {
+		return IdeaBatch{}, err
+	}
 	progress, err := s.initialProgress(ctx, profile.CountryCode, facts)
 	if err != nil {
 		return IdeaBatch{}, err
@@ -329,7 +333,7 @@ func (s *Service) GenerateIdeas(ctx context.Context, a *Access, ai assess.Comple
 	run := context.WithoutCancel(ctx)
 	go func() {
 		defer func() { <-ideaSlots }()
-		s.runIdeas(run, a, ai, batch.ID, periodID, assess.IdeaInput{Profile: *profile, Facts: facts, Previous: previous, Today: today}, progress)
+		s.runIdeas(run, a, ai, batch.ID, periodID, assess.IdeaInput{Profile: *profile, Facts: facts, Previous: previous, Lessons: lessons, Today: today}, progress)
 	}()
 	return batch, nil
 }
@@ -419,6 +423,28 @@ func primaryModel(st assess.Stage) string {
 		return cfg.Models[0]
 	}
 	return ""
+}
+
+// testLessons lists the founder's recent decisions with their reasons and the
+// idea they were about, newest first; the rationale is the founder's own words.
+func (s *Service) testLessons(ctx context.Context, workspaceID string) ([]string, error) {
+	rows, err := s.Pool.Query(ctx, `select d.decision, d.rationale, p.idea from decisions d
+		join projects p on p.id = d.project_id and p.workspace_id = d.workspace_id
+		where d.workspace_id = $1 order by d.decided_at desc limit 5`, workspaceID)
+	if err != nil {
+		return nil, err
+	}
+	return pgx.CollectRows(rows, func(r pgx.CollectableRow) (string, error) {
+		var decision, rationale, idea string
+		if err := r.Scan(&decision, &rationale, &idea); err != nil {
+			return "", err
+		}
+		rationale = strings.TrimSpace(rationale)
+		if n := []rune(rationale); len(n) > 400 {
+			rationale = string(n[:400]) + "…"
+		}
+		return fmt.Sprintf("%s (decided: %s): %s", projectTitle(idea), decision, rationale), nil
+	})
 }
 
 // previousTitles lists the English titles of this workspace's recent
@@ -521,18 +547,24 @@ func (s *Service) ListIdeaBatches(ctx context.Context, a *Access) ([]IdeaBatch, 
 // AdoptStarter turns one starter into a private project. Its riskiest
 // assumption and unknowns become untested assumptions and its first test a
 // planned experiment; nothing is marked validated.
-func (s *Service) AdoptStarter(ctx context.Context, a *Access, batchID string, index int, locale string) (Project, error) {
+// AdoptedProject is the new project plus the two-week test it starts.
+type AdoptedProject struct {
+	Project
+	ExperimentID *string `json:"experiment_id"`
+}
+
+func (s *Service) AdoptStarter(ctx context.Context, a *Access, batchID string, index int, locale string) (AdoptedProject, error) {
 	var raw, profRaw []byte
 	err := s.Pool.QueryRow(ctx, `select result, profile from idea_batches where id = $1 and workspace_id = $2 and status = 'completed'`, batchID, a.WorkspaceID).Scan(&raw, &profRaw)
 	if err != nil {
-		return Project{}, notFound(err)
+		return AdoptedProject{}, notFound(err)
 	}
 	var result struct {
 		Starters []assess.Starter `json:"starters"`
 	}
 	var prof assess.Profile
 	if json.Unmarshal(raw, &result) != nil || json.Unmarshal(profRaw, &prof) != nil || index < 0 || index >= len(result.Starters) {
-		return Project{}, ErrNotFound
+		return AdoptedProject{}, ErrNotFound
 	}
 	st := result.Starters[index]
 	pick := func(arText, enText string) string {
@@ -554,10 +586,11 @@ func (s *Service) AdoptStarter(ctx context.Context, a *Access, batchID string, i
 	}
 	in := ProjectInput{Idea: idea, BuyerSegment: buyer, CountryCode: prof.CountryCode}
 	if err := in.validate(); err != nil {
-		return Project{}, err
+		return AdoptedProject{}, err
 	}
 
 	var p Project
+	var experimentID *string
 	err = pgx.BeginFunc(ctx, s.Pool, func(tx pgx.Tx) error {
 		if err := s.checkProjectCap(ctx, tx, a); err != nil {
 			return err
@@ -579,21 +612,38 @@ func (s *Service) AdoptStarter(ctx context.Context, a *Access, batchID string, i
 			}
 			assumptions = append(assumptions, struct{ text, risk string }{u, "medium"})
 		}
-		for _, as := range assumptions {
+		var riskiest *string
+		for i, as := range assumptions {
 			if t := strings.TrimSpace(as.text); utf8.RuneCountInString(t) >= 3 && utf8.RuneCountInString(t) <= 1000 {
-				if _, err := tx.Exec(ctx, `insert into assumptions (workspace_id, project_id, statement, risk) values ($1, $2, $3, $4)`, a.WorkspaceID, p.ID, t, as.risk); err != nil {
+				var id string
+				if err := tx.QueryRow(ctx, `insert into assumptions (workspace_id, project_id, statement, risk) values ($1, $2, $3, $4) returning id`, a.WorkspaceID, p.ID, t, as.risk).Scan(&id); err != nil {
 					return err
+				}
+				if i == 0 {
+					riskiest = &id
 				}
 			}
 		}
+		// The starter's first test starts now as a two-week test of the
+		// riskiest assumption, with its steps, target and first message.
 		hyp, method, threshold := pick(st.RiskiestAssumptionAR, st.RiskiestAssumptionEN), pick(st.FirstTestAR, st.FirstTestEN), pick(st.SuccessThresholdAR, st.SuccessThresholdEN)
 		if textLen(hyp, 3, 1000) && textLen(method, 2, 500) && textLen(threshold, 2, 500) {
-			if _, err := tx.Exec(ctx, `insert into experiments (workspace_id, project_id, hypothesis, method, success_threshold) values ($1, $2, $3, $4, $5)`,
-				a.WorkspaceID, p.ID, hyp, method, threshold); err != nil {
+			steps := st.StepsAR
+			if locale == "en" {
+				steps = st.StepsEN
+			}
+			var msg *string
+			if m := pick(st.FirstMessageAR, st.FirstMessageEN); m != "" && utf8.RuneCountInString(m) <= 2000 {
+				msg = &m
+			}
+			id, err := insertRunningTest(ctx, tx, a.WorkspaceID, p.ID, StartTestInput{Hypothesis: hyp, Method: method, SuccessThreshold: threshold,
+				Steps: steps, FirstMessage: msg, AssumptionID: riskiest})
+			if err != nil {
 				return err
 			}
+			experimentID = &id
 		}
 		return auth.Audit(ctx, tx, a.UserID, a.WorkspaceID, "ideas.adopt", p.ID, "")
 	})
-	return p, err
+	return AdoptedProject{Project: p, ExperimentID: experimentID}, err
 }
