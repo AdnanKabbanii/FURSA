@@ -2,13 +2,15 @@
 
 I'm releasing this under the MIT licence. It was meant to be a paid product for founders working in Arabic, Lebanon first, then a look at Saudi Arabia and the UAE. I don't think that business works. A monthly fee for an occasional research job is a bad fit, and the test that actually matters (talk to buyers, at a price you wrote down beforehand) does not need a platform. The notes from that plan are still in `docs/business/`. They are notes.
 
-What runs is a local workspace in Arabic and English. You keep an idea, the evidence, a small test, and the decision. The public pages show market context from the World Bank, ILOSTAT and OpenStreetMap for Lebanon, Saudi Arabia and the UAE. Those numbers describe a country. They are not proof anyone will pay you. The interface says that too.
+What runs is a local workspace in Arabic and English. You keep an idea, the evidence, a small test, and the decision. The public pages show market context from the World Bank, ILOSTAT, OpenStreetMap and UNESCO UIS for Lebanon, Saudi Arabia and the UAE, plus Wikipedia page views per language. Those numbers describe a country. They are not proof anyone will pay you. The interface says that too.
 
 The name is a working name. Other products are already called FORSA. I have not filed a trademark.
 
 ## What is in the repo
 
-`services/api` is a Go binary. Accounts, private workspaces, projects, evidence, assumptions, experiments, decisions, and an AI assessment path if you supply `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`. Without a key, that path stays off.
+`services/api` is a Go binary. Accounts, private workspaces, projects, evidence, assumptions, experiments, decisions, and the two-week test: you write down "K of N pay" before you start, track who you contacted, and decide on the last day.
+
+The AI parts need `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`: idea starters fitted to your profile and the market figures, and an assessment that reads back your own evidence. With both keys, one provider writes and the other checks. Without a key, those stay off. Dictation needs `DEEPGRAM_API_KEY`; audio goes from the browser to Deepgram and never through the API.
 
 `apps/web` is a Next.js app. `/ar` and `/en`, market pages, sources, methodology, privacy, terms, and the signed-in workspace.
 
