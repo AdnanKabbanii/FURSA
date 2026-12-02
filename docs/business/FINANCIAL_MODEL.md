@@ -1,6 +1,6 @@
 # Financial model and budget
 
-**Status:** planning estimates, USD, 2026-10-25. This is an operating model, not a profitability forecast. Detailed account math and sensitivity are in [Cost per user](COST_PER_USER.md); editable inputs are in [assumptions.json](cost-model/assumptions.json).
+**Status, 10 November 2026:** historical. No company budget is being spent against this. The figures are the October 2026 operating model, not a forecast and not a bill. Account math is in [Cost per user](COST_PER_USER.md); editable inputs are in [assumptions.json](cost-model/assumptions.json).
 
 ## Shared cash services: $100/month working budget
 

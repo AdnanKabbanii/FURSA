@@ -63,14 +63,14 @@ const en = {
     reportsTitle: "Opportunity reports",
     ctaTitle: "Your workspace is open. The library is on its way.",
     reportsNone: "Our reviewed opportunity library is in preparation. Every published report will need a human review of its claims and sources. The private validation workspace is open now.",
-    seePlans: "See plans",
+    seePlans: "Workspace limits",
     indicatorsWithData: "available indicators", viewMarket: "Explore market context",
     faqTitle: "Questions, answered plainly",
     faq: [
-      { q: "Is FURSA free to start?", a: "Yes. The Free plan includes one active project with the full manual workspace: assumptions, evidence notes, experiments and a decision log. No card is needed. Online payment is not available yet; during the pilot, paid plans are arranged directly with the FURSA team." },
+      { q: "Is FURSA free to start?", a: "A new account is on the Free plan: one active project, with assumptions, evidence notes, experiments and a decision log. This build does not take payment. Higher limits are local quotas, changed by whoever runs the server." },
       { q: "Where does the market data come from?", a: "From approved public sources such as the World Bank, ILOSTAT and OpenStreetMap. Each figure shows its source, licence and retrieval date, and the sources page lists what each licence allows." },
       { q: "Do these numbers prove demand for my idea?", a: "No. Market context describes an economy, a labour market or mapped places. It helps you ask better questions, but it never proves that customers want a product." },
-      { q: "What does the AI do?", a: "Paid plans include a bounded number of AI-assisted assessments. They use only the evidence you and FURSA's reviewed library provide, with no live market scans. A score is a research aid, never a probability that a business will make money." },
+      { q: "What does the AI do?", a: "If the server has a model key, some plans include a bounded number of AI-assisted assessments. They use only the evidence you and FURSA's reviewed library provide, with no live market scans. A score is a research aid, never a probability that a business will make money. Without a key, that part stays off." },
       { q: "Who can see my projects?", a: "Only members of your workspace. Private work never enriches the shared library without your separate, explicit permission and a review." },
     ],
   },
@@ -124,7 +124,7 @@ const en = {
     ],
     cta: "Start with the public data, check its limits, and use it to frame the questions your customer research must answer.",
   },
-  footer: { osm: "Map data © OpenStreetMap contributors", rights: "Research support, not financial, legal or investment advice." },
+  footer: { osm: "Map data © OpenStreetMap contributors", rights: "Research support, not financial, legal or investment advice. Code under the MIT licence." },
   errors: { unavailable: "Market data is temporarily unavailable. You can still read our research approach and source information." },
 };
 
@@ -189,14 +189,14 @@ const ar: Dictionary = {
     reportsTitle: "تقارير الفرص",
     ctaTitle: "مساحة العمل متاحة الآن، والمكتبة في الطريق.",
     reportsNone: "مكتبة تقارير الفرص المُراجَعة قيد الإعداد، وسيحتاج كل تقرير منشور إلى مراجعة بشرية لادعاءاته ومصادره. أما مساحة اختبار الأفكار الخاصة فمتاحة الآن.",
-    seePlans: "اطّلع على الخطط",
+    seePlans: "حدود مساحة العمل",
     indicatorsWithData: "مؤشرات متاحة", viewMarket: "استكشف سياق السوق",
     faqTitle: "أسئلة وأجوبة واضحة",
     faq: [
-      { q: "هل يمكنني البدء مجاناً؟", a: "نعم. تشمل الخطة المجانية مشروعاً نشطاً واحداً مع مساحة العمل اليدوية كاملة: الافتراضات وملاحظات الأدلة والتجارب وسجل القرارات. لا حاجة إلى بطاقة. الدفع الإلكتروني غير متاح بعد، وخلال المرحلة التجريبية تُرتَّب الخطط المدفوعة مباشرة مع فريق فرصة." },
+      { q: "هل يمكنني البدء مجاناً؟", a: "الحساب الجديد على الخطة المجانية: مشروع نشط واحد، مع الافتراضات وملاحظات الأدلة والتجارب وسجل القرارات. لا يوجد دفع في هذه النسخة. الحدود الأعلى حصص محلية يغيّرها من يشغّل الخادم." },
       { q: "من أين تأتي بيانات السوق؟", a: "من مصادر عامة معتمدة مثل البنك الدولي وILOSTAT وOpenStreetMap. يظهر مع كل رقم مصدره وترخيصه وتاريخ جلبه، وتوضح صفحة المصادر ما يسمح به كل ترخيص." },
       { q: "هل تثبت هذه الأرقام وجود طلب على فكرتي؟", a: "لا. يصف سياق السوق الاقتصاد أو سوق العمل أو الأماكن المسجلة. يساعدك على طرح أسئلة أفضل، لكنه لا يثبت أن العملاء يريدون منتجاً." },
-      { q: "ماذا يفعل الذكاء الاصطناعي؟", a: "تتضمن الخطط المدفوعة عدداً محدوداً من التقييمات بمساعدة الذكاء الاصطناعي. تعتمد فقط على الأدلة التي تقدّمها أنت ومكتبة فرصة المُراجَعة، دون مسح مباشر للأسواق. التقييم أداة بحث، وليس احتمالاً بأن المشروع سيحقق ربحاً." },
+      { q: "ماذا يفعل الذكاء الاصطناعي؟", a: "إذا كان الخادم مزوّداً بمفتاح نموذج، فبعض الخطط تتضمن عدداً محدوداً من التقييمات بمساعدة الذكاء الاصطناعي. تعتمد فقط على الأدلة التي تقدّمها أنت ومكتبة فرصة المُراجَعة، دون مسح مباشر للأسواق. التقييم أداة بحث، وليس احتمالاً بأن المشروع سيحقق ربحاً. من دون مفتاح، يبقى هذا الجزء متوقفاً." },
       { q: "من يمكنه رؤية مشاريعي؟", a: "أعضاء مساحة عملك فقط. لا يُستخدم عملك الخاص لإثراء المكتبة المشتركة دون إذن صريح ومنفصل منك ومراجعة." },
     ],
   },
@@ -250,7 +250,7 @@ const ar: Dictionary = {
     ],
     cta: "ابدأ بالبيانات العامة، وافهم حدودها، واستخدمها لتحديد الأسئلة التي يجب أن تجيب عنها أبحاث العملاء.",
   },
-  footer: { osm: "بيانات الخرائط © المساهمون في OpenStreetMap", rights: "دعم للبحث، وليس استشارة مالية أو قانونية أو استثمارية." },
+  footer: { osm: "بيانات الخرائط © المساهمون في OpenStreetMap", rights: "دعم للبحث، وليس استشارة مالية أو قانونية أو استثمارية. الشيفرة برخصة MIT." },
   errors: { unavailable: "بيانات السوق غير متاحة مؤقتاً. ما زال بإمكانك الاطّلاع على منهجنا البحثي ومعلومات المصادر." },
 };
 

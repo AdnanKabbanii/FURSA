@@ -1,6 +1,8 @@
 # Pricing and entitlements
 
-**Canonical plan specification.** Prices are proposed tests, not validated willingness to pay. Updated 2026-10-25. The [cost model](COST_PER_USER.md) supports a bounded $29 offer but does not prove users will buy or renew.
+**Status, 10 November 2026:** historical. The prices below are not for sale. Decision D30 dropped the paid platform. The same plan names still exist in the database as local quotas, changed with `fursa set-plan`. Nothing charges a card.
+
+Prices were proposed tests, not a measured willingness to pay. Updated 2026-10-25. The [cost model](COST_PER_USER.md) was the arithmetic behind a $29 offer. It does not show that anyone would buy or renew.
 
 ## Launch offer
 

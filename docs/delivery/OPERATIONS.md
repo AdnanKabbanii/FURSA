@@ -1,6 +1,6 @@
 # Operating runbook
 
-**Status:** procedures to implement and rehearse. No live service exists. The founder is the initial operator/reviewer; backup support arrangements are unresolved.
+**Status, 10 November 2026:** procedures for a hosted service that was never stood up. There is no FURSA-operated production. If you run your own copy, the isolation and deletion notes are still the ones to follow. No live service exists.
 
 ## Publish a reviewed opportunity
 

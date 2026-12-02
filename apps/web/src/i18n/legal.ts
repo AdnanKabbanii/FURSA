@@ -20,8 +20,8 @@ const en: LegalCopy = {
   },
   privacy: {
     title: "Privacy policy",
-    lead: "FURSA helps founders research a market before they invest. This page explains what we collect, why, who processes it and what control you have. We keep it short and we describe only what the service does today.",
-    updated: "25 October 2026",
+    lead: "FURSA helps founders research a market before they invest. If you use someone else's copy, they operate it. If you run it yourself, you are the operator in this page. It describes what the current code collects, why, who processes it and what control you have.",
+    updated: "10 November 2026",
     sections: [
       {
         title: "What we collect",
@@ -100,12 +100,12 @@ const en: LegalCopy = {
   terms: {
     title: "Terms of use",
     lead: "These terms govern your use of FURSA. By creating an account or using the site, you agree to them. If you do not agree, please do not use the service.",
-    updated: "25 October 2026",
+    updated: "10 November 2026",
     sections: [
       {
         title: "What FURSA is",
         body: [
-          "FURSA is a research tool for founders. It collects public market context, organises your own evidence and assumptions, and offers AI-assisted assessments. It is an early research preview, and features and coverage may change.",
+          "FURSA is a research tool for founders. It collects public market context, organises your own evidence and assumptions, and offers AI-assisted assessments when the server has a model key. The software is released under the MIT licence. Features and coverage can change between copies.",
         ],
       },
       {
@@ -137,9 +137,9 @@ const en: LegalCopy = {
         ],
       },
       {
-        title: "Plans and payment",
+        title: "Workspace limits",
         body: [
-          "The Free plan needs no card. Online payment is not available yet; during the pilot, paid plans are arranged directly with us. We will describe price, renewal, cancellation and refund terms before you pay, and nothing is charged automatically.",
+          "Free, Explorer, Founder and Studio are quotas stored for a workspace. This software does not take payment. A new workspace starts on Free. The operator of a copy can assign another quota with the set-plan command. If someone later charges for a hosted copy, that offer is theirs, not a charge from this project.",
         ],
       },
       {
@@ -149,9 +149,9 @@ const en: LegalCopy = {
         ],
       },
       {
-        title: "Our content",
+        title: "Software and data",
         body: [
-          "The FURSA name, interface, text and reviewed research belong to us or our licensors. You may use reports and exports for your own business decisions. Do not republish or resell them without permission.",
+          "The software and the original writing in the FURSA repository are under the MIT licence. See the LICENSE file. Figures from public sources keep the licence named on the data sources page. OpenStreetMap data is ODbL. You keep what you type into a workspace.",
         ],
       },
       {
@@ -180,8 +180,8 @@ const ar: LegalCopy = {
   },
   privacy: {
     title: "سياسة الخصوصية",
-    lead: "تساعد فرصة المؤسسين على دراسة السوق قبل أن يستثمروا. توضّح هذه الصفحة ما نجمعه ولماذا ومن يعالجه وما الذي تتحكم به. نكتبها باختصار، ونصف فيها ما تفعله الخدمة اليوم فقط.",
-    updated: "25 تشرين الأول/أكتوبر 2026",
+    lead: "تساعد فرصة المؤسسين على دراسة السوق قبل أن يستثمروا. إن كنت تستخدم نسخة يشغّلها غيرك، فهو المشغّل. وإن شغّلتها بنفسك، فأنت المشغّل المقصود هنا. توضّح الصفحة ما يجمعه الكود الحالي ولماذا ومن يعالجه وما الذي تتحكم به.",
+    updated: "10 تشرين الثاني/نوفمبر 2026",
     sections: [
       {
         title: "ما الذي نجمعه",
@@ -260,12 +260,12 @@ const ar: LegalCopy = {
   terms: {
     title: "شروط الاستخدام",
     lead: "تنظّم هذه الشروط استخدامك لفرصة. بإنشاء حساب أو استخدام الموقع فإنك توافق عليها. وإن لم توافق فنرجو ألا تستخدم الخدمة.",
-    updated: "25 تشرين الأول/أكتوبر 2026",
+    updated: "10 تشرين الثاني/نوفمبر 2026",
     sections: [
       {
         title: "ما هي فرصة",
         body: [
-          "فرصة أداة بحث للمؤسسين: تجمع سياق السوق العام، وتنظّم أدلتك وفرضياتك، وتقدّم تقييمات بمساعدة الذكاء الاصطناعي. وهي معاينة بحثية مبكرة، وقد تتغير الميزات والتغطية.",
+          "فرصة أداة بحث للمؤسسين: تجمع سياق السوق العام، وتنظّم أدلتك وفرضياتك، وتقدّم تقييمات بمساعدة الذكاء الاصطناعي عندما يملك الخادم مفتاح نموذج. الشيفرة منشورة برخصة MIT. وقد تختلف الميزات والتغطية بين نسخة وأخرى.",
         ],
       },
       {
@@ -297,9 +297,9 @@ const ar: LegalCopy = {
         ],
       },
       {
-        title: "الخطط والدفع",
+        title: "حدود مساحة العمل",
         body: [
-          "الخطة المجانية لا تحتاج بطاقة. الدفع عبر الإنترنت غير متاح بعد؛ وخلال التجربة تُرتَّب الخطط المدفوعة معنا مباشرة. سنوضح السعر والتجديد والإلغاء والاسترداد قبل أن تدفع، ولا يُخصم أي مبلغ تلقائياً.",
+          "الخطط المسماة مجاني ومستكشف ومؤسس واستوديو حصص تُحفظ لمساحة العمل. هذه الشيفرة لا تقبل الدفع. تبدأ مساحة العمل الجديدة على مجاني. يستطيع مشغّل النسخة تعيين حصة أخرى بأمر set-plan. إذا فرض أحدهم لاحقاً رسماً على نسخة مستضافة، فذلك عرضه هو، وليس تحصيلاً من هذا المشروع.",
         ],
       },
       {
@@ -309,9 +309,9 @@ const ar: LegalCopy = {
         ],
       },
       {
-        title: "محتوانا",
+        title: "الشيفرة والبيانات",
         body: [
-          "اسم فرصة وواجهتها ونصوصها وأبحاثها المراجَعة ملك لنا أو لمرخّصينا. يمكنك استخدام التقارير والملفات المصدَّرة لقراراتك التجارية الخاصة، ولا يجوز إعادة نشرها أو بيعها دون إذن.",
+          "شيفرة فرصة والنصوص الأصلية في مستودعها منشورة برخصة MIT. راجع ملف LICENSE. وتحتفظ الأرقام المأخوذة من مصادر عامة بالترخيص المذكور في صفحة مصادر البيانات. بيانات OpenStreetMap برخصة ODbL. وما تكتبه في مساحة العمل يبقى لك.",
         ],
       },
       {

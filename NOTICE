@@ -1,0 +1,25 @@
+# Notices
+
+The MIT licence in [LICENSE](LICENSE) covers the code and the original writing in this repository.
+
+It does not relicense data the app collects, and it does not replace the licences of third-party libraries.
+
+## Data, if you run ingestion
+
+These are the approvals recorded in [docs/research/DATA_SOURCES.md](docs/research/DATA_SOURCES.md). That file is a reading of public terms from October 2026, not a legal opinion.
+
+- World Bank world development indicators: CC BY 4.0, and only series the connector sees marked CC BY-4.0. Attribute the World Bank and the original producer. Mark translations.
+- ILOSTAT: CC BY 4.0 for datasets published from 3 May 2023. Credit the ILO. The project notes say the ILOSTAT terms page returned 403 during review and still needs a manual read.
+- OpenStreetMap, via the public Overpass instance: ODbL 1.0. Attribute "© OpenStreetMap contributors" and link to https://www.openstreetmap.org/copyright. Share-alike applies to the database and to derived databases. It does not pull the application code out of MIT.
+- UNESCO UIS: CC BY-SA 4.0. Figures are stored and shown unaltered. Credit UIS and the extraction date. Say "Adapted from" if you change them, and share-alike then applies to the adaptation.
+- Wikimedia pageviews: CC0 1.0. These are language-level counts, stored apart from country figures.
+
+IMF, UN Comtrade, Apple, Google Trends and the social platforms are not collected. Do not turn a connector on because the code exists. The permission row has to be approved first.
+
+## Font
+
+IBM Plex Sans Arabic is loaded with `next/font`. The typeface is under the SIL Open Font License 1.1. The font files are not in this repository.
+
+## Dependencies
+
+Go modules keep their own licences. See `services/api/go.mod`. npm packages too. See `apps/web/pnpm-lock.yaml`.

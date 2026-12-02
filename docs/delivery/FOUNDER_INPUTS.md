@@ -1,5 +1,7 @@
 # Founder inputs and preparation checklist
 
+**Status, 10 November 2026:** checklist for the commercial pilot that was dropped. You do not need any of it to run the code.
+
 **Purpose:** collect only the information that changes scope, feasibility, research quality or launch operations. Never put credentials, participant contacts, identity documents or private transcripts in this repository.
 
 ## Already confirmed by the user

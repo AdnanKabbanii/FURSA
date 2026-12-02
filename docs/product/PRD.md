@@ -1,6 +1,6 @@
 # Product requirements
 
-**Version:** 0.1, 2026-10-25. **Owner:** founder. **Status:** proposed implementation baseline. Confirmed constraints are in [Project context](../../PROJECT_CONTEXT.md).
+**Version:** 0.1, 2026-10-25. **Status, 10 November 2026:** specification from the product plan. D30 released the code under MIT and dropped the paid offer. Where this file and the code disagree, the code is what runs. Constraints are in [Project context](../../PROJECT_CONTEXT.md).
 
 ## Problem and desired outcome
 

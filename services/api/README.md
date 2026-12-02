@@ -1,6 +1,6 @@
 # FURSA API (Go)
 
-One binary for the HTTP API and data ingestion. Requires Go 1.27+.
+One binary for the HTTP API and data ingestion. The licence is MIT, at the repository root. It does not cover data this process downloads. See [NOTICE](../../NOTICE). Requires Go 1.27+.
 
 ```bash
 go build -o bin/fursa ./cmd/fursa
@@ -24,7 +24,7 @@ FURSA_EMBEDDED_PG=1 ./bin/fursa dev
 | `fursa ingest [source ids]` | Collect sources whose `source_permissions.status` is `approved` for `market_context`; every run is recorded in `ingest_runs` |
 | `fursa serve` | Serve `/healthz` and `/api/v1/{coverage,sources,markets/{country}/context}` |
 | `fursa worker` | Run the assessment job worker on its own (production); `serve` runs it in-process in development |
-| `fursa set-plan -email owner@x -plan founder` | Assign `free`, `explorer`, `founder` or `studio` to the workspace that email owns (no payments yet; audited) |
+| `fursa set-plan -email owner@x -plan founder` | Assign `free`, `explorer`, `founder` or `studio` to the workspace that email owns. Local quota only. There is no billing, and none is planned |
 | `fursa assess -in input.json [-out result.json]` | Run one bounded AI assessment (spends credits). Operator tool until accounts and quota exist; there is no public endpoint that calls models |
 
 ## Accounts and workspace API

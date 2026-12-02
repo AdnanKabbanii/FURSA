@@ -8,7 +8,7 @@ The preserved user-brief.txt is historical input, not an authoritative current s
 
 ## Product rules
 
-- Preserve the confirmed solo-founder, lean-budget, Lebanon-pilot scope.
+- This repository is MIT open source. The paid platform was dropped on 2026-11-10 (decision D30). Do not add billing, a checkout, or copy that tells a visitor to pay the FURSA team. Plan rows are local quotas. Lebanon, Saudi Arabia and the UAE remain the markets the data covers.
 - Support Arabic RTL and English LTR in every implemented customer flow, including errors and exports.
 - Never turn a synthetic seed, a user hypothesis, or model output into factual market evidence.
 - Unknown metrics stay null/unknown; never invent search volumes, willingness to pay, revenue, quotations, source URLs, or geography.

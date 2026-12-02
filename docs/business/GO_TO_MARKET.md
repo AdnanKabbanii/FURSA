@@ -1,6 +1,6 @@
 # Go-to-market and willingness-to-pay plan
 
-**Goal:** find 20 paying founders who can explain how FURSA improved a real decision. This is a milestone, not an acquisition forecast. Work within the [roadmap](../delivery/ROADMAP.md) and [cost constraints](COST_PER_USER.md).
+**Status, 10 November 2026:** historical. This pilot is not being run. D30 released the code instead. The goal below was the commercial test, not an acquisition forecast. It sat inside the [roadmap](../delivery/ROADMAP.md) and the [cost model](COST_PER_USER.md).
 
 ## Positioning
 

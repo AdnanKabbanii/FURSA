@@ -1,6 +1,8 @@
 # Cost per user: do the plans make sense?
 
-**Recommendation:** test Free + **Founder at $29/month with 4 bounded assessments**, 3 active projects and 1 seat. Do not include live market scans, unlimited chat or researcher review of every private assessment. The earlier three-tier offer is too exposed to unknown data-acquisition costs.
+**Status, 10 November 2026:** historical. This model is why the subscription was dropped (see D30). The recommendation below was the commercial plan. It is not a current price.
+
+**Recommendation at the time:** test Free + **Founder at $29/month with 4 bounded assessments**, 3 active projects and 1 seat. Do not include live market scans, unlimited chat or researcher review of every private assessment. The earlier three-tier offer is too exposed to unknown data-acquisition costs.
 
 **Prepared:** 2026-10-25. USD. All usage, labor, reserves and customer counts below are assumptions, not measured production costs. Vendor rates are sourced; a reproducible offline model is included.
 

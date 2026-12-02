@@ -1,13 +1,21 @@
 # Project context
 
-**Updated:** 2026-10-25. **Status:** planning baseline. Read [README](README.md) for the complete index.
+**Updated:** 2026-11-10. **Status:** open source under MIT. The paid platform is not being built. Read [README](README.md) to run the code.
 
-## User-confirmed constraints
+## What changed on 10 November 2026
 
-- Build toward an Arabic-first SaaS inspired by BusinessIdeasDB, with original positioning and research.
-- Start with a Lebanon pilot and Saudi Arabia/UAE customer discovery.
-- Assume a solo founder and a lean budget.
-- Current deliverable is Markdown specifications and researched knowledge documents. Implementation follows separately.
+I was going to sell this. Lebanon pilot, then Saudi Arabia and UAE discovery, Free plus a $29 Founder plan. I don't think that works as a business, so the repository is public instead. Decision D30 in [Decisions and risks](docs/delivery/DECISIONS_RISKS.md). Plan rows in the database are still local limits. Nothing charges a card.
+
+The October documents under `docs/` are the planning pack from that attempt. Prices, interview quotas and launch phases in them are not a current offer.
+
+## Earlier constraints
+
+These were the constraints while it was a product plan. They explain why the code looks the way it does.
+
+- Arabic-first, original research, not a clone of BusinessIdeasDB.
+- Lebanon first, Saudi Arabia and UAE as the other markets with public context.
+- One person, lean budget.
+- Specs and a local app, not a hosted service.
 
 ## Product promise
 
@@ -15,7 +23,9 @@ Help a founder discover a real customer problem, examine the evidence and econom
 
 Two entrances lead to one workspace: “Help me find an opportunity” and “I already have an idea.” A useful outcome can be proceeding, changing direction, or avoiding a bad investment.
 
-## Proposed v1
+## Proposed v1, from the product plan
+
+This list is what the October spec asked for. Simple billing was on it. That part is not being built.
 
 Arabic and English responsive web app; one selected Lebanese B2B service or small-software niche; 10–15 reviewed reports at the paid-pilot gate; country/budget/skill filters; source-linked reports; private projects; assumptions and experiment tracker; editable economics calculator; bounded AI-assisted assessments; print-friendly export; simple billing and an editorial admin.
 
@@ -23,25 +33,24 @@ Use 5 real reports for the concierge/prototype phase. Library reports are human 
 
 Saudi/UAE interviews do not imply Saudi/UAE library coverage. Show country coverage explicitly and offer a research-gap result when local evidence is missing.
 
-## Proposed business and technology choices
+## Technology choices that still hold
 
-- Launch Free and Founder, with Founder proposed at $29/month, 4 completed assessments per billing month, 3 active projects, and 1 seat. Reopening a report is free. See [Pricing](docs/business/PRICING.md) for exact semantics.
-- Defer annual subscriptions and additional tiers until retention, costs and payment operations are measured.
-- Start with consented interviews, first-party experiments, and reviewed competitor/official sources with documented permissions. External platform connectors are disabled by default.
-- Stack (founder decision 2026-10-25): Next.js/TypeScript for public and signed-in pages, a Go API/worker/ingestion binary, managed PostgreSQL. Deployment region, merchant approval and model provider remain unresolved; model choice follows the Arabic evaluation in [AI model selection](docs/engineering/AI_MODEL_SELECTION.md).
-- Public statistics (World Bank, ILOSTAT, OpenStreetMap) are enabled as market context only, after a terms review; they never count as demand evidence.
-- Avoid automated social scraping, live market scans, autonomous outreach, broad physical-business feasibility reports, mobile apps, and team collaboration in v1.
+- Stack (2026-10-25): Next.js/TypeScript for public and signed-in pages, a Go API/worker/ingestion binary, Postgres. Model choice follows the Arabic evaluation in [AI model selection](docs/engineering/AI_MODEL_SELECTION.md). There is no deployment and no merchant account.
+- Plan names still exist as local quotas. The old $29 Founder proposal is in [Pricing](docs/business/PRICING.md), marked historical.
+- Consented interviews, first-party experiments, and reviewed official sources with documented permissions. External platform connectors stay off.
+- Public statistics (World Bank, ILOSTAT, OpenStreetMap) are market context only. They never count as demand evidence.
+- No automated social scraping, live market scans, autonomous outreach, or mobile apps.
 
-## Cost conclusion
+## Cost notes, historical
 
-Under explicit assumptions, a $29 Founder account costs about $7.81/month at typical use or $8.41 at full allowance when shared costs are spread over 100 paying accounts with 1,000 active Free accounts. These operating estimates include modeled research/support time, but exclude development, acquisition and other company costs. The automated assessment budget is $0.30; actual Arabic jobs have not been benchmarked. See [Cost per user](docs/business/COST_PER_USER.md) and its editable calculator before changing entitlements.
+The October model put a $29 Founder account at about $7.81/month at typical use, or $8.41 at full allowance, if shared costs were spread over 100 paying accounts and 1,000 active Free accounts. Those figures are assumptions. They exclude development and acquisition, and no Arabic job was benchmarked against the $0.30 assessment budget. The calculator is still in [Cost per user](docs/business/COST_PER_USER.md). It is not a price list.
 
 ## Why the plan is narrower than the pasted brief
 
-The pasted plan's 50–100 reports, 12 monthly validations plus live scans, and three launch countries exceed a prudent solo-founder baseline. Begin with smaller coverage, capped processing, and observed costs. These are revised recommendations, not changes to the user's confirmed preferences.
+The pasted plan's 50–100 reports, 12 monthly validations plus live scans, and three launch countries were more than a solo founder could support. The narrower version is what the October docs describe. D30 then dropped the company around that version.
 
-## Next concrete milestone
+## Where it stands
 
-Complete founder inputs, conduct 12 Lebanon discovery interviews plus 6 each in Saudi Arabia and UAE, produce 5 real sample reports, and run a concierge pilot with 5 founders. Price discussions and pilot commitments precede paid infrastructure and extensive automation. See [Roadmap](docs/delivery/ROADMAP.md).
+The local app runs. Payments, outbound email, a reviewed library, export/deletion and hosting were never built. The old milestone (interviews, five sample reports, a concierge pilot) is in the [Roadmap](docs/delivery/ROADMAP.md) as history.
 
-FURSA/فرصة remains a working name. No domain, trademark, company, payment account, external data permission, or customer evidence has been secured by preparing these docs.
+FURSA/فرصة is still a working name. No domain, trademark, company, payment account, or customer evidence came out of the planning pack.

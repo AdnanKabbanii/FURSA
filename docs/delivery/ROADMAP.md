@@ -1,6 +1,8 @@
 # Solo-founder roadmap
 
-**Confirmed:** lean solo founder, Lebanon pilot, Saudi/UAE discovery. **Planning assumption:** 20–25 focused hours/week. A 12–16 week path is plausible only if evidence recruitment, merchant setup and implementation go well; it is not a promised launch date. If fewer hours are available, scale duration instead of removing quality gates.
+**Status, 10 November 2026:** historical. This was the path to a paid pilot. D30 stopped that. The local app already covers more of phase 2 than this file expected. The later phases (merchant, billing, concierge sales) are not the plan.
+
+**Written when:** lean solo founder, Lebanon pilot, Saudi/UAE discovery. **Planning assumption:** 20–25 focused hours/week. A 12–16 week path was only plausible if recruitment, merchant setup and implementation went well. It was never a launch date.
 
 ## Phase 0 — scope and constraints, about 1 week
 

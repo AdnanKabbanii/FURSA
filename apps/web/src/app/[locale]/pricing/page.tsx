@@ -36,6 +36,7 @@ export default async function PricingPage({ params }: PageProps<"/[locale]/prici
               <li key={p.code} className={"l-glass pg-plan" + (p.code === "founder" ? " pg-plan-featured" : "")} data-reveal style={{ "--i": i } as CSSProperties}>
                 <h2>{locale === "ar" ? p.name_ar : p.name_en}</h2>
                 <p className="pg-price"><bdi>{money.format(p.price_usd_cents / 100)}</bdi>{p.price_usd_cents > 0 && <span>{t.pricing.perMonth}</span>}</p>
+                {p.price_usd_cents > 0 && <p className="pg-fine">{t.pricing.priceCaption}</p>}
                 <ul className="pg-features">
                   {/* "Label: number" avoids plural agreement, which differs sharply between Arabic and English. */}
                   <li><Icon name="check" /><span>{t.pricing.projects}: <bdi>{p.active_projects}</bdi></span></li>

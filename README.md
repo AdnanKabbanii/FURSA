@@ -1,106 +1,73 @@
-# FURSA | فرصة
+# FURSA
 
-An Arabic-first workspace for discovering customer problems, assessing business opportunities, and testing an idea before committing significant money.
+I'm releasing this under the MIT licence. It was meant to be a paid product for founders working in Arabic, Lebanon first, then a look at Saudi Arabia and the UAE. I don't think that business works. A monthly fee for an occasional research job is a bad fit, and the test that actually matters (talk to buyers, at a price you wrote down beforehand) does not need a platform. The notes from that plan are still in `docs/business/`. They are notes.
 
-**Status:** running locally: licence-reviewed market-context pages (World Bank, ILO, OpenStreetMap), email/password accounts, private workspaces with projects, evidence, assumptions, experiments and decisions, all four plans as enforced entitlements, Studio invitations, and AI-assisted assessments (GPT-6 Luna + GPT-6.1 Sol). Not yet: payments, an email provider, the reviewed report library, export/deletion, and hosting. **Prepared:** 25 October 2026. **Owner:** solo founder. **Confirmed launch direction:** Lebanon pilot, with Saudi Arabia and UAE customer discovery.
+What runs is a local workspace in Arabic and English. You keep an idea, the evidence, a small test, and the decision. The public pages show market context from the World Bank, ILOSTAT and OpenStreetMap for Lebanon, Saudi Arabia and the UAE. Those numbers describe a country. They are not proof anyone will pay you. The interface says that too.
 
-## Start here
+The name is a working name. Other products are already called FORSA. I have not filed a trademark.
 
-1. Read [Project context](PROJECT_CONTEXT.md) for the scope and decisions.
-2. Read the [Product requirements](docs/product/PRD.md) and [Maya example](docs/examples/MAYA_CASE.md) to understand the experience.
-3. Review [Cost per user](docs/business/COST_PER_USER.md): the original scan allowances need revision; the bounded $29 offer is the proposed test.
-4. Complete the priority items in [Founder inputs](docs/delivery/FOUNDER_INPUTS.md).
-5. Follow the [Roadmap](docs/delivery/ROADMAP.md) and implement the first slice in the [Backlog](docs/delivery/BACKLOG.md).
+## What is in the repo
 
-## Code
+`services/api` is a Go binary. Accounts, private workspaces, projects, evidence, assumptions, experiments, decisions, and an AI assessment path if you supply `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`. Without a key, that path stays off.
 
-| Path | What it is |
-| --- | --- |
-| [services/api](services/api/README.md) | Go: migrations, source-permission-gated ingestion, read API |
-| [apps/web](apps/web) | Next.js: `/ar` and `/en` public pages (markets, sources, methodology), sitemap, `llms.txt` |
+`apps/web` is a Next.js app. `/ar` and `/en`, market pages, sources, methodology, privacy, terms, and the signed-in workspace.
 
-Requirements: Go (the pinned 1.27.3 toolchain downloads automatically) and Node.js 22.23.4+ or 24.22.1+ (see `apps/web/.nvmrc`).
+Plan names (Free, Explorer, Founder, Studio) are quotas in Postgres. A new workspace is Free. `fursa set-plan` changes it. There is no checkout. I'm not adding one.
 
-Run locally (two terminals):
+Not built, and not on the list: payments, a real email sender, a reviewed report library, export and deletion, hosting.
 
-```bash
-cd services/api && go build -o bin/fursa ./cmd/fursa && FURSA_EMBEDDED_PG=1 ./bin/fursa dev
-```
+## Run it
+
+You need Go 1.27 (the toolchain fetches 1.27.3) and Node.js 22.23.4+ or 24.22.1+. pnpm is pinned in `apps/web/package.json` (`pnpm@11.18.0`).
+
+API, from `services/api`:
 
 ```bash
-cd apps/web && pnpm install && pnpm dev
+go build -o bin/fursa ./cmd/fursa
 ```
 
-Then open http://localhost:3000.
+PowerShell:
 
-## Product and customer experience
+```powershell
+$env:FURSA_EMBEDDED_PG = "1"
+.\bin\fursa.exe dev
+```
 
-| Document | Purpose |
-| --- | --- |
-| [PRD](docs/product/PRD.md) | MVP requirements, exclusions, acceptance criteria |
-| [User journeys](docs/product/USER_JOURNEYS.md) | Screens, flows, permissions, empty and failure states |
-| [Arabic and localization](docs/product/LOCALIZATION.md) | Arabic/English, RTL, dialects, currencies, accessibility |
-| [Maya case](docs/examples/MAYA_CASE.md) | Explicitly simulated end-to-end Lebanese user example |
-| [Seed hypotheses](docs/examples/SEED_HYPOTHESES.md) | Research candidates; none are validated opportunities |
+bash:
 
-## Research and knowledge
+```bash
+FURSA_EMBEDDED_PG=1 ./bin/fursa dev
+```
 
-| Document | Purpose |
-| --- | --- |
-| [Research findings](docs/research/FINDINGS.md) | What was verified, what changed from the pasted brief |
-| [Source register](docs/research/SOURCE_REGISTER.md) | Dated primary sources and limitations |
-| [Competitors](docs/research/COMPETITORS.md) | Public product comparison and differentiation |
-| [Markets and discovery](docs/research/MARKETS.md) | Lebanon pilot, Saudi/UAE discovery, market-sizing method |
-| [Data access](docs/research/DATA_SOURCES.md) | Collection permissions, provider decisions, retention |
-| [Evidence methodology](docs/research/METHODOLOGY.md) | Claims, confidence, scoring, publication and corrections |
-| [Arabic NLP](docs/research/ARABIC_NLP.md) | Lean language pipeline and evaluation dataset |
-| [Original input](docs/research/input/user-brief.txt) | Preserved pasted conversation; unverified historical input |
+That downloads a local Postgres into `.data/pg` on first run, applies migrations, ingests the approved sources if the database is empty, and listens on `:8080`. If you already have Postgres, set `DATABASE_URL` and leave the embedded flag unset. See `services/api/.env.example`.
 
-## Business
+Web, from `apps/web`:
 
-| Document | Purpose |
-| --- | --- |
-| [Pricing](docs/business/PRICING.md) | Free and Founder launch offer, quotas, cancellation |
-| [Cost per user](docs/business/COST_PER_USER.md) | Per-account costs, original versus revised plans, sensitivity and recommendation |
-| [Financial model](docs/business/FINANCIAL_MODEL.md) | Report budgets, unit economics, runway assumptions |
-| [Go to market](docs/business/GO_TO_MARKET.md) | Concierge pilot, distribution, pricing experiments |
+```bash
+pnpm install
+pnpm dev
+```
 
-Reproduce the numbers with [calculate.py](docs/business/cost-model/calculate.py), edit [assumptions.json](docs/business/cost-model/assumptions.json), and inspect the [calculated tables](docs/business/cost-model/COST_TABLES.md). This offline calculator makes no API calls.
+Open http://localhost:3000. In development, mail is not sent. The API keeps it at `GET /api/v1/dev/mail?to=you@example.com`.
 
-## Engineering
+`go test ./...` in `services/api` runs the tests. Some of them start another embedded Postgres.
 
-| Document | Purpose |
-| --- | --- |
-| [Architecture](docs/engineering/ARCHITECTURE.md) | Proposed stack, components, deployment boundaries |
-| [Data model](docs/engineering/DATA_MODEL.md) | Entities, invariants, tenant boundaries, example contracts |
-| [API specification](docs/engineering/API_SPEC.md) | Proposed routes, job states, errors, idempotency |
-| [AI research pipeline](docs/engineering/AI_PIPELINE.md) | Grounded generation, evaluation, cost controls |
-| [AI model selection](docs/engineering/AI_MODEL_SELECTION.md) | Claude vs OpenAI candidates, prices, self-hosting threshold |
-| [Security and privacy](docs/engineering/SECURITY_PRIVACY.md) | Access control, source removal, regional review |
-| [Quality assurance](docs/engineering/QA.md) | Meaningful checks and release gates |
+## Docs
 
-## Delivery and operations
+`PROJECT_CONTEXT.md` is the short history. `docs/product/PRD.md` is the product as it was specified. `docs/research/METHODOLOGY.md` is still the rule for what the software is allowed to claim. In those files, verified means a source was actually checked. Hypothesis means untested. Demo means synthetic. `docs/examples/MAYA_CASE.md` is a made-up walkthrough. It is not a customer.
 
-| Document | Purpose |
-| --- | --- |
-| [Founder inputs](docs/delivery/FOUNDER_INPUTS.md) | Information and evidence the founder must prepare |
-| [Roadmap](docs/delivery/ROADMAP.md) | Solo-founder phases with decision gates |
-| [Backlog](docs/delivery/BACKLOG.md) | Ordered work packages and acceptance criteria |
-| [Decisions and risks](docs/delivery/DECISIONS_RISKS.md) | Accepted decisions, open choices, risk register |
-| [Operating runbook](docs/delivery/OPERATIONS.md) | Publication, failures, billing, deletion, backups |
+If a document and the code disagree, trust the code. Decision D30 in `docs/delivery/DECISIONS_RISKS.md` is the one that retired the company plan.
 
-## Reusable templates
+## Licence
 
-- [Opportunity report](docs/templates/OPPORTUNITY_REPORT.md)
-- [Customer interview](docs/templates/CUSTOMER_INTERVIEW.md)
-- [Validation experiment](docs/templates/VALIDATION_EXPERIMENT.md)
-- [Competitor profile](docs/templates/COMPETITOR_PROFILE.md)
-- [Evidence record](docs/templates/EVIDENCE_RECORD.md)
+[MIT](LICENSE) for the code and the original writing in this repository.
 
-## Reading rules
+Collected data is not included in that grant. OpenStreetMap is ODbL, UNESCO UIS figures are CC BY-SA, World Bank and ILOSTAT series in use are CC BY 4.0, Wikimedia pageviews are CC0. Attribution is in [NOTICE](NOTICE). IBM Plex Sans Arabic (the UI font) is SIL OFL 1.1 and is not vendored here.
 
-**Verified** means a cited primary source was inspected, or a documented first-party observation exists. Vendor claims are verified as claims made by the vendor, not independently verified results. **Hypothesis** means a proposition to test. **Decision** means a proposed or accepted product choice. **Demo** means synthetic material, excluded from production research and metrics.
+The web `package.json` has `"private": true` so the app is not published to npm. The licence is still MIT.
 
-There is no verified FURSA customer demand, revenue, market size, or proprietary dataset yet. Pricing and dates are planning assumptions. Source access does not establish reuse rights. The documents specify publication controls; they do not claim legal clearance or vendor onboarding.
+Don't commit `.env` files, interview notes, or anyone's contact details.
 
-Canonical ownership: scope lives in PRD; entitlements in PRICING; financial assumptions in FINANCIAL_MODEL; research rules in METHODOLOGY; source facts in SOURCE_REGISTER. Update those first when a decision changes.
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md). [Security](SECURITY.md) if you find an access bug. [Code of conduct](CODE_OF_CONDUCT.md) for the usual community rules.
