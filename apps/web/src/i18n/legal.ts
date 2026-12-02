@@ -1,7 +1,7 @@
 import type { Locale } from "./config";
 
 // Policy copy describes what the running code does today. Update it when
-// processors, retention or billing change. Arabic needs native legal review.
+// processors or retention change. Arabic needs native legal review.
 export type LegalSection = { title: string; body: string[] };
 export type LegalDoc = { title: string; lead: string; updated: string; sections: LegalSection[] };
 export type LegalCopy = {

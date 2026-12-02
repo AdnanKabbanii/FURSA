@@ -480,7 +480,7 @@ func (s *Service) settleIdeaBatch(ctx context.Context, a *Access, batchID, perio
 	for _, r := range res.Removed {
 		slog.Info("idea starter removed", "batch", batchID, "reason", r.Reason)
 	}
-	// Customers see starters and cited facts; internal reasons stay in logs.
+	// Users see starters and cited facts; internal reasons stay in logs.
 	public := map[string]any{"label": res.Label, "starters": res.Starters, "facts": res.Facts, "removed_count": len(res.Removed),
 		"reviews": res.Reviews, "engine": map[string]any{"writer": res.Writer, "checker": res.Checker, "prompt_version": res.PromptVersion}}
 	body, _ := json.Marshal(public)

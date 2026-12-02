@@ -211,7 +211,7 @@ func (s *Service) Usage(ctx context.Context, a *Access) (Usage, error) {
 }
 
 // currentPeriod returns the monthly window containing now, anchored on the
-// plan start (the billing-period boundary once payments exist), not the
+// plan start, not the
 // calendar month.
 func currentPeriod(anchor, now time.Time) (time.Time, time.Time) {
 	anchor = anchor.UTC()
@@ -224,7 +224,7 @@ func currentPeriod(anchor, now time.Time) (time.Time, time.Time) {
 	return start, anchor.AddDate(0, months+1, 0)
 }
 
-// SetPlan assigns a plan by operator action (no payment provider yet). The
+// SetPlan assigns a plan by operator action. The
 // quota period restarts from now.
 func (s *Service) SetPlan(ctx context.Context, email, planCode string) (string, error) {
 	var workspaceID, ownerID string

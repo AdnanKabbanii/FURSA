@@ -4,7 +4,7 @@
 //	fursa ingest [ids...]  collect approved sources (all approved when no ids given)
 //	fursa serve            run the HTTP API
 //	fursa worker           run the assessment job worker
-//	fursa set-plan -email e -plan p   assign a plan (no payments yet; audited)
+//	fursa set-plan -email e -plan p   assign a plan (audited)
 //	fursa assess -in f     run one bounded AI assessment (operator tool; spends credits)
 //	fursa dev              migrate, ingest if empty, then serve (development only)
 package main
@@ -123,8 +123,8 @@ func run(ctx context.Context, cmd string, args []string) error {
 	}
 }
 
-// setPlan assigns a plan to the workspace owned by an email. Operator-only
-// stand-in for billing; every change is audited.
+// setPlan assigns a plan to the workspace owned by an email. Plans are local
+// quotas with no payment behind them (D30); every change is audited.
 func setPlan(ctx context.Context, pool *pgxpool.Pool, args []string) error {
 	fs := flag.NewFlagSet("set-plan", flag.ExitOnError)
 	email := fs.String("email", "", "owner email")

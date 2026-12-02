@@ -1,7 +1,7 @@
-// Decorative, original artwork for the landing page. Pure SVG animated by
+// Decorative artwork for the landing page. Pure SVG animated by
 // landing.css; every piece is aria-hidden and carries no data or claims.
 
-// A seamless sine-like ribbon: period 600, drawn over 2400 so a -600px
+// A sine-like ribbon: period 600, drawn over 2400 so a -600px
 // translate loops without a seam.
 function wave(y: number, amp: number, phase = 0) {
   let d = `M${-600 + phase} ${y}`;

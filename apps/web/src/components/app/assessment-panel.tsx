@@ -27,7 +27,7 @@ export function AssessmentPanel({ projectId, readOnly, inputs }: { projectId: st
   const [error, setError] = useState<ApiError | null>(null);
   const [openId, setOpenId] = useState<string | null>(null);
   // One key per deliberate click: a network retry reuses it, so the server
-  // returns the same job instead of charging again.
+  // returns the same job instead of using quota again.
   const keyRef = useRef<string | null>(null);
 
   const loadHistory = useCallback(async () => {
